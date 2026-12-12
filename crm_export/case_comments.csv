@@ -1,0 +1,239 @@
+case_id,ts,author,body
+CS-288151,2025-04-08T23:26:59,AG05,"Called customer, resolved by phone."
+CS-320256,2025-04-11T18:26:41,AG04,Customer came back. Passed to Account Management.
+CS-520262,2025-04-10T10:28:16,AG06,Passed to Warranty Team. Asks for a coverage decision. Sale date 2024-07-13 -> KB-POL-001 (2024 policy). Private label: warranty runs through Roadmark Autocentres.
+CS-789059,2025-04-18T13:12:53,AG01,Complaint about an earlier reply. Passed to Technical Team.
+CS-729068,2025-04-16T19:33:42,AG02,"Passed to Account Management. Standard return: 6 days since delivery, value EUR 269.04."
+CS-843627,2025-04-17T19:52:08,AG05,"Passed to Account Management. Not sure, please check."
+CS-266233,2025-04-19T22:16:48,AG01,Passed to Technical Team. Needs specialist review.
+CS-422037,2025-04-22T03:17:39,AG02,"Called customer, resolved by phone."
+CS-698879,2025-04-22T22:36:52,AG06,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-684084,2025-04-23T02:48:22,AG02,Passed to Warranty Team. Asks for a coverage decision. Sale date 2024-09-04 -> KB-POL-001 (2024 policy).
+CS-597897,2025-04-24T23:41:48,AG01,"Called customer, resolved by phone."
+CS-974126,2025-04-25T23:46:15,AG06,Passed to Technical Team. Needs specialist review.
+CS-454333,2025-04-26T18:24:58,AG04,Passed to Technical Team. Needs specialist review.
+CS-467191,2025-04-28T08:20:41,AG05,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-03-20 -> KB-POL-001 (2024 policy). Private label: warranty runs through Roadmark Autocentres.
+CS-409692,2025-04-28T18:04:08,AG06,Passed to Account Management. Outside standard return: delivered 66 days ago (over 30).
+CS-316111,2025-04-30T00:45:32,AG03,Passed to Technical Team. Needs specialist review.
+CS-251590,2025-04-30T11:25:18,AG05,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-06-14 -> KB-POL-001 (2024 policy).
+CS-783118,2025-05-06T16:38:17,AG01,Passed to Warranty Team. Asks for a coverage decision. Sale date 2026-05-16 -> KB-POL-002 (2026 policy).
+CS-378319,2025-05-07T16:18:42,AG04,Passed to Technical Team. Needs specialist review.
+CS-377880,2025-05-14T01:14:02,AG05,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-657644,2025-05-15T00:44:37,AG03,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-734075,2025-05-15T06:50:54,AG02,"Passed to Account Management. Standard return: 24 days since delivery, value EUR 103.56."
+CS-558865,2025-05-19T15:46:47,AG02,Passed to Account Management. Credit or refund request: account manager only.
+CS-236076,2025-05-29T04:03:13,AG05,Customer came back. Passed to Technical Team.
+CS-399352,2025-05-23T00:06:38,AG01,Passed to Technical Team. Needs specialist review.
+CS-832305,2025-05-25T15:58:17,AG01,"Passed to Account Management. Standard return: 7 days since delivery, value EUR 77.08."
+CS-474153,2025-06-02T18:53:17,AG01,Customer came back. Passed to Technical Team.
+CS-521023,2025-05-29T21:35:57,AG05,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-03-05 -> KB-POL-001 (2024 policy).
+CS-966179,2025-06-07T19:20:52,AG03,Passed to Account Management. Outside standard return: delivered 105 days ago (over 30).
+CS-774288,2025-06-10T02:34:01,AG01,"Called customer, resolved by phone."
+CS-404169,2025-06-13T14:12:41,AG05,"Called customer, resolved by phone."
+CS-803940,2025-06-14T01:38:30,AG02,Passed to Technical Team. Needs specialist review.
+CS-117338,2025-06-16T22:52:30,AG04,Passed to Account Management. Outside standard return: delivered 58 days ago (over 30).
+CS-908547,2025-06-18T09:19:24,AG01,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-652211,2025-06-21T12:59:37,AG04,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-03-22 -> KB-POL-001 (2024 policy).
+CS-359025,2025-06-23T06:48:31,AG06,Passed to Account Management. Outside standard return: value EUR 533.46 (over 500).
+CS-254864,2025-07-05T22:04:07,AG02,Complaint about an earlier reply. Passed to Order Desk.
+CS-192924,2025-06-27T05:21:51,AG06,Passed to Account Management. Outside standard return: delivered 115 days ago (over 30).
+CS-466497,2025-06-28T01:08:17,AG06,"Called customer, resolved by phone."
+CS-478539,2025-06-27T10:17:12,AG04,"Passed to Account Management. Standard return: 12 days since delivery, value EUR 216.52."
+CS-310718,2025-07-04T01:07:51,AG06,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-07-07 -> KB-POL-001 (2024 policy).
+CS-741065,2025-07-06T03:43:45,AG03,Passed to Account Management. Needs specialist review.
+CS-133195,2025-07-06T23:16:45,AG04,"Called customer, resolved by phone."
+CS-101915,2025-07-08T13:17:14,AG02,Passed to Account Management. Outside standard return: delivered 35 days ago (over 30).
+CS-577119,2025-07-12T00:36:11,AG04,Passed to Account Management. Outside standard return: delivered 75 days ago (over 30).
+CS-167888,2025-07-12T01:23:01,AG03,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-810220,2025-07-12T18:08:07,AG05,Passed to Account Management. account on credit hold
+CS-129494,2025-07-13T16:10:32,AG02,Passed to Account Management. Outside standard return: value EUR 3440.32 (over 500).
+CS-760288,2025-07-16T01:26:05,AG01,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-255985,2025-07-21T20:37:58,AG06,"Passed to Account Management. Standard return: 11 days since delivery, value EUR 101.82."
+CS-414082,2025-07-22T02:43:13,AG02,Passed to Technical Team. Needs specialist review.
+CS-494562,2025-07-24T13:14:00,AG04,Passed to Account Management. price below contract minimum
+CS-941322,2025-07-28T03:21:45,AG01,"Called customer, resolved by phone."
+CS-335646,2025-07-29T12:02:03,AG03,Passed to Account Management. Outside standard return: delivered 87 days ago (over 30).
+CS-514914,2025-07-28T04:52:03,AG03,Duplicate of CS-335646.
+CS-257694,2025-07-28T20:43:02,AG06,"Passed to Warranty Team. Not sure, please check."
+CS-618978,2025-07-29T10:13:56,AG02,Passed to Account Management. Credit or refund request: account manager only.
+CS-444955,2025-07-31T18:23:38,AG02,"Passed to Account Management. Standard return: 10 days since delivery, value EUR 406.42."
+CS-834396,2025-08-10T05:34:46,AG06,Customer came back. Passed to Technical Team.
+CS-222737,2025-08-09T00:24:52,AG02,Passed to Account Management. Outside standard return: value EUR 3487.68 (over 500).
+CS-863214,2025-08-12T01:44:07,AG06,Passed to Technical Team. Needs specialist review.
+CS-504077,2025-08-11T03:17:25,AG04,"Called customer, resolved by phone."
+CS-676004,2025-08-17T13:07:25,AG03,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-191524,2025-08-20T20:08:08,AG01,Passed to Account Management. Outside standard return: delivered 92 days ago (over 30).
+CS-928659,2025-08-31T05:35:38,AG05,Complaint about an earlier reply. Passed to Account Management.
+CS-644476,2025-08-24T07:04:13,AG01,"Called customer, resolved by phone."
+CS-526983,2025-08-25T07:40:27,AG06,"Passed to Technical Team. Not sure, please check."
+CS-107736,2025-08-30T19:44:56,AG06,Passed to Account Management. Credit or refund request: account manager only.
+CS-122882,2025-08-31T04:56:20,AG05,Passed to Warranty Team. Asks for a coverage decision. Sale date 2024-08-05 -> KB-POL-001 (2024 policy).
+CS-504945,2025-09-06T11:23:40,AG04,Customer came back. Passed to Account Management.
+CS-276032,2025-09-01T05:05:45,AG06,Passed to Warranty Team. Asks for a coverage decision. Sale date 2026-02-16 -> KB-POL-002 (2026 policy).
+CS-603799,2025-09-08T23:27:21,AG04,Complaint about an earlier reply. Passed to Account Management.
+CS-395994,2025-09-02T00:47:12,AG03,Passed to Technical Team. Needs specialist review.
+CS-854749,2025-09-06T06:26:03,AG03,Passed to Account Management. Outside standard return: value EUR 859.92 (over 500).
+CS-655238,2025-09-08T20:54:36,AG03,Passed to Account Management. Credit or refund request: account manager only.
+CS-947731,2025-09-10T11:23:33,AG01,Passed to Warranty Team. Asks for a coverage decision. Sale date 2024-06-14 -> KB-POL-001 (2024 policy).
+CS-744398,2025-09-09T23:47:33,AG01,Duplicate of CS-947731.
+CS-214908,2025-09-15T01:47:15,AG05,Passed to Technical Team. Needs specialist review.
+CS-100787,2025-09-17T07:06:16,AG02,"Called customer, resolved by phone."
+CS-418391,2025-09-16T15:36:16,AG02,Duplicate of CS-100787.
+CS-455711,2025-09-20T03:11:14,AG04,"Passed to Account Management. Standard return: 15 days since delivery, value EUR 329.08."
+CS-217270,2025-09-22T21:50:37,AG05,Passed to Technical Team. Needs specialist review.
+CS-353347,2025-09-25T15:00:53,AG01,"Passed to Account Management. Standard return: 26 days since delivery, value EUR 254.96."
+CS-408979,2025-09-25T11:11:23,AG03,"Called customer, resolved by phone."
+CS-270150,2025-09-26T02:56:34,AG02,"Called customer, resolved by phone."
+CS-987652,2025-09-26T22:01:10,AG01,Passed to Technical Team. Needs specialist review.
+CS-493615,2025-09-28T00:44:42,AG04,Passed to Technical Team. Needs specialist review.
+CS-802246,2025-10-11T04:48:38,AG05,Passed to Technical Team. Needs specialist review.
+CS-331634,2025-10-15T21:02:10,AG02,Passed to Technical Team. Needs specialist review.
+CS-512607,2025-10-15T12:28:52,AG01,"Passed to Account Management. Standard return: 20 days since delivery, value EUR 294.19."
+CS-271587,2025-10-15T17:38:53,AG06,Passed to Account Management. account on credit hold
+CS-718766,2025-10-20T11:52:31,AG06,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-08-18 -> KB-POL-001 (2024 policy).
+CS-800366,2025-10-20T18:35:57,AG05,"Called customer, resolved by phone."
+CS-666847,2025-10-27T08:57:44,AG04,Complaint about an earlier reply. Passed to Technical Team.
+CS-926176,2025-10-26T11:09:16,AG03,"Called customer, resolved by phone."
+CS-418523,2025-10-30T02:42:06,AG01,"Called customer, resolved by phone."
+CS-440288,2025-10-29T19:33:44,AG01,Passed to Technical Team. Needs specialist review.
+CS-425222,2025-10-30T03:47:16,AG04,Duplicate of CS-127040.
+CS-267426,2025-11-02T23:23:30,AG01,Passed to Account Management. Outside standard return: tyres have been fitted.
+CS-601704,2025-11-05T23:07:22,AG06,Passed to Technical Team. Needs specialist review.
+CS-213220,2025-11-06T12:54:19,AG02,"Passed to Account Management. Standard return: 20 days since delivery, value EUR 298.12."
+CS-463956,2025-11-08T18:51:39,AG03,Passed to Technical Team. Needs specialist review.
+CS-441294,2025-11-09T05:51:51,AG01,Passed to Warranty Team. Asks for a coverage decision. Sale date 2024-07-06 -> KB-POL-001 (2024 policy).
+CS-398168,2025-11-10T17:30:30,AG01,Passed to Account Management. Outside standard return: delivered 94 days ago (over 30).
+CS-394615,2025-11-11T18:30:16,AG02,Passed to Technical Team. Needs specialist review.
+CS-859627,2025-11-12T02:54:29,AG01,Duplicate of CS-252054.
+CS-744410,2025-11-15T04:08:30,AG01,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-01-23 -> KB-POL-001 (2024 policy).
+CS-286320,2025-11-16T11:08:28,AG02,Passed to Warranty Team. Asks for a coverage decision. Sale date 2024-08-29 -> KB-POL-001 (2024 policy).
+CS-278758,2025-11-24T14:48:19,AG06,Passed to Technical Team. Needs specialist review.
+CS-688551,2025-11-26T13:10:23,AG03,"Passed to Account Management. Standard return: 11 days since delivery, value EUR 321.64."
+CS-592834,2025-11-28T01:35:51,AG04,"Passed to Account Management. Standard return: 12 days since delivery, value EUR 104.76."
+CS-298297,2025-11-27T19:20:51,AG04,Duplicate of CS-592834.
+CS-200601,2025-11-29T05:16:54,AG04,Passed to Technical Team. Needs specialist review.
+CS-468614,2025-11-30T14:49:01,AG06,"Passed to Account Management. Standard return: 8 days since delivery, value EUR 307.8."
+CS-105140,2025-12-01T18:33:04,AG02,Passed to Account Management. Needs specialist review.
+CS-531804,2025-12-03T15:51:12,AG04,"Called customer, resolved by phone."
+CS-650937,2025-12-05T09:07:38,AG04,"Passed to Technical Team. Not sure, please check."
+CS-883130,2025-12-07T20:00:49,AG03,Complaint about an earlier reply. Passed to Order Desk.
+CS-639062,2025-12-09T01:10:33,AG04,Passed to Technical Team. Needs specialist review.
+CS-885295,2025-12-10T07:28:36,AG03,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined. Private label: warranty runs through Roadmark Autocentres.
+CS-107461,2025-12-10T09:25:33,AG04,"Called customer, resolved by phone."
+CS-836482,2025-12-14T10:13:55,AG03,Complaint about an earlier reply. Passed to Account Management.
+CS-280741,2025-12-11T23:31:00,AG03,Passed to Account Management. Outside standard return: tyres have been fitted.
+CS-660687,2025-12-12T17:52:55,AG03,Passed to Technical Team. Needs specialist review.
+CS-315768,2025-12-13T20:21:14,AG06,"Passed to Account Management. Standard return: 15 days since delivery, value EUR 164.54."
+CS-765461,2025-12-17T05:52:53,AG05,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-609034,2025-12-25T08:44:01,AG05,Complaint about an earlier reply. Passed to Technical Team.
+CS-743506,2025-12-26T12:54:52,AG05,Customer came back. Passed to Technical Team.
+CS-986651,2025-12-19T21:26:16,AG02,Duplicate of CS-348991.
+CS-612275,2025-12-29T23:35:28,AG02,Customer came back. Passed to Technical Team.
+CS-473658,2025-12-27T19:15:21,AG05,Customer came back. Passed to Order Desk.
+CS-972111,2025-12-26T00:20:10,AG04,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-336275,2025-12-28T08:34:51,AG06,"Called customer, resolved by phone."
+CS-901591,2026-01-01T15:08:35,AG05,Passed to Account Management. Needs specialist review.
+CS-783710,2026-01-12T19:19:28,AG03,Complaint about an earlier reply. Passed to Order Desk.
+CS-271472,2026-01-05T14:06:32,AG02,"Passed to Account Management. Standard return: 18 days since delivery, value EUR 264.5."
+CS-196804,2026-01-05T13:57:49,AG04,Passed to Technical Team. Needs specialist review.
+CS-511100,2026-01-17T13:15:29,AG05,Customer came back. Passed to Order Desk.
+CS-578500,2026-01-07T07:15:45,AG02,Passed to Technical Team. Needs specialist review.
+CS-462092,2026-01-12T05:36:10,AG03,Passed to Account Management. Needs specialist review.
+CS-585219,2026-01-12T16:52:46,AG06,"Passed to Account Management. Not sure, please check."
+CS-960851,2026-01-21T07:53:03,AG04,Customer came back. Passed to Technical Team.
+CS-466576,2026-01-13T18:02:43,AG05,"Called customer, resolved by phone."
+CS-575839,2026-01-16T18:49:03,AG05,"Passed to Account Management. Standard return: 21 days since delivery, value EUR 162.48."
+CS-734821,2026-01-18T07:55:14,AG06,Passed to Account Management. Outside standard return: tyres have been fitted.
+CS-311617,2026-01-21T21:37:15,AG04,Passed to Account Management. Credit or refund request: account manager only.
+CS-803491,2026-01-22T12:25:06,AG06,Passed to Technical Team. Needs specialist review.
+CS-666591,2026-01-26T03:51:49,AG01,Passed to Account Management. Credit or refund request: account manager only.
+CS-341655,2026-01-26T06:04:50,AG04,"Called customer, resolved by phone."
+CS-983845,2026-01-27T22:09:05,AG03,Passed to Technical Team. Needs specialist review.
+CS-112727,2026-01-29T15:18:57,AG02,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-381392,2026-01-29T09:34:57,AG02,Duplicate of CS-112727.
+CS-635241,2026-02-01T03:44:25,AG06,Passed to Account Management. Outside standard return: delivered 86 days ago (over 30).
+CS-495095,2026-02-02T19:10:36,AG01,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-897720,2026-02-02T05:21:36,AG01,Duplicate of CS-495095.
+CS-723280,2026-02-06T15:54:43,AG05,Passed to Technical Team. Needs specialist review.
+CS-353151,2026-02-08T01:56:19,AG01,"Called customer, resolved by phone."
+CS-878021,2026-02-10T02:11:56,AG04,"Passed to Account Management. Standard return: 22 days since delivery, value EUR 343.76."
+CS-444766,2026-02-10T05:58:45,AG04,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-03-13 -> KB-POL-001 (2024 policy). Private label: warranty runs through Roadmark Autocentres.
+CS-644865,2026-02-12T23:47:57,AG06,"Passed to Account Management. Standard return: 9 days since delivery, value EUR 116.8."
+CS-923924,2026-02-14T01:35:04,AG06,Passed to Warranty Team. Asks for a coverage decision. Sale date 2024-05-20 -> KB-POL-001 (2024 policy).
+CS-201185,2026-02-14T20:11:44,AG01,Passed to Account Management. Outside standard return: value EUR 674.32 (over 500).
+CS-891564,2026-02-16T05:57:12,AG03,Passed to Technical Team. Needs specialist review.
+CS-996591,2026-02-18T01:55:07,AG03,Passed to Account Management. account on credit hold
+CS-608563,2026-02-19T17:14:23,AG03,Passed to Account Management. Needs specialist review.
+CS-495103,2026-02-20T04:59:24,AG05,Passed to Warranty Team. Asks for a coverage decision. Sale date 2024-10-08 -> KB-POL-001 (2024 policy).
+CS-344748,2026-02-21T08:24:06,AG04,"Passed to Technical Team. Not sure, please check."
+CS-801025,2026-02-21T21:04:25,AG06,"Passed to Order Desk. Not sure, please check."
+CS-235203,2026-02-24T20:18:07,AG02,Passed to Account Management. Outside standard return: tyres have been fitted.
+CS-913822,2026-02-27T12:21:59,AG04,Passed to Technical Team. Needs specialist review.
+CS-567931,2026-02-27T04:52:18,AG01,"Called customer, resolved by phone."
+CS-301437,2026-03-08T22:00:03,AG05,Customer came back. Passed to Account Management.
+CS-447969,2026-02-28T21:37:54,AG01,Passed to Account Management. Outside standard return: value EUR 555.45 (over 500).
+CS-297499,2026-03-06T10:45:11,AG06,Passed to Warranty Team. Asks for a coverage decision. Sale date 2026-06-19 -> KB-POL-002 (2026 policy).
+CS-179375,2026-03-12T21:57:13,AG02,Passed to Account Management. Outside standard return: value EUR 2012.64 (over 500).
+CS-759820,2026-03-14T04:39:37,AG05,Duplicate of CS-308128.
+CS-583329,2026-03-15T12:28:34,AG02,"Passed to Account Management. Not sure, please check."
+CS-487703,2026-03-16T15:33:36,AG03,Passed to Warranty Team. Asks for a coverage decision. Sale date 2024-10-11 -> KB-POL-001 (2024 policy).
+CS-219194,2026-03-15T17:20:36,AG03,Duplicate of CS-487703.
+CS-260028,2026-03-17T11:14:19,AG03,"Called customer, resolved by phone."
+CS-875119,2026-03-20T06:18:06,AG03,Passed to Warranty Team. Asks for a coverage decision. Sale date 2026-07-26 -> KB-POL-002 (2026 policy).
+CS-256189,2026-03-29T21:18:25,AG03,Passed to Technical Team. Needs specialist review.
+CS-911920,2026-04-01T18:46:00,AG05,Passed to Technical Team. Needs specialist review.
+CS-318413,2026-04-05T17:35:29,AG02,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-938047,2026-04-06T00:06:08,AG03,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined. Private label: warranty runs through Roadmark Autocentres.
+CS-185407,2026-04-07T10:21:48,AG03,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-515437,2026-04-08T03:28:11,AG01,Passed to Account Management. Credit or refund request: account manager only.
+CS-877887,2026-04-12T08:24:28,AG05,"Called customer, resolved by phone."
+CS-364358,2026-04-16T03:52:59,AG06,"Called customer, resolved by phone."
+CS-732778,2026-04-26T16:21:50,AG01,Customer came back. Passed to Account Management.
+CS-911851,2026-04-26T10:54:09,AG06,Complaint about an earlier reply. Passed to Warranty Team.
+CS-421675,2026-04-20T04:56:31,AG02,Passed to Account Management. Needs specialist review.
+CS-773930,2026-04-21T01:36:34,AG03,Passed to Warranty Team. Asks for a coverage decision. Sale date 2024-09-28 -> KB-POL-001 (2024 policy).
+CS-881865,2026-04-24T15:42:54,AG02,Passed to Technical Team. Needs specialist review.
+CS-659157,2026-04-28T01:13:17,AG04,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-08-10 -> KB-POL-001 (2024 policy).
+CS-870955,2026-05-04T03:25:48,AG05,Passed to Account Management. Credit or refund request: account manager only.
+CS-881108,2026-05-13T13:26:51,AG01,Passed to Account Management. price below contract minimum
+CS-707494,2026-05-15T08:35:38,AG01,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-06-07 -> KB-POL-001 (2024 policy).
+CS-283616,2026-05-18T11:56:21,AG01,Passed to Technical Team. Needs specialist review.
+CS-277913,2026-05-20T19:59:09,AG06,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-05-14 -> KB-POL-001 (2024 policy).
+CS-353179,2026-05-28T07:46:50,AG05,Passed to Account Management. account on credit hold
+CS-609795,2026-06-04T01:06:44,AG03,Passed to Warranty Team. Asks for a coverage decision. Sale date 2026-04-12 -> KB-POL-002 (2026 policy).
+CS-258771,2026-06-15T21:14:53,AG05,Customer came back. Passed to Warranty Team.
+CS-327771,2026-06-13T05:54:20,AG04,"Called customer, resolved by phone."
+CS-501230,2026-06-14T06:42:06,AG06,Passed to Technical Team. Needs specialist review.
+CS-469657,2026-06-14T15:29:17,AG03,Passed to Account Management. price below contract minimum
+CS-610712,2026-06-15T18:04:54,AG04,Passed to Warranty Team. Asks for a coverage decision. Sale date 2024-06-21 -> KB-POL-001 (2024 policy).
+CS-590606,2026-06-16T07:14:57,AG04,Passed to Warranty Team. Asks for a coverage decision. Sale date 2024-08-17 -> KB-POL-001 (2024 policy).
+CS-344481,2026-06-18T15:18:11,AG05,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-01-14 -> KB-POL-001 (2024 policy).
+CS-752503,2026-06-20T13:22:08,AG05,Customer came back. Passed to Account Management.
+CS-162858,2026-06-25T12:04:14,AG01,"Called customer, resolved by phone."
+CS-923803,2026-06-24T20:06:54,AG01,Passed to Account Management. Needs specialist review.
+CS-285678,2026-06-25T14:11:24,AG04,Passed to Technical Team. Needs specialist review.
+CS-821291,2026-06-26T02:07:32,AG03,Passed to Technical Team. Needs specialist review.
+CS-337568,2026-06-30T16:33:05,AG02,Passed to Warranty Team. Asks for a coverage decision. Sale date 2026-05-23 -> KB-POL-002 (2026 policy).
+CS-586970,2026-07-04T17:37:28,AG04,Passed to Account Management. Credit or refund request: account manager only.
+CS-658554,2026-07-05T03:45:53,AG04,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-167449,2026-07-06T16:08:54,AG05,Duplicate of CS-405535.
+CS-223160,2026-07-11T11:31:48,AG03,Passed to Technical Team. Needs specialist review.
+CS-866228,2026-07-13T00:09:28,AG03,Passed to Technical Team. Needs specialist review.
+CS-278404,2026-07-14T04:47:07,AG05,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-09-10 -> KB-POL-001 (2024 policy). Private label: warranty runs through Roadmark Autocentres.
+CS-270681,2026-07-21T04:58:45,AG06,Passed to Technical Team. Needs specialist review.
+CS-924977,2026-07-24T18:50:16,AG01,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-04-04 -> KB-POL-001 (2024 policy).
+CS-517944,2026-07-25T14:31:34,AG01,Passed to Account Management. Outside standard return: tyres have been fitted.
+CS-332660,2026-07-26T13:21:04,AG05,Passed to Technical Team. Needs specialist review.
+CS-121208,2026-07-30T04:40:00,AG02,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-08-28 -> KB-POL-001 (2024 policy).
+CS-777893,2026-08-01T01:50:40,AG05,Passed to Account Management. Credit or refund request: account manager only.
+CS-339144,2026-08-02T20:43:41,AG06,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-910243,2026-08-05T05:56:33,AG03,Passed to Account Management. account on credit hold
+CS-107418,2026-08-14T12:04:13,AG02,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-03-22 -> KB-POL-001 (2024 policy). Private label: warranty runs through Roadmark Autocentres.
+CS-306286,2026-08-15T19:51:43,AG06,"Passed to Warranty Team. Not sure, please check."
+CS-130036,2026-08-21T13:22:34,AG05,Complaint about an earlier reply. Passed to Account Management.
+CS-426727,2026-08-18T01:34:38,AG04,Passed to Technical Team. Needs specialist review.
+CS-744122,2026-08-18T05:08:31,AG05,Passed to Technical Team. Needs specialist review.
+CS-979958,2026-08-21T16:11:14,AG04,Passed to Technical Team. Needs specialist review.
+CS-293219,2026-08-21T09:51:26,AG02,Passed to Warranty Team. Asks for a coverage decision. Sale date missing: policy version cannot be determined.
+CS-883251,2026-08-26T05:18:14,AG03,Passed to Warranty Team. Asks for a coverage decision. Sale date 2025-11-02 -> KB-POL-001 (2024 policy).
+CS-466895,2026-08-28T12:46:30,AG05,Passed to Technical Team. Needs specialist review.

@@ -1,0 +1,197 @@
+sku,brand,product_name,size,load_index,speed_symbol,season,segment,unit_of_sale,list_price_eur,status,superseded_by,stock_qty,lead_days,ean
+HV-AHP-1856515,Halvard,Aventura HP,185/65R15,88,V,summer,passenger,each,60.91,active,,4,3,5790123018154
+HV-AHP-1956515,Halvard,Aventura HP,195/65R15,91,V,summer,passenger,each,62.51,active,,80,2,5790123016617
+HV-AHP-2055516,Halvard,Aventura HP,205/55R16,91,V,summer,passenger,each,72.08,active,,80,3,5790123091393
+HV-AHP-2056016,Halvard,Aventura HP,205/60R16,92,V,summer,passenger,each,77.31,active,,80,5,5790123603084
+HV-AHP-2155516,Halvard,Aventura HP,215/55R16,93,V,summer,passenger,each,76.65,active,,12,3,5790123281947
+HV-AHP-2156016,Halvard,Aventura HP,215/60R16,95,V,summer,passenger,each,74.45,active,,160,2,5790123199358
+HV-AHP-2055017,Halvard,Aventura HP,205/50R17,89,V,summer,passenger,each,88.3,active,,160,1,5790123909377
+HV-AHP-2254517,Halvard,Aventura HP,225/45R17,91,V,summer,passenger,each,93.66,active,,40,2,5790123797547
+HV-AHP-2255017,Halvard,Aventura HP,225/50R17,94,V,summer,passenger,each,89.69,active,,4,2,5790123194872
+HV-AHP-2355518,Halvard,Aventura HP,235/55R18,100,V,summer,passenger,each,122.43,active,,160,3,5790123491186
+HV-AHP-2356018,Halvard,Aventura HP,235/60R18,103,V,summer,passenger,each,117.03,active,,320,2,5790123276011
+HV-ASP-2154517,Halvard,Aventura Sport,215/45R17,87,W,summer,passenger,each,108.6,active,,80,2,5790123559794
+HV-ASP-2254517,Halvard,Aventura Sport,225/45R17,91,W,summer,passenger,each,108.94,active,,0,1,5790123471041
+HV-ASP-2354517,Halvard,Aventura Sport,235/45R17,94,W,summer,passenger,each,107.36,active,,160,3,5790123465071
+HV-ASP-2055017,Halvard,Aventura Sport,205/50R17,89,W,summer,passenger,each,104.27,active,,80,1,5790123703425
+HV-ASP-2254018,Halvard,Aventura Sport,225/40R18,88,W,summer,passenger,each,138.93,active,,40,3,5790123712762
+HV-ASP-2354018,Halvard,Aventura Sport,235/40R18,91,W,summer,passenger,each,136.37,active,,4,3,5790123846566
+HV-ASP-2454018,Halvard,Aventura Sport,245/40R18,93,W,summer,passenger,each,141.91,active,,4,1,5790123223305
+HV-ASP-2254518,Halvard,Aventura Sport,225/45R18,91,W,summer,passenger,each,135.5,active,,80,2,5790123440269
+HV-ASP-2454518,Halvard,Aventura Sport,245/45R18,96,W,summer,passenger,each,136.17,active,,80,5,5790123528905
+HV-FTZ-2254018,Halvard,Fortezza,225/40R18,92,Y,summer,passenger,each,158.61,active,,320,5,5790123666614
+HV-FTZ-2354018,Halvard,Fortezza,235/40R18,95,Y,summer,passenger,each,159.01,active,,40,1,5790123313723
+HV-FTZ-2454018,Halvard,Fortezza,245/40R18,97,Y,summer,passenger,each,153.09,active,,80,1,5790123109289
+HV-FTZ-2454518,Halvard,Fortezza,245/45R18,100,Y,summer,passenger,each,152.95,active,,12,5,5790123013968
+HV-FTZ-2553519,Halvard,Fortezza,255/35R19,96,Y,summer,passenger,each,188.87,active,,12,2,5790123957118
+HV-FTZ-2454019,Halvard,Fortezza,245/40R19,98,Y,summer,passenger,each,202.58,active,,40,3,5790123741212
+HV-FTZ-2554019,Halvard,Fortezza,255/40R19,100,Y,summer,passenger,each,200.64,active,,160,2,5790123728039
+HV-FTZ-2753519,Halvard,Fortezza,275/35R19,100,Y,summer,passenger,each,204.58,active,,80,2,5790123280841
+HV-FTZ-2453520,Halvard,Fortezza,245/35R20,95,Y,summer,passenger,each,247.55,active,,320,1,5790123485253
+HV-FTZ-2853020,Halvard,Fortezza,285/30R20,99,Y,summer,passenger,each,242.67,active,,80,5,5790123853939
+HV-SPL-2354018,Halvard,Sport Plus,235/40R18,95,Y,summer,passenger,each,194.58,active,,320,3,5790123338757
+HV-SPL-2553519,Halvard,Sport Plus,255/35R19,96,Y,summer,passenger,each,237.36,active,,0,2,5790123743957
+HV-SPL-2753519,Halvard,Sport Plus,275/35R19,100,Y,summer,passenger,each,230.78,active,,160,2,5790123513130
+HV-SPL-2853020,Halvard,Sport Plus,285/30R20,99,Y,summer,passenger,each,279.16,active,,12,2,5790123799077
+HV-NRD-1856515,Halvard,Nordis,185/65R15,88,H,winter,passenger,each,69.7,active,,12,1,5790123163724
+HV-NRD-1956515,Halvard,Nordis,195/65R15,91,H,winter,passenger,each,66.52,active,,160,2,5790123167616
+HV-NRD-2055516,Halvard,Nordis,205/55R16,91,H,winter,passenger,each,81.72,active,,4,2,5790123029723
+HV-NRD-2056016,Halvard,Nordis,205/60R16,92,H,winter,passenger,each,80.81,active,,80,3,5790123528820
+HV-NRD-2155516,Halvard,Nordis,215/55R16,93,H,winter,passenger,each,76.1,active,,320,1,5790123826339
+HV-NRD-2156016,Halvard,Nordis,215/60R16,95,H,winter,passenger,each,76.15,active,,4,2,5790123839544
+HV-NRD-2254517,Halvard,Nordis,225/45R17,91,H,winter,passenger,each,99.8,active,,320,2,5790123057986
+HV-NRD-2255017,Halvard,Nordis,225/50R17,94,H,winter,passenger,each,98.57,active,,80,2,5790123828807
+HV-NRD-2354517,Halvard,Nordis,235/45R17,94,H,winter,passenger,each,103.06,active,,320,2,5790123902224
+HV-NRD-2254018,Halvard,Nordis,225/40R18,88,H,winter,passenger,each,127.1,active,,160,1,5790123805884
+HV-NRD-2454018,Halvard,Nordis,245/40R18,93,H,winter,passenger,each,128.15,active,,320,1,5790123803347
+HV-NRD-2355518,Halvard,Nordis,235/55R18,100,H,winter,passenger,each,121.61,active,,0,5,5790123780174
+HV-NRD-2356018,Halvard,Nordis,235/60R18,103,H,winter,passenger,each,125.22,active,,80,5,5790123834785
+HV-NRD-2554019,Halvard,Nordis,255/40R19,96,H,winter,passenger,each,157.12,active,,40,5,5790123384839
+HV-ALT-1856515,Halvard,Allterra 4S,185/65R15,88,V,all-season,passenger,each,67.31,active,,4,3,5790123167517
+HV-ALT-1956515,Halvard,Allterra 4S,195/65R15,91,V,all-season,passenger,each,66.21,active,,40,1,5790123341252
+HV-ALT-2055516,Halvard,Allterra 4S,205/55R16,91,V,all-season,passenger,each,74.93,active,,4,3,5790123316724
+HV-ALT-2156016,Halvard,Allterra 4S,215/60R16,95,V,all-season,passenger,each,81.51,active,,320,2,5790123268658
+HV-ALT-2254517,Halvard,Allterra 4S,225/45R17,91,V,all-season,passenger,each,95.84,active,,12,2,5790123150588
+HV-ALT-2255017,Halvard,Allterra 4S,225/50R17,94,V,all-season,passenger,each,96.2,active,,160,1,5790123658947
+HV-ALT-2355518,Halvard,Allterra 4S,235/55R18,100,V,all-season,passenger,each,124.05,active,,0,1,5790123311446
+HV-ALT-2356018,Halvard,Allterra 4S,235/60R18,103,V,all-season,passenger,each,118.2,active,,320,2,5790123426461
+HV-CVN-1957516C,Halvard,Cargo Van CV,195/75R16C,107/105,R,summer,van,each,101.72,active,,80,5,5790123751402
+HV-CVN-2056516C,Halvard,Cargo Van CV,205/65R16C,107/105,R,summer,van,each,130.98,active,,4,3,5790123140145
+HV-CVN-2156516C,Halvard,Cargo Van CV,215/65R16C,109/107,R,summer,van,each,98.77,active,,320,2,5790123141708
+HV-CVN-2257015C,Halvard,Cargo Van CV,225/70R15C,112/110,R,summer,van,each,110.26,active,,80,3,5790123492084
+HV-CVN-2356516C,Halvard,Cargo Van CV,235/65R16C,115/113,R,summer,van,each,126.93,active,,0,2,5790123402342
+HV-CVN-2257516C,Halvard,Cargo Van CV,225/75R16C,121/120,R,summer,van,each,123.29,active,,80,2,5790123478248
+HV-LH2-31580225,Halvard,Traxion Long Haul 2,315/80R22.5,156/150,L,n/a,truck,each,348.17,active,,0,2,5790123000883
+HV-LH2-38565225,Halvard,Traxion Long Haul 2,385/65R22.5,160/158,K,n/a,truck,each,417.59,active,,80,3,5790123371679
+HV-LH2-29580225,Halvard,Traxion Long Haul 2,295/80R22.5,152/148,M,n/a,truck,each,370.05,active,,40,5,5790123433537
+HV-TRG-31570225,Halvard,Traxion Regional,315/70R22.5,154/150,L,n/a,truck,each,401.55,active,,160,2,5790123650200
+HV-TRG-27570225,Halvard,Traxion Regional,275/70R22.5,148/145,M,n/a,truck,each,317.78,active,,160,2,5790123620166
+HV-TRG-29580225,Halvard,Traxion Regional,295/80R22.5,152/148,M,n/a,truck,each,405.76,active,,160,2,5790123934072
+HV-ELF-1878,Halvard,EnduLift,18x7-8,,,n/a,forklift,each,162.24,active,,12,3,5790123045587
+HV-ELF-2189,Halvard,EnduLift,21x8-9,,,n/a,forklift,each,178.82,active,,0,2,5790123352050
+HV-ELF-65010,Halvard,EnduLift,6.50-10,,,n/a,forklift,each,185.8,active,,40,2,5790123833801
+HV-ELF-28915,Halvard,EnduLift,28x9-15,,,n/a,forklift,each,150.9,active,,320,1,5790123269068
+HV-ELF-23910,Halvard,EnduLift,23x9-10,,,n/a,forklift,each,142.7,active,,12,2,5790123198290
+HV-AH1-2055017,Halvard,Aventura HP1,205/50R17,89,V,summer,passenger,each,85.64280000000001,superseded,HV-AHP-2055017,0,0,5790123208685
+HV-AH1-2156016,Halvard,Aventura HP1,215/60R16,95,V,summer,passenger,each,65.6236,superseded,HV-AHP-2156016,0,0,5790123889099
+HV-AH1-2254517,Halvard,Aventura HP1,225/45R17,91,V,summer,passenger,each,87.1608,superseded,HV-AHP-2254517,0,0,5790123310029
+HV-AH1-2055516,Halvard,Aventura HP1,205/55R16,91,V,summer,passenger,each,69.0092,superseded,HV-AHP-2055516,0,0,5790123167807
+HV-AH1-2255017,Halvard,Aventura HP1,225/50R17,94,V,summer,passenger,each,85.72560000000001,superseded,HV-AHP-2255017,0,0,5790123837403
+HV-AH1-2355518,Halvard,Aventura HP1,235/55R18,100,V,summer,passenger,each,108.0908,superseded,HV-AHP-2355518,0,0,5790123188185
+HV-ND1-1956515,Halvard,Nordis 1,195/65R15,91,H,winter,passenger,each,63.7376,superseded,HV-NRD-1956515,0,0,5790123333776
+HV-ND1-2355518,Halvard,Nordis 1,235/55R18,100,H,winter,passenger,each,121.29280000000001,superseded,HV-NRD-2355518,0,0,5790123174096
+HV-ND1-2356018,Halvard,Nordis 1,235/60R18,103,H,winter,passenger,each,118.7996,superseded,HV-NRD-2356018,0,0,5790123319251
+HV-ND1-2255017,Halvard,Nordis 1,225/50R17,94,H,winter,passenger,each,89.16640000000001,superseded,HV-NRD-2255017,0,0,5790123499205
+HV-ND1-2155516,Halvard,Nordis 1,215/55R16,93,H,winter,passenger,each,73.39760000000001,superseded,HV-NRD-2155516,0,0,5790123741373
+HV-ND1-2554019,Halvard,Nordis 1,255/40R19,96,H,winter,passenger,each,141.0544,superseded,HV-NRD-2554019,0,0,5790123847778
+RM-T3-1856515,Roadmark Autocentres,Roadmark Touring 3,185/65R15,88,V,summer,passenger,each,58.55,active,,200,3,5790999417044
+RM-T3-1956515,Roadmark Autocentres,Roadmark Touring 3,195/65R15,91,V,summer,passenger,each,57.58,active,,80,5,5790999633192
+RM-T3-2055516,Roadmark Autocentres,Roadmark Touring 3,205/55R16,91,V,summer,passenger,set of 4,272.99,active,,24,5,5790999298414
+RM-T3-2056016,Roadmark Autocentres,Roadmark Touring 3,205/60R16,92,V,summer,passenger,each,64.81,active,,80,7,5790999020770
+RM-T3-2155516,Roadmark Autocentres,Roadmark Touring 3,215/55R16,93,V,summer,passenger,each,68.11,active,,80,5,5790999651509
+RM-T3-2156016,Roadmark Autocentres,Roadmark Touring 3,215/60R16,95,V,summer,passenger,each,65.52,active,,80,2,5790999304450
+RM-T3-2055017,Roadmark Autocentres,Roadmark Touring 3,205/50R17,89,V,summer,passenger,set of 4,327.56,active,,200,2,5790999564045
+RM-T3-2254517,Roadmark Autocentres,Roadmark Touring 3,225/45R17,91,V,summer,passenger,set of 4,342.29,active,,24,3,5790999346856
+RM-T3-2255017,Roadmark Autocentres,Roadmark Touring 3,225/50R17,94,V,summer,passenger,set of 4,326.99,active,,80,2,5790999688314
+RM-T3-2355518,Roadmark Autocentres,Roadmark Touring 3,235/55R18,100,V,summer,passenger,set of 4,434.66,active,,80,3,5790999470827
+RM-T3-2356018,Roadmark Autocentres,Roadmark Touring 3,235/60R18,103,V,summer,passenger,set of 4,421.2,active,,24,5,5790999446341
+RM-SP-2055017,Roadmark Autocentres,Roadmark Sport,205/50R17,89,W,summer,passenger,each,96.83,active,,0,3,5790999213875
+RM-SP-2154517,Roadmark Autocentres,Roadmark Sport,215/45R17,87,W,summer,passenger,each,94.77,active,,24,7,5790999628334
+RM-SP-2254018,Roadmark Autocentres,Roadmark Sport,225/40R18,92,Y,summer,passenger,set of 4,564.41,active,,0,5,5790999354936
+RM-SP-2254517,Roadmark Autocentres,Roadmark Sport,225/45R17,91,W,summer,passenger,each,97.6,active,,80,7,5790999683647
+RM-SP-2354018,Roadmark Autocentres,Roadmark Sport,235/40R18,95,Y,summer,passenger,each,137.09,active,,24,5,5790999288316
+RM-SP-2354517,Roadmark Autocentres,Roadmark Sport,235/45R17,94,W,summer,passenger,set of 4,371.3,active,,80,7,5790999640206
+RM-SP-2454018,Roadmark Autocentres,Roadmark Sport,245/40R18,97,Y,summer,passenger,each,147.15,active,,80,7,5790999016872
+RM-SP-2454019,Roadmark Autocentres,Roadmark Sport,245/40R19,98,Y,summer,passenger,each,171.75,active,,0,3,5790999228176
+RM-SP-2454518,Roadmark Autocentres,Roadmark Sport,245/45R18,100,Y,summer,passenger,set of 4,589.36,active,,0,3,5790999390422
+RM-SP-2553519,Roadmark Autocentres,Roadmark Sport,255/35R19,96,Y,summer,passenger,each,176.67,active,,80,2,5790999114899
+RM-SP-2554019,Roadmark Autocentres,Roadmark Sport,255/40R19,100,Y,summer,passenger,set of 4,687.85,active,,200,2,5790999084741
+RM-SP-2753519,Roadmark Autocentres,Roadmark Sport,275/35R19,100,Y,summer,passenger,each,178.72,active,,8,7,5790999838306
+RM-WI-1856515,Roadmark Autocentres,Roadmark Winter,185/65R15,88,H,winter,passenger,each,61.5,active,,24,2,5790999037617
+RM-WI-1956515,Roadmark Autocentres,Roadmark Winter,195/65R15,91,H,winter,passenger,set of 4,245.09,active,,24,3,5790999705653
+RM-WI-2055516,Roadmark Autocentres,Roadmark Winter,205/55R16,91,H,winter,passenger,each,69.76,active,,24,2,5790999373432
+RM-WI-2056016,Roadmark Autocentres,Roadmark Winter,205/60R16,92,H,winter,passenger,set of 4,279.68,active,,24,2,5790999979238
+RM-WI-2155516,Roadmark Autocentres,Roadmark Winter,215/55R16,93,H,winter,passenger,each,74.88,active,,0,3,5790999603096
+RM-WI-2156016,Roadmark Autocentres,Roadmark Winter,215/60R16,95,H,winter,passenger,set of 4,274.82,active,,0,3,5790999675116
+RM-WI-2254517,Roadmark Autocentres,Roadmark Winter,225/45R17,91,H,winter,passenger,each,87.89,active,,8,7,5790999046558
+RM-WI-2255017,Roadmark Autocentres,Roadmark Winter,225/50R17,94,H,winter,passenger,each,85.92,active,,0,5,5790999156189
+RM-WI-2354517,Roadmark Autocentres,Roadmark Winter,235/45R17,94,H,winter,passenger,each,86.81,active,,24,5,5790999610735
+RM-WI-2254018,Roadmark Autocentres,Roadmark Winter,225/40R18,88,H,winter,passenger,each,119.51,active,,8,5,5790999570633
+RM-WI-2454018,Roadmark Autocentres,Roadmark Winter,245/40R18,93,H,winter,passenger,each,117.76,active,,0,7,5790999071048
+RM-WI-2355518,Roadmark Autocentres,Roadmark Winter,235/55R18,100,H,winter,passenger,set of 4,438.73,active,,200,5,5790999545907
+RM-WI-2356018,Roadmark Autocentres,Roadmark Winter,235/60R18,103,H,winter,passenger,set of 4,468.72,active,,24,5,5790999409100
+RM-WI-2554019,Roadmark Autocentres,Roadmark Winter,255/40R19,96,H,winter,passenger,each,135.41,active,,80,7,5790999467278
+RM-4S-1856515,Roadmark Autocentres,Roadmark 4Season,185/65R15,88,V,all-season,passenger,set of 4,241.45,active,,24,3,5790999935579
+RM-4S-1956515,Roadmark Autocentres,Roadmark 4Season,195/65R15,91,V,all-season,passenger,each,60.25,active,,0,3,5790999623612
+RM-4S-2055516,Roadmark Autocentres,Roadmark 4Season,205/55R16,91,V,all-season,passenger,each,69.8,active,,200,5,5790999261142
+RM-4S-2156016,Roadmark Autocentres,Roadmark 4Season,215/60R16,95,V,all-season,passenger,each,67.89,active,,80,7,5790999723268
+RM-4S-2254517,Roadmark Autocentres,Roadmark 4Season,225/45R17,91,V,all-season,passenger,each,90.34,active,,8,2,5790999444941
+RM-4S-2255017,Roadmark Autocentres,Roadmark 4Season,225/50R17,94,V,all-season,passenger,each,89.01,active,,8,7,5790999323321
+RM-4S-2355518,Roadmark Autocentres,Roadmark 4Season,235/55R18,100,V,all-season,passenger,set of 4,464.22,active,,8,5,5790999164382
+RM-4S-2356018,Roadmark Autocentres,Roadmark 4Season,235/60R18,103,V,all-season,passenger,each,113.17,active,,0,7,5790999010733
+FP-LH2-31580225,FleetPro Distribution,FleetPro LH-2,315/80R22.5,156/150,L,n/a,truck,each,362.21,active,,24,2,5790999431033
+FP-LH2-38565225,FleetPro Distribution,FleetPro LH-2,385/65R22.5,160/158,K,n/a,truck,each,338.44,active,,200,3,5790999158275
+FP-LH2-29580225,FleetPro Distribution,FleetPro LH-2,295/80R22.5,152/148,M,n/a,truck,each,338.7,active,,0,2,5790999995306
+FP-RG-31570225,FleetPro Distribution,FleetPro RG,315/70R22.5,154/150,L,n/a,truck,each,315.5,active,,8,2,5790999340939
+FP-RG-27570225,FleetPro Distribution,FleetPro RG,275/70R22.5,148/145,M,n/a,truck,each,359.66,active,,24,7,5790999529419
+FP-RG-29580225,FleetPro Distribution,FleetPro RG,295/80R22.5,152/148,M,n/a,truck,each,299.13,active,,80,7,5790999161688
+FP-VN-1957516C,FleetPro Distribution,FleetPro Van,195/75R16C,107/105,R,summer,van,each,91.76,active,,200,2,5790999264648
+FP-VN-2056516C,FleetPro Distribution,FleetPro Van,205/65R16C,107/105,R,summer,van,each,112.55,active,,80,2,5790999495660
+FP-VN-2156516C,FleetPro Distribution,FleetPro Van,215/65R16C,109/107,R,summer,van,each,86.24,active,,24,3,5790999663069
+FP-VN-2257015C,FleetPro Distribution,FleetPro Van,225/70R15C,112/110,R,summer,van,each,122.01,active,,80,2,5790999169578
+FP-VN-2356516C,FleetPro Distribution,FleetPro Van,235/65R16C,115/113,R,summer,van,each,116.81,active,,8,2,5790999082617
+FP-VN-2257516C,FleetPro Distribution,FleetPro Van,225/75R16C,121/120,R,summer,van,each,108.7,active,,24,3,5790999254281
+KR-WX-1856515,Kroon Banden BV,Kroon Winter XL,185/65R15,92,H,winter,passenger,each,58.28,active,,0,2,5790999673426
+KR-WX-1956515,Kroon Banden BV,Kroon Winter XL,195/65R15,95,H,winter,passenger,each,62.3,active,,0,7,5790999509619
+KR-WX-2055516,Kroon Banden BV,Kroon Winter XL,205/55R16,94,H,winter,passenger,each,74.84,active,,200,3,5790999396936
+KR-WX-2056016,Kroon Banden BV,Kroon Winter XL,205/60R16,96,H,winter,passenger,each,74.3,active,,8,3,5790999068260
+KR-WX-2155516,Kroon Banden BV,Kroon Winter XL,215/55R16,97,H,winter,passenger,each,70.91,active,,8,3,5790999308052
+KR-WX-2156016,Kroon Banden BV,Kroon Winter XL,215/60R16,99,H,winter,passenger,each,69.17,active,,200,7,5790999846493
+KR-WX-2254517,Kroon Banden BV,Kroon Winter XL,225/45R17,94,H,winter,passenger,each,87.18,active,,80,5,5790999787208
+KR-WX-2255017,Kroon Banden BV,Kroon Winter XL,225/50R17,98,H,winter,passenger,each,84.99,active,,80,7,5790999379724
+KR-WX-2354517,Kroon Banden BV,Kroon Winter XL,235/45R17,97,H,winter,passenger,each,92.2,active,,80,2,5790999125659
+KR-WX-2254018,Kroon Banden BV,Kroon Winter XL,225/40R18,92,H,winter,passenger,each,110.02,active,,80,2,5790999021586
+KR-WX-2454018,Kroon Banden BV,Kroon Winter XL,245/40R18,97,H,winter,passenger,each,109.88,active,,200,7,5790999201919
+KR-WX-2355518,Kroon Banden BV,Kroon Winter XL,235/55R18,104,H,winter,passenger,each,111.19,active,,80,5,5790999231596
+KR-WX-2356018,Kroon Banden BV,Kroon Winter XL,235/60R18,107,H,winter,passenger,each,117.63,active,,8,5,5790999947244
+KR-WX-2554019,Kroon Banden BV,Kroon Winter XL,255/40R19,100,H,winter,passenger,each,140.97,active,,80,3,5790999949835
+KR-ZO-1856515,Kroon Banden BV,Kroon Zomer,185/65R15,88,V,summer,passenger,each,54.79,active,,0,3,5790999262453
+KR-ZO-1956515,Kroon Banden BV,Kroon Zomer,195/65R15,91,V,summer,passenger,each,58.01,active,,8,5,5790999180573
+KR-ZO-2055516,Kroon Banden BV,Kroon Zomer,205/55R16,91,V,summer,passenger,each,66.97,active,,200,2,5790999486545
+KR-ZO-2056016,Kroon Banden BV,Kroon Zomer,205/60R16,92,V,summer,passenger,each,65.77,active,,24,3,5790999551731
+KR-ZO-2155516,Kroon Banden BV,Kroon Zomer,215/55R16,93,V,summer,passenger,each,64.45,active,,0,5,5790999844956
+KR-ZO-2156016,Kroon Banden BV,Kroon Zomer,215/60R16,95,V,summer,passenger,each,68.15,active,,0,3,5790999249669
+KR-ZO-2055017,Kroon Banden BV,Kroon Zomer,205/50R17,89,V,summer,passenger,each,82.91,active,,0,3,5790999739009
+KR-ZO-2254517,Kroon Banden BV,Kroon Zomer,225/45R17,91,V,summer,passenger,each,79.11,active,,200,5,5790999418584
+KR-ZO-2255017,Kroon Banden BV,Kroon Zomer,225/50R17,94,V,summer,passenger,each,80.51,active,,200,5,5790999923590
+KR-ZO-2355518,Kroon Banden BV,Kroon Zomer,235/55R18,100,V,summer,passenger,each,109.69,active,,8,3,5790999032711
+KR-ZO-2356018,Kroon Banden BV,Kroon Zomer,235/60R18,103,V,summer,passenger,each,101.56,active,,8,5,5790999640084
+KR-AW-1856515,Kroon Banden BV,Kroon Allweer,185/65R15,88,V,all-season,passenger,each,60.89,active,,200,7,5790999987325
+KR-AW-1956515,Kroon Banden BV,Kroon Allweer,195/65R15,91,V,all-season,passenger,each,60.96,active,,0,2,5790999806237
+KR-AW-2055516,Kroon Banden BV,Kroon Allweer,205/55R16,91,V,all-season,passenger,each,67.55,active,,0,2,5790999983266
+KR-AW-2156016,Kroon Banden BV,Kroon Allweer,215/60R16,95,V,all-season,passenger,each,67.83,active,,200,7,5790999928410
+KR-AW-2254517,Kroon Banden BV,Kroon Allweer,225/45R17,91,V,all-season,passenger,each,85.2,active,,0,7,5790999806671
+KR-AW-2255017,Kroon Banden BV,Kroon Allweer,225/50R17,94,V,all-season,passenger,each,83.3,active,,80,3,5790999314305
+KR-AW-2355518,Kroon Banden BV,Kroon Allweer,235/55R18,100,V,all-season,passenger,each,107.31,active,,24,2,5790999486842
+KR-AW-2356018,Kroon Banden BV,Kroon Allweer,235/60R18,103,V,all-season,passenger,each,109.23,active,,8,2,5790999802437
+HV-AHPS-1856515,Halvard (BMW approval),Aventura HP ★,185/65R15,88,V,summer,passenger,each,57.71,active,,8,3,5790999536592
+HV-AHPS-1956515,Halvard (BMW approval),Aventura HP ★,195/65R15,91,V,summer,passenger,each,54.34,active,,200,7,5790999780063
+HV-AHPS-2055516,Halvard (BMW approval),Aventura HP ★,205/55R16,91,V,summer,passenger,each,69.63,active,,8,5,5790999369916
+HV-AHPS-2056016,Halvard (BMW approval),Aventura HP ★,205/60R16,92,V,summer,passenger,each,67.03,active,,8,3,5790999001199
+HV-AHPS-2155516,Halvard (BMW approval),Aventura HP ★,215/55R16,93,V,summer,passenger,each,69.45,active,,24,3,5790999000208
+HV-AHPS-2156016,Halvard (BMW approval),Aventura HP ★,215/60R16,95,V,summer,passenger,each,67.91,active,,0,2,5790999953818
+HV-AHPS-2055017,Halvard (BMW approval),Aventura HP ★,205/50R17,89,V,summer,passenger,each,85.94,active,,80,2,5790999333108
+HV-AHPS-2254517,Halvard (BMW approval),Aventura HP ★,225/45R17,91,V,summer,passenger,each,78.95,active,,0,5,5790999712132
+HV-AHPS-2255017,Halvard (BMW approval),Aventura HP ★,225/50R17,94,V,summer,passenger,each,81.1,active,,24,7,5790999405447
+HV-AHPS-2355518,Halvard (BMW approval),Aventura HP ★,235/55R18,100,V,summer,passenger,each,101.4,active,,24,5,5790999987493
+HV-AHPS-2356018,Halvard (BMW approval),Aventura HP ★,235/60R18,103,V,summer,passenger,each,108.81,active,,80,2,5790999681575
+HV-FTZM-2254018,Halvard (Mercedes approval),Fortezza MO,225/40R18,92,Y,summer,passenger,each,146.3,active,,200,3,5790999194266
+HV-FTZM-2354018,Halvard (Mercedes approval),Fortezza MO,235/40R18,95,Y,summer,passenger,each,136.22,active,,8,5,5790999005715
+HV-FTZM-2454018,Halvard (Mercedes approval),Fortezza MO,245/40R18,97,Y,summer,passenger,each,143.24,active,,8,7,5790999958493
+HV-FTZM-2454518,Halvard (Mercedes approval),Fortezza MO,245/45R18,100,Y,summer,passenger,each,149.73,active,,24,3,5790999372114
+HV-FTZM-2553519,Halvard (Mercedes approval),Fortezza MO,255/35R19,96,Y,summer,passenger,each,176.0,active,,200,2,5790999551663
+HV-FTZM-2454019,Halvard (Mercedes approval),Fortezza MO,245/40R19,98,Y,summer,passenger,each,183.08,active,,0,7,5790999053440
+HV-FTZM-2554019,Halvard (Mercedes approval),Fortezza MO,255/40R19,100,Y,summer,passenger,each,174.91,active,,200,3,5790999637282
+HV-FTZM-2753519,Halvard (Mercedes approval),Fortezza MO,275/35R19,100,Y,summer,passenger,each,177.83,active,,200,2,5790999595827
+HV-FTZM-2453520,Halvard (Mercedes approval),Fortezza MO,245/35R20,95,Y,summer,passenger,each,220.45,active,,80,5,5790999277495
+HV-FTZM-2853020,Halvard (Mercedes approval),Fortezza MO,285/30R20,99,Y,summer,passenger,each,206.91,active,,24,7,5790999383448

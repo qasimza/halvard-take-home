@@ -1,0 +1,10 @@
+label_product,label_owner,channel,built_as,construction_note,warranty_route,confidential
+Roadmark Touring 3,Roadmark Autocentres,private,Aventura HP,,retailer,yes
+Roadmark Sport,Roadmark Autocentres,private,17-inch: Aventura Sport; 18-inch: Fortezza; 19-inch: Fortezza,17-inch sizes are built on Aventura Sport; 18- and 19-inch sizes on Fortezza,retailer,yes
+Roadmark 4Season,Roadmark Autocentres,private,Allterra 4S,,retailer,yes
+FleetPro RG,FleetPro Distribution,fleet,Traxion Regional,,distributor,no
+FleetPro Van,FleetPro Distribution,fleet,Cargo Van CV,,distributor,no
+Kroon Winter XL,Kroon Banden BV,regional,Nordis,Reinforced (XL) construction: load index higher than the standard Nordis,halvard,no
+Kroon Zomer,Kroon Banden BV,regional,Aventura HP,,halvard,no
+Aventura HP ★,Halvard (BMW approval),oe,Aventura HP,BMW-approved variant marked with a star; same size and load as Aventura HP,halvard,no
+Fortezza MO,Halvard (Mercedes approval),oe,Fortezza,Mercedes-approved variant; same size and load as Fortezza,halvard,no

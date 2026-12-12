@@ -1,0 +1,672 @@
+case_id,created_at,inbox,contact_email,account_id,subject,type,status,owner,closed_at
+CS-555507,2025-04-01T08:55:19,support@halvard.example,jan@fleetexpresslt.example,A1067,Order CMD-30709,Order Enquiry,Closed,AG04,2025-04-02T12:00:19
+CS-940640,2025-05-04T08:55:19,support@halvard.example,jan@fleetexpresslt.example,A1067,Another question,General Enquiry,Closed,AG04,2025-05-04T14:55:19
+CS-556111,2025-04-02T21:15:57,support@halvard.example,ruud.koch23@mail.example,,Pressures,Tech Question,Closed,AG04,2025-04-03T23:47:57
+CS-535160,2025-04-03T11:09:51,support@halvard.example,news@tyretradeweekly.example,,Tyre Trade Weekly: winter season outlook,,Closed - No Action,AG01,2025-04-03T12:09:51
+CS-728312,2025-04-05T14:15:07,support@halvard.example,emma.jansen78@mail.example,,Tyres for my car,Tech Question,Closed - Stale,AG01,2025-05-05T22:12:07
+CS-575823,2025-04-07T03:27:38,support@halvard.example,thomas.bakker11@mail.example,,Tyres for my car,Tech Question,Closed,AG05,2025-04-07T17:19:38
+CS-288151,2025-04-08T09:03:59,support@halvard.example,thomas.maes5@mail.example,,Document request,Documents,Closed - Phone,AG05,2025-04-08T23:26:59
+CS-680772,2025-04-09T12:25:43,support@halvard.example,ruud@roadmarkautoce.example,A1001,Order,Order Enquiry,Closed,AG04,2025-04-09T22:51:43
+CS-320256,2025-04-09T16:56:41,support@halvard.example,paolo@autoplusgmbh.example,A1025,Credit request,Claims,Closed,Account Management,2025-04-13T18:26:41
+CS-520262,2025-04-09T17:37:16,support@roadmark.example,kevin.bakker71@mail.example,,Tyres worn early,Claims,Closed,Warranty Team,2025-04-12T13:28:16
+CS-436334,2025-04-11T06:58:53,support@halvard.example,anna.schmidt65@mail.example,,Urgent - tyre,Technical Issue,Closed,AG05,2025-04-12T00:12:53
+CS-789059,2025-04-18T08:12:53,support@halvard.example,anna.schmidt65@mail.example,,Complaint,Technical Issue,Closed,Technical Team,2025-04-21T08:12:53
+CS-694823,2025-04-12T21:45:34,support@roadmark.example,gary.muller5@mail.example,,Re: Warranty claim,Claims,Closed,AG02,2025-04-14T06:42:34
+CS-130893,2025-04-14T07:01:15,support@halvard.example,tom@reifenserviceg.example,A1027,Order,Order Enquiry,Closed,AG01,2025-04-15T02:36:15
+CS-729068,2025-04-16T00:53:42,support@halvard.example,ruud@reifenhuisdüss.example,A1028,Credit request,Claims,Closed,Account Management,2025-04-21T23:33:42
+CS-843627,2025-04-16T21:25:08,support@halvard.example,markus@gommedepotsrl.example,A1058,Order ORD-36181,Order Enquiry,Closed,Account Management,2025-04-19T19:52:08
+CS-720856,2025-04-17T03:38:02,support@roadmark.example,pieter.moreau50@mail.example,,Tyres for my car,Tech Question,Closed,AG01,2025-04-18T09:02:02
+CS-387433,2025-04-17T08:00:36,support@halvard.example,marco.meijer37@mail.example,,Tyres worn early,Claims,Closed,AG06,2025-04-18T06:31:36
+CS-853727,2025-04-17T08:05:46,support@halvard.example,paolo.schmidt28@mail.example,,Re: Tyre pressure,Tech Question,Closed,AG06,2025-04-17T23:58:46
+CS-299354,2025-04-17T22:06:08,support@halvard.example,marieke@gommepointsrl.example,A1061,Document request,Documents,Closed,AG04,2025-04-18T10:19:08
+CS-727057,2025-04-19T00:42:49,support@halvard.example,marieke@pneusdirectbv.example,A1018,Order status,Order Enquiry,Closed - Stale,AG03,2025-05-20T08:08:49
+CS-266233,2025-04-19T01:44:48,support@halvard.example,claire.schmidt1@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2025-04-26T05:16:48
+CS-695816,2025-04-19T13:10:36,support@halvard.example,kevin.rossi49@mail.example,,Fitment question,,Closed,AG05,2025-04-24T04:35:36
+CS-236669,2025-04-21T01:50:16,support@halvard.example,giulia@autocentrumcov.example,A1069,Our PO BC-93263,Order Enquiry,Closed,AG02,2025-04-22T08:19:16
+CS-422037,2025-04-21T03:30:39,support@halvard.example,bram@fleetdirectcor.example,A1072,SO-2401140,Order Enquiry,Closed - Phone,AG02,2025-04-22T03:17:39
+CS-703531,2025-04-21T13:45:12,support@roadmark.example,julia@autodepotantwe.example,A1019,Warranty claim,Claims,Closed,AG04,2025-04-21T23:51:12
+CS-698879,2025-04-21T16:47:52,support@halvard.example,thomas@bandenpointein.example,A1013,Warranty claim,Claims,Closed,Warranty Team,2025-04-24T22:36:52
+CS-684084,2025-04-22T00:04:22,support@halvard.example,paolo.vries1@mail.example,,Tyres worn early,Claims,Closed,Warranty Team,2025-04-26T10:48:22
+CS-699998,2025-04-22T03:31:00,support@halvard.example,sophie.rossi9@mail.example,,Warranty claim,,Closed,AG01,2025-04-23T00:44:00
+CS-299912,2025-04-23T02:25:53,support@halvard.example,ruud@bandenpointbv.example,,Load index,Tech Question,Closed,AG06,2025-04-23T19:54:53
+CS-862856,2025-04-23T08:58:42,support@halvard.example,sanne.schmidt48@mail.example,,Which size?,Tech Question,Closed,AG06,2025-04-23T22:14:42
+CS-597897,2025-04-24T04:17:48,support@halvard.example,marco.dubois73@mail.example,,Which size?,Tech Question,Closed - Phone,AG01,2025-04-24T23:41:48
+CS-256919,2025-04-24T11:06:02,support@halvard.example,niamh@autodirectsarl.example,A1048,Tyres worn early,Claims,Closed,AG04,2025-04-24T17:36:02
+CS-974126,2025-04-25T00:27:15,support@halvard.example,paolo.wisniewski43@mail.example,,Re: Urgent - tyre,Technical Issue,Closed,Technical Team,2025-04-28T23:46:15
+CS-454333,2025-04-25T13:59:58,support@halvard.example,helène.bianchi50@mail.example,,Urgent - tyre,Technical Issue,Closed,Technical Team,2025-04-30T23:24:58
+CS-467191,2025-04-27T05:34:41,support@roadmark.example,ruud@roadmarkautoce.example,A1001,Tyres worn early,Claims,Closed,Warranty Team,2025-05-02T12:20:41
+CS-839020,2025-04-27T08:32:52,support@halvard.example,news@tyretradeweekly.example,,Tyre Trade Weekly: winter season outlook,,Closed - No Action,AG01,2025-04-27T12:32:52
+CS-409692,2025-04-28T02:33:08,support@halvard.example,lena@kroonbandenbv.example,A1003,Re: Return,Claims,Closed,Account Management,2025-05-01T22:04:08
+CS-316111,2025-04-28T16:11:32,support@halvard.example,markus.kowalski56@mail.example,,Tyre damage,,Closed,Technical Team,2025-05-02T05:45:32
+CS-269099,2025-04-29T11:53:47,support@halvard.example,ruud.muller62@mail.example,,Pressures,Tech Question,Closed,AG02,2025-04-29T19:38:47
+CS-377071,2025-04-29T13:39:13,support@halvard.example,oliver@tyreplusltd.example,A1073,New order,Order Enquiry,Closed,AG02,2025-04-29T22:48:13
+CS-251590,2025-04-29T18:08:18,support@halvard.example,giulia.bakker66@mail.example,,Warranty claim,Claims,Closed,Warranty Team,2025-05-04T18:25:18
+CS-889595,2025-05-03T08:47:55,support@halvard.example,joris.weber46@mail.example,,Tyre pressure,Tech Question,Closed,AG02,2025-05-03T23:50:55
+CS-570150,2025-05-05T08:31:51,support@halvard.example,piotr@pneusplussarl.example,A1042,Order,Order Enquiry,Closed,AG06,2025-05-06T07:16:51
+CS-783118,2025-05-05T22:46:17,support@halvard.example,oliver@bandenpointbv.example,A1017,Tyres worn early,Claims,Closed,Warranty Team,2025-05-11T23:38:17
+CS-345691,2025-05-06T00:03:38,support@halvard.example,kevin.kowalski84@mail.example,,Tyres for my car,Tech Question,Closed,AG02,2025-05-09T15:43:38
+CS-877256,2025-05-06T07:35:08,support@halvard.example,marco@autodepotltd.example,A1063,Re: Which size?,Tech Question,Closed,AG02,2025-05-07T15:35:08
+CS-441156,2025-05-06T21:19:41,support@halvard.example,niamh.walsh23@mail.example,,Tyre pressure,Tech Question,Closed,AG04,2025-05-07T19:21:41
+CS-378319,2025-05-07T04:56:42,support@halvard.example,paolo.murphy20@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2025-05-09T00:18:42
+CS-312373,2025-05-08T06:54:19,support@halvard.example,jan@truckdirectzwo.example,A1009,Fortezza 245/40R18,Tech Question,Closed,AG03,2025-05-09T11:27:19
+CS-464632,2025-05-13T07:35:07,support@roadmark.example,lena.visser54@mail.example,,Load index,Tech Question,Closed - Stale,AG03,2025-06-12T14:01:07
+CS-377880,2025-05-13T20:38:02,support@halvard.example,marta.visser24@mail.example,,Warranty claim,Claims,Closed,Warranty Team,2025-05-20T03:14:02
+CS-830664,2025-05-13T21:43:18,support@halvard.example,kevin@fleetprodistri.example,,New order,Order Enquiry,Closed,AG06,2025-05-14T05:38:18
+CS-657644,2025-05-14T09:45:37,support@halvard.example,felix.wisniewski17@mail.example,,Warranty claim,Claims,Closed,Warranty Team,2025-05-20T08:44:37
+CS-117188,2025-05-14T09:49:58,support@halvard.example,niamh@autoservicenan.example,A1049,Order status,,Closed,AG01,2025-05-14T20:41:58
+CS-734075,2025-05-14T18:46:54,support@halvard.example,bram@truckpointköln.example,A1036,,Claims,Closed,Account Management,2025-05-16T12:50:54
+CS-393748,2025-05-16T16:51:41,support@halvard.example,tom@reifenserviceg.example,A1027,Traxion Long Haul 2 295/80R22.5,Tech Question,Closed,AG03,2025-05-18T02:13:41
+CS-703887,2025-05-17T17:34:51,support@halvard.example,paolo@autoplusgmbh.example,A1025,Re: CMD-19806,Order Enquiry,Closed,AG04,2025-05-18T12:10:51
+CS-291040,2025-05-17T23:39:24,support@halvard.example,helène@autoexpressgen.example,,Automatic reply: Order,,Closed - No Action,AG02,2025-05-18T20:39:24
+CS-464415,2025-05-18T04:01:17,support@halvard.example,helène@reifendienstpl.example,A1035,Warranty claim,Claims,Closed,AG04,2025-05-18T18:57:17
+CS-582923,2025-05-18T08:51:32,support@halvard.example,emma@vanprobristoll.example,A1068,,Order Enquiry,Closed,AG05,2025-05-18T12:28:32
+CS-558865,2025-05-19T02:52:47,support@halvard.example,markus@fleetproleedsl.example,A1065,Return,Claims,Closed,Account Management,2025-05-21T22:46:47
+CS-501252,2025-05-19T11:47:29,support@halvard.example,paolo@truckdepotgron.example,A1014,Fitment question,Tech Question,Closed - Stale,AG03,2025-06-19T01:37:29
+CS-502053,2025-05-21T01:51:22,support@halvard.example,marco@autopartnergmb.example,A1040,New order,Order Enquiry,Closed,AG01,2025-05-21T12:46:22
+CS-737403,2025-06-07T01:51:22,support@halvard.example,marco@autopartnergmb.example,A1040,Another question,General Enquiry,Closed,AG01,2025-06-07T07:51:22
+CS-236076,2025-05-22T05:19:13,support@halvard.example,anna.maes62@mail.example,,Re: Tyre damage,Technical Issue,Closed,Technical Team,2025-05-30T04:03:13
+CS-399352,2025-05-22T11:42:38,support@halvard.example,helène.smith86@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2025-05-29T05:06:38
+CS-435912,2025-05-22T15:06:03,support@halvard.example,paolo@autoservicespz.example,A1053,Re: SO-2408420,Order Enquiry,Closed,AG02,2025-05-23T03:26:03
+CS-471333,2025-05-22T20:36:36,support@halvard.example,markus@autoservicegmb.example,A1034,SO-2407513,Order Enquiry,Closed,AG03,2025-05-23T00:47:36
+CS-674722,2025-05-22T23:51:55,support@halvard.example,niamh.bakker86@mail.example,,Pressures,Tech Question,Closed,AG04,2025-05-24T02:18:55
+CS-946176,2025-05-23T00:47:02,support@halvard.example,MAILER-DAEMON@halvard.example,,Undeliverable: Delivery update,,Closed - No Action,AG04,2025-05-23T10:47:02
+CS-212321,2025-05-23T10:25:28,support@halvard.example,oliver@tyreplusltd.example,A1073,Our PO BST-16096,Order Enquiry,Closed,AG05,2025-05-24T14:15:28
+CS-832305,2025-05-25T01:27:17,support@halvard.example,anna@fleetplusleeds.example,A1062,Return,Claims,Closed,Account Management,2025-05-26T19:58:17
+CS-126151,2025-05-25T06:47:41,support@halvard.example,emma@reifenserviceg.example,A1027,Where is our order,Order Enquiry,Closed,AG03,2025-05-26T07:02:41
+CS-317597,2025-05-25T08:37:26,support@roadmark.example,jan.brennan63@mail.example,,Tyres worn early,Claims,Closed,AG06,2025-05-25T18:55:26
+CS-822300,2025-05-25T16:35:45,support@halvard.example,marta@autocentrumsrl.example,A1060,SO-2406814,Order Enquiry,Closed,AG01,2025-05-26T09:37:45
+CS-474153,2025-05-26T02:37:17,support@halvard.example,julia.brennan22@mail.example,,Re: Tyre damage,Technical Issue,Closed,Technical Team,2025-06-03T18:53:17
+CS-793404,2025-05-27T17:51:38,support@halvard.example,markus@gommedepotsrl.example,A1058,Order status,Order Enquiry,Closed,AG01,2025-05-28T14:31:38
+CS-616226,2025-05-28T08:48:24,support@halvard.example,tom@pneuspointmetz.example,A1041,Which size?,Tech Question,Closed,AG04,2025-05-29T12:57:24
+CS-901033,2025-05-28T22:15:12,support@halvard.example,gary.lefèvre71@mail.example,,Tyres for my car,,Closed,AG01,2025-05-29T20:37:12
+CS-521023,2025-05-29T00:44:57,support@halvard.example,julia@kroonbandenbv.example,A1003,,Claims,Closed,Warranty Team,2025-06-01T23:35:57
+CS-249329,2025-05-29T02:07:12,support@halvard.example,felix.meijer49@mail.example,,Re: Fitment question,Tech Question,Closed,AG01,2025-06-02T16:47:12
+CS-279589,2025-05-30T21:14:46,support@halvard.example,oliver@roadmarkautoce.example,A1001,Re: SO-2406385,,Closed,AG05,2025-05-31T17:04:46
+CS-616731,2025-06-01T01:44:15,support@halvard.example,pieter.vries46@mail.example,,Tyre pressure,Tech Question,Closed,AG01,2025-06-01T07:10:15
+CS-937731,2025-06-01T06:54:06,support@halvard.example,marieke@autopartnerltd.example,A1071,Order status,Order Enquiry,Closed,AG01,2025-06-01T17:47:06
+CS-654723,2025-06-04T01:38:41,support@halvard.example,felix.jansen47@mail.example,,Tyres worn early,,Closed,AG02,2025-06-04T17:03:41
+CS-455981,2025-06-06T15:11:28,support@halvard.example,gary.lefèvre19@mail.example,,Pressures,Tech Question,Closed,AG05,2025-06-06T22:14:28
+CS-966179,2025-06-07T15:06:52,support@halvard.example,ruud@vanprobristoll.example,A1068,Credit request,Claims,Closed,Account Management,2025-06-09T01:20:52
+CS-579707,2025-06-09T06:00:13,support@halvard.example,julia.bianchi36@mail.example,,Aventura Sport 215/45R17,Tech Question,Closed,AG06,2025-06-10T10:58:13
+CS-774288,2025-06-09T16:13:01,support@halvard.example,oliver@tyreplusltd.example,A1073,Return,Claims,Closed - Phone,AG01,2025-06-10T02:34:01
+CS-404169,2025-06-12T23:57:41,support@halvard.example,marco.schmidt40@mail.example,,Warranty claim,Claims,Closed - Phone,AG05,2025-06-13T14:12:41
+CS-803940,2025-06-13T18:48:30,support@halvard.example,emma.moreau76@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2025-06-16T05:38:30
+CS-117338,2025-06-16T17:46:30,support@halvard.example,anna@oponydirectwro.example,A1055,Re: Credit request,Claims,Closed,Account Management,2025-06-19T00:52:30
+CS-908547,2025-06-17T23:20:24,support@halvard.example,paolo.jansen71@mail.example,,Warranty claim,Claims,Closed,Warranty Team,2025-06-22T16:19:24
+CS-298792,2025-06-20T17:17:00,support@halvard.example,niamh@autoservicenan.example,A1049,CMD-28971,Order Enquiry,Closed,AG02,2025-06-21T18:04:00
+CS-652211,2025-06-20T18:08:37,support@halvard.example,tom@autodepotreims.example,A1045,Warranty claim,Claims,Closed,Warranty Team,2025-06-27T15:59:37
+CS-699121,2025-06-21T08:53:43,support@halvard.example,sophie.visser72@mail.example,,Tyre pressure,Tech Question,Closed,AG01,2025-06-21T20:04:43
+CS-359025,2025-06-22T07:01:31,support@halvard.example,markus@autocentrumcov.example,A1069,Return,Claims,Closed,Account Management,2025-06-29T11:48:31
+CS-625738,2025-06-23T19:07:53,support@halvard.example,lena@reifendienstpr.example,,Order status,Order Enquiry,Closed,AG04,2025-06-24T19:50:53
+CS-836743,2025-06-25T09:49:18,support@halvard.example,emma.peeters93@mail.example,,Tyres for my car,,Closed,AG02,2025-06-25T21:40:18
+CS-381404,2025-07-16T09:49:18,support@halvard.example,emma.peeters93@mail.example,,Another question,General Enquiry,Closed,AG02,2025-07-16T15:49:18
+CS-895959,2025-06-25T23:44:42,support@halvard.example,julia.smith58@mail.example,,Re: Tyres worn early,Claims,Closed,AG04,2025-06-26T12:59:42
+CS-119607,2025-06-26T11:50:07,support@halvard.example,marco@fleetexpresslt.example,A1067,Where is our order,,Closed,AG05,2025-06-27T10:04:07
+CS-254864,2025-07-05T17:04:07,support@halvard.example,marco@fleetexpresslt.example,A1067,Follow-up,,Closed,Order Desk,2025-07-07T17:04:07
+CS-192924,2025-06-26T20:49:51,support@halvard.example,kevin@fleetprodistri.example,A1002,Credit request,Claims,Closed,Account Management,2025-07-03T11:21:51
+CS-466497,2025-06-26T22:37:17,support@halvard.example,markus@autoservicegmb.example,A1034,Return,Claims,Closed - Phone,AG06,2025-06-28T01:08:17
+CS-478539,2025-06-27T04:26:12,support@halvard.example,lena@autopluseindho.example,A1012,Credit request,Claims,Closed,Account Management,2025-06-30T10:17:12
+CS-895842,2025-06-27T10:16:00,support@halvard.example,sophie.meijer30@mail.example,,,Claims,Closed,AG02,2025-06-27T22:41:00
+CS-131937,2025-06-30T15:23:17,support@halvard.example,jan.jansen95@mail.example,,Re: Fitment question,Tech Question,Closed,AG05,2025-07-01T08:48:17
+CS-962499,2025-06-30T16:47:06,support@halvard.example,marta@oponyhuiskrakó.example,A1050,New order,Order Enquiry,Closed,AG04,2025-07-01T16:19:06
+CS-604423,2025-07-02T07:55:04,support@halvard.example,gary@bandenserviced.example,A1004,Order status,Order Enquiry,Closed,AG03,2025-07-02T13:40:04
+CS-726716,2025-07-02T12:21:59,support@halvard.example,lena@truckexpressei.example,A1011,FleetPro LH-2,,Closed,AG03,2025-07-03T00:51:59
+CS-310718,2025-07-03T14:08:51,support@halvard.example,marco.lefèvre46@mail.example,,Warranty claim,Claims,Closed,Warranty Team,2025-07-07T07:07:51
+CS-955190,2025-07-03T16:03:48,support@halvard.example,dave.hoffmann84@mail.example,,Pressures,Tech Question,Closed,AG06,2025-07-04T04:18:48
+CS-475913,2025-07-05T23:55:03,support@halvard.example,sophie.kowalski82@mail.example,,Tyres for my car,Tech Question,Closed,AG03,2025-07-06T20:59:03
+CS-741065,2025-07-06T01:53:45,support@halvard.example,lena@kroonbandenbv.example,,Document request,Documents,Closed,Account Management,2025-07-09T10:43:45
+CS-272533,2025-07-06T06:49:10,support@halvard.example,kevin@fleetprodistri.example,,Automatic reply: Order,,Closed - No Action,AG01,2025-07-06T23:49:10
+CS-133195,2025-07-06T10:27:45,support@halvard.example,felix.visser87@mail.example,,Warranty claim,Claims,Closed - Phone,AG04,2025-07-06T23:16:45
+CS-101915,2025-07-07T09:55:14,support@halvard.example,sanne@autodepotbv.example,A1005,Re: Credit request,Claims,Closed,Account Management,2025-07-11T15:17:14
+CS-712174,2025-07-08T05:47:36,support@halvard.example,joris.rossi56@mail.example,,Pressures,Tech Question,Closed,AG05,2025-07-09T06:49:36
+CS-407987,2025-07-08T07:00:05,support@halvard.example,markus@autoservicegmb.example,,PO-15281,Order Enquiry,Closed,AG04,2025-07-09T02:52:05
+CS-567354,2025-07-08T15:20:17,support@halvard.example,sanne.maes41@mail.example,,Tyres for my car,Tech Question,Closed,AG03,2025-07-09T05:34:17
+CS-454947,2025-07-09T23:57:44,support@halvard.example,jan.hoffmann23@mail.example,,Warranty claim,Claims,Closed,AG01,2025-07-11T06:24:44
+CS-384170,2025-07-10T08:23:48,support@halvard.example,markus.peeters23@mail.example,,Load index,Tech Question,Closed,AG03,2025-07-11T14:08:48
+CS-577119,2025-07-10T19:08:11,support@halvard.example,bram@fleetdirectcor.example,A1072,Re: Return,Claims,Closed,Account Management,2025-07-16T02:36:11
+CS-735907,2025-07-10T22:12:02,support@halvard.example,luc.weber54@mail.example,,Load index,Tech Question,Closed,AG06,2025-07-11T22:00:02
+CS-167888,2025-07-11T12:14:01,support@halvard.example,sanne@tyreexpressltd.example,,Tyres worn early,Claims,Closed,Warranty Team,2025-07-17T05:23:01
+CS-810220,2025-07-11T12:25:07,support@halvard.example,lena@reifenpointgmb.example,A1032,Order,Order Enquiry,Closed,Account Management,2025-07-18T20:08:07
+CS-493775,2025-07-13T04:25:22,support@halvard.example,felix.kowalski99@mail.example,,Pressures,Tech Question,Closed,AG02,2025-07-13T22:49:22
+CS-129494,2025-07-13T08:40:32,support@halvard.example,ruud@vanprobristoll.example,A1068,Return,Claims,Closed,Account Management,2025-07-19T20:10:32
+CS-424368,2025-08-01T08:40:32,support@halvard.example,ruud@vanprobristoll.example,A1068,Another question,General Enquiry,Closed,AG02,2025-08-01T14:40:32
+CS-500522,2025-07-14T13:21:04,support@halvard.example,paolo@autoservicespz.example,A1053,SO-2405924,Order Enquiry,Closed,AG03,2025-07-15T19:49:04
+CS-760288,2025-07-15T16:04:05,support@halvard.example,tom@reifenserviceg.example,A1027,Warranty claim,Claims,Closed,Warranty Team,2025-07-19T03:26:05
+CS-158501,2025-07-16T09:55:09,support@roadmark.example,piotr.visser10@mail.example,,,Tech Question,Closed,AG06,2025-07-17T17:08:09
+CS-810110,2025-07-16T20:59:51,support@halvard.example,news@tyretradeweekly.example,,Tyre Trade Weekly: winter season outlook,,Closed - No Action,AG02,2025-07-17T22:59:51
+CS-242092,2025-07-18T20:45:02,support@halvard.example,gary@reifendienstex.example,A1033,Where is our order,,Closed,AG01,2025-07-22T07:51:02
+CS-991403,2025-07-19T17:26:38,support@halvard.example,kevin.hoffmann68@mail.example,,Fitment question,,Closed,AG02,2025-07-23T14:09:38
+CS-490759,2025-07-20T05:50:39,support@halvard.example,news@tyretradeweekly.example,,Tyre Trade Weekly: winter season outlook,,Closed - No Action,AG02,2025-07-21T06:50:39
+CS-255985,2025-07-21T15:05:58,support@halvard.example,julia@kroonbandenbv.example,A1003,Return,Claims,Closed,Account Management,2025-07-24T20:37:58
+CS-592891,2025-07-21T19:56:33,support@halvard.example,markus.wisniewski84@mail.example,,Sport Plus 285/30R20,Tech Question,Closed,AG06,2025-07-23T00:23:33
+CS-414082,2025-07-21T21:09:13,support@halvard.example,luc.moreau46@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2025-07-28T06:43:13
+CS-623776,2025-07-22T03:08:51,support@halvard.example,news@tyretradeweekly.example,,Tyre Trade Weekly: winter season outlook,,Closed - No Action,AG03,2025-07-23T03:08:51
+CS-494562,2025-07-23T07:08:00,support@halvard.example,piotr@pneusplussarl.example,A1042,Order,Order Enquiry,Closed,Account Management,2025-07-28T15:14:00
+CS-323198,2025-07-23T21:44:59,support@roadmark.example,pieter@truckcentrumgm.example,A1031,Tyres worn early,Claims,Closed,AG02,2025-07-25T03:08:59
+CS-643607,2025-07-24T00:16:51,support@halvard.example,kevin@fleetprodistri.example,A1002,Invoice copy,,Closed,AG01,2025-07-25T10:11:51
+CS-334395,2025-07-24T19:49:01,support@halvard.example,bram.maes39@mail.example,,Pressures,Tech Question,Closed,AG05,2025-07-25T11:47:01
+CS-911350,2025-07-25T20:35:44,support@halvard.example,anna@oponydirectwro.example,,Warranty claim,,Closed,AG03,2025-07-26T22:52:44
+CS-941322,2025-07-26T18:40:45,support@halvard.example,marta@reifenpointgmb.example,,,Claims,Closed - Phone,AG01,2025-07-28T03:21:45
+CS-894411,2025-07-27T07:54:31,support@roadmark.example,helène.muller58@mail.example,,Warranty claim,,Closed,AG03,2025-07-28T16:54:31
+CS-335646,2025-07-28T03:49:03,support@halvard.example,niamh@autopartnergmb.example,A1040,,Claims,Closed,Account Management,2025-08-03T16:02:03
+CS-514914,2025-07-28T03:52:03,support@halvard.example,niamh@autopartnergmb.example,A1040,,,Closed - Duplicate,AG03,2025-07-28T04:52:03
+CS-257694,2025-07-28T04:02:02,support@halvard.example,sophie.hoffmann5@mail.example,,Warranty claim,,Closed,Warranty Team,2025-08-01T03:43:02
+CS-618978,2025-07-28T21:20:56,support@halvard.example,kevin@fleetprodistri.example,A1002,Credit request,Claims,Closed,Account Management,2025-08-01T14:13:56
+CS-961463,2025-07-28T23:40:30,support@halvard.example,kevin.bakker74@mail.example,,,Tech Question,Closed,AG06,2025-07-29T15:11:30
+CS-145912,2025-07-29T02:53:45,support@halvard.example,bram@reifendienstpr.example,A1023,Order status,Order Enquiry,Closed,AG01,2025-07-29T18:24:45
+CS-756861,2025-07-29T15:25:21,support@halvard.example,agnieszka@autoexpressgmb.example,,Sport Plus 285/30R20,Tech Question,Closed,AG01,2025-07-30T03:12:21
+CS-142174,2025-07-30T10:08:37,support@halvard.example,growth@seo-rocket.example,,Tyre Trade Weekly: winter season outlook,,Closed - No Action,AG02,2025-07-31T06:08:37
+CS-444955,2025-07-30T17:24:38,support@halvard.example,tom@pneusprolyonsa.example,A1043,Return,Claims,Closed,Account Management,2025-08-02T23:23:38
+CS-834396,2025-08-01T08:12:46,support@halvard.example,emma@autodepotbv.example,A1005,Traxion Regional 315/70R22.5,Tech Question,Closed,Technical Team,2025-08-12T05:34:46
+CS-201820,2025-08-02T06:12:39,support@halvard.example,kevin@gommepointsrl.example,A1061,Fitment question,Tech Question,Closed,AG02,2025-08-03T10:09:39
+CS-246244,2025-08-02T09:58:25,support@halvard.example,news@tyretradeweekly.example,,Invitation: Fleet Expo 2027 exhibitor packages,,Closed - No Action,AG06,2025-08-02T14:58:25
+CS-769466,2025-08-06T19:47:14,support@roadmark.example,bram.moreau7@mail.example,,Tyres worn early,,Closed,AG06,2025-08-08T06:44:14
+CS-222737,2025-08-08T10:52:52,support@halvard.example,luc@bandenpartnera.example,A1020,Credit request,,Closed,Account Management,2025-08-12T00:24:52
+CS-396596,2025-08-10T01:49:26,support@halvard.example,joris.murphy60@mail.example,,Tyres for my car,Tech Question,Closed,AG06,2025-08-10T22:16:26
+CS-863214,2025-08-10T18:53:07,support@halvard.example,luc.peeters51@mail.example,,Urgent - tyre,Technical Issue,Closed,Technical Team,2025-08-17T07:44:07
+CS-504077,2025-08-10T22:17:25,support@halvard.example,marieke@reifendirectst.example,A1030,Return,Claims,Closed - Phone,AG04,2025-08-11T03:17:25
+CS-213450,2025-08-11T02:09:23,support@halvard.example,emma@autodepotbv.example,A1005,Credit request,Claims,Closed,AG02,2025-08-12T08:28:23
+CS-774457,2025-08-11T07:05:51,support@halvard.example,ruud@bandenpointbv.example,A1017,Order status,,Closed,AG02,2025-08-11T18:11:51
+CS-652530,2025-09-17T07:05:51,support@halvard.example,ruud@bandenpointbv.example,A1017,Another question,General Enquiry,Closed,AG02,2025-09-17T13:05:51
+CS-545906,2025-08-12T23:04:30,support@halvard.example,sophie@autodepotbv.example,A1005,Which size?,,Closed,AG02,2025-08-14T05:51:30
+CS-832350,2025-08-13T22:34:26,support@halvard.example,bram@reifendienstpr.example,,Automatic reply: Re: your quote,,Closed - No Action,AG05,2025-08-14T01:34:26
+CS-676004,2025-08-16T17:43:25,support@halvard.example,emma.weber62@mail.example,,Tyres worn early,Claims,Closed,Warranty Team,2025-08-19T21:07:25
+CS-108070,2025-08-16T20:07:08,support@halvard.example,jan.weber26@mail.example,,Tyre pressure,,Closed,AG02,2025-08-17T07:54:08
+CS-480263,2025-08-18T05:56:29,support@halvard.example,niamh.schmidt66@mail.example,,Traxion Long Haul 2 295/80R22.5,,Closed,AG03,2025-08-18T20:39:29
+CS-536229,2025-08-18T19:25:21,support@halvard.example,pieter@truckcentrumgm.example,A1031,SO-2407245,Order Enquiry,Closed,AG05,2025-08-19T10:05:21
+CS-595104,2025-08-18T20:30:18,support@halvard.example,news@tyretradeweekly.example,,Boost your website ranking,,Closed - No Action,AG01,2025-08-19T07:30:18
+CS-254419,2025-08-18T22:20:35,support@halvard.example,lena@oponydepotpozn.example,A1054,SO-2406965,Order Enquiry,Closed,AG02,2025-08-20T03:49:35
+CS-858502,2025-08-19T06:38:35,support@halvard.example,tom@autodepotreims.example,A1045,Re: Order status,Order Enquiry,Closed,AG02,2025-08-20T11:40:35
+CS-191524,2025-08-20T03:10:08,support@halvard.example,marta@oponyhuiskrakó.example,A1050,Return,Claims,Closed,Account Management,2025-08-22T23:08:08
+CS-405789,2025-08-20T06:44:53,support@halvard.example,ruud@reifenhuisdüss.example,A1028,SO-2408509,Order Enquiry,Closed,AG03,2025-08-20T13:46:53
+CS-547848,2025-08-20T12:18:49,support@halvard.example,tom@ogumienieservi.example,A1051,,Order Enquiry,Closed,AG03,2025-08-21T05:26:49
+CS-795203,2025-08-21T05:18:38,support@halvard.example,tom@autocentrumsrl.example,A1060,New order,Order Enquiry,Closed,AG05,2025-08-21T20:35:38
+CS-928659,2025-08-31T00:35:38,support@halvard.example,tom@autocentrumsrl.example,A1060,Follow-up,General Enquiry,Closed,Account Management,2025-09-04T00:35:38
+CS-644476,2025-08-23T16:27:13,support@halvard.example,marta@bandenpartnera.example,A1020,Bestelling,Order Enquiry,Closed - Phone,AG01,2025-08-24T07:04:13
+CS-107841,2025-08-24T12:18:57,support@halvard.example,news@tyretradeweekly.example,,Invitation: Fleet Expo 2027 exhibitor packages,,Closed - No Action,AG01,2025-08-24T14:18:57
+CS-526983,2025-08-24T23:27:27,support@halvard.example,paolo.koch64@mail.example,,Fitment question,Tech Question,Closed,Technical Team,2025-08-31T08:40:27
+CS-768928,2025-08-25T07:31:08,support@halvard.example,tom@reifenserviceg.example,A1027,Order,Order Enquiry,Closed,AG04,2025-08-26T03:49:08
+CS-974077,2025-08-26T08:18:58,support@halvard.example,sanne@autodepotbv.example,A1005,Order status,Order Enquiry,Closed,AG02,2025-08-26T17:58:58
+CS-554806,2025-08-27T17:20:55,support@halvard.example,marieke@truckdirectzwo.example,A1009,Tyres for my car,Tech Question,Closed,AG01,2025-08-28T15:19:55
+CS-453590,2025-08-28T16:28:18,support@halvard.example,anna@fleetplusleeds.example,A1062,Document request,Order Enquiry,Closed,AG06,2025-08-29T00:10:18
+CS-107736,2025-08-29T15:17:56,support@halvard.example,marieke@truckdepotgron.example,A1014,Return,,Closed,Account Management,2025-09-02T22:44:56
+CS-122882,2025-08-30T10:10:20,support@halvard.example,emma.weber17@mail.example,,Warranty claim,,Closed,Warranty Team,2025-09-05T11:56:20
+CS-504945,2025-08-31T04:50:40,support@halvard.example,jan@reifenpointgmb.example,A1032,Return,Claims,Closed,Account Management,2025-09-08T11:23:40
+CS-276032,2025-09-01T00:28:45,support@halvard.example,oliver.ricci4@mail.example,,Warranty claim,Claims,Closed,Warranty Team,2025-09-06T13:05:45
+CS-669252,2025-09-01T04:43:27,support@halvard.example,marieke.kowalski58@mail.example,,Tyres for my car,Tech Question,Closed,AG01,2025-09-02T06:14:27
+CS-129729,2025-09-01T06:05:21,support@halvard.example,giulia@autocentrumcov.example,A1069,Our PO ORD-36655,Order Enquiry,Closed,AG04,2025-09-01T09:27:21
+CS-603799,2025-09-08T18:27:21,support@halvard.example,giulia@autocentrumcov.example,A1069,Complaint,,Closed,Account Management,2025-09-12T18:27:21
+CS-395994,2025-09-01T13:05:12,support@halvard.example,agnieszka.moreau19@mail.example,,Urgent - tyre,Technical Issue,Closed,Technical Team,2025-09-06T04:47:12
+CS-349451,2025-09-02T17:22:09,support@halvard.example,news@tyretradeweekly.example,,Tyre Trade Weekly: winter season outlook,,Closed - No Action,AG01,2025-09-03T11:22:09
+CS-721104,2025-09-02T22:18:06,support@halvard.example,marieke@reifendirectst.example,A1030,Order,Order Enquiry,Closed,AG06,2025-09-03T23:35:06
+CS-554375,2025-09-03T17:14:31,support@halvard.example,felix@oponydepotpozn.example,A1054,Re: Warranty claim,,Closed,AG03,2025-09-04T06:59:31
+CS-854749,2025-09-05T07:36:03,support@halvard.example,ruud@roadmarkautoce.example,A1001,Re: Credit request,Claims,Closed,Account Management,2025-09-08T07:26:03
+CS-745178,2025-09-06T22:47:21,support@halvard.example,events@fleetexpo.example,,Boost your website ranking,,Closed - No Action,AG05,2025-09-07T20:47:21
+CS-655238,2025-09-07T17:29:36,support@halvard.example,luc@oponyhuiskrakó.example,A1050,Credit request,,Closed,Account Management,2025-09-12T02:54:36
+CS-947731,2025-09-09T22:44:33,support@halvard.example,oliver@tyreplusltd.example,A1073,Warranty claim,Claims,Closed,Warranty Team,2025-09-13T16:23:33
+CS-744398,2025-09-09T22:47:33,support@halvard.example,oliver@tyreplusltd.example,A1073,Warranty claim,,Closed - Duplicate,AG01,2025-09-09T23:47:33
+CS-493279,2025-09-11T18:37:47,support@halvard.example,ruud.jansen23@mail.example,,Load index,Tech Question,Closed,AG05,2025-09-12T01:42:47
+CS-519282,2025-09-12T23:53:29,support@halvard.example,marieke@gommepointsrl.example,A1061,Warranty claim,Claims,Closed,AG01,2025-09-14T01:43:29
+CS-214908,2025-09-14T01:10:15,support@halvard.example,anna.ricci47@mail.example,,Re: Urgent - tyre,Technical Issue,Closed,Technical Team,2025-09-19T08:47:15
+CS-337701,2025-09-15T18:01:47,support@halvard.example,agnieszka@reifendienstpr.example,,Document request,,Closed,AG06,2025-09-16T19:27:47
+CS-100787,2025-09-16T14:32:16,support@halvard.example,julia@autodepotantwe.example,A1019,Tyres worn early,Claims,Closed - Phone,AG02,2025-09-17T07:06:16
+CS-418391,2025-09-16T14:36:16,support@halvard.example,julia@autodepotantwe.example,A1019,Tyres worn early,,Closed - Duplicate,AG02,2025-09-16T15:36:16
+CS-519610,2025-09-17T13:48:20,support@halvard.example,news@tyretradeweekly.example,,Boost your website ranking,,Closed - No Action,AG02,2025-09-18T01:48:20
+CS-808207,2025-09-18T11:07:23,support@halvard.example,julia.murphy25@mail.example,,Fitment question,Tech Question,Closed,AG03,2025-09-18T21:38:23
+CS-692324,2025-10-21T11:07:23,support@halvard.example,julia.murphy25@mail.example,,Another question,General Enquiry,Closed,AG03,2025-10-21T17:07:23
+CS-455711,2025-09-19T09:06:14,support@halvard.example,gary@bandenserviced.example,A1004,Return,Claims,Closed,Account Management,2025-09-21T08:11:14
+CS-741919,2025-09-20T08:51:42,support@halvard.example,ruud.walsh37@mail.example,,Re: Pressures,Tech Question,Closed,AG03,2025-09-20T16:50:42
+CS-217270,2025-09-22T16:17:37,support@halvard.example,sanne.bakker21@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2025-09-27T03:50:37
+CS-964600,2025-09-23T20:11:19,support@halvard.example,MAILER-DAEMON@halvard.example,,Undeliverable: Invoice request,,Closed - No Action,AG06,2025-09-24T12:11:19
+CS-353347,2025-09-24T21:41:53,support@halvard.example,jan@reifenpointgmb.example,A1032,Return,Claims,Closed,Account Management,2025-09-26T16:00:53
+CS-408979,2025-09-25T01:55:23,support@halvard.example,markus@autoservicegmb.example,A1034,Where is our order,Order Enquiry,Closed - Phone,AG03,2025-09-25T11:11:23
+CS-316902,2025-09-25T07:14:56,support@halvard.example,marta@reifenpluslinz.example,A1038,SO-2403365,Order Enquiry,Closed,AG04,2025-09-25T14:04:56
+CS-270150,2025-09-25T09:46:34,support@roadmark.example,giulia.brennan33@mail.example,,Warranty claim,,Closed - Phone,AG02,2025-09-26T02:56:34
+CS-987652,2025-09-26T05:49:10,support@halvard.example,emma.dubois77@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2025-10-02T02:01:10
+CS-493615,2025-09-26T22:25:42,support@halvard.example,anna.dubois24@mail.example,,Urgent - tyre,Technical Issue,Closed,Technical Team,2025-10-03T06:44:42
+CS-531135,2025-09-28T14:41:52,support@halvard.example,jan@gommedirectsrl.example,A1057,New order,Order Enquiry,Closed,AG02,2025-09-29T02:46:52
+CS-556338,2025-10-02T12:19:20,support@halvard.example,claire.kowalski20@mail.example,,Speed rating,Tech Question,Closed,AG04,2025-10-03T01:03:20
+CS-272167,2025-10-02T21:47:05,support@roadmark.example,agnieszka.muller8@mail.example,,Fitment question,Tech Question,Closed,AG04,2025-10-03T13:17:05
+CS-765253,2025-10-03T01:03:24,support@halvard.example,sophie.kowalski85@mail.example,,Allterra 4S 235/55R18,Tech Question,Closed,AG06,2025-10-04T09:11:24
+CS-538100,2025-10-04T02:05:21,support@halvard.example,sanne.peeters98@mail.example,,Tyre pressure,Tech Question,Closed,AG01,2025-10-04T13:03:21
+CS-525531,2025-10-05T12:13:47,support@halvard.example,emma.bianchi60@mail.example,,Tyres for my car,Tech Question,Closed,AG01,2025-10-06T03:24:47
+CS-902943,2025-10-06T00:34:00,support@halvard.example,growth@seo-rocket.example,,Invitation: Fleet Expo 2027 exhibitor packages,,Closed - No Action,AG06,2025-10-06T20:34:00
+CS-919748,2025-10-07T20:05:24,support@halvard.example,tom.meijer30@mail.example,,Tyre damage,Technical Issue,Closed,AG03,2025-10-08T18:32:24
+CS-702960,2025-10-08T04:06:49,support@roadmark.example,sanne.bianchi51@mail.example,,Which size?,Tech Question,Closed,AG03,2025-10-08T15:13:49
+CS-802246,2025-10-09T22:31:38,support@halvard.example,agnieszka.wisniewski98@mail.example,,Urgent - tyre,Technical Issue,Closed,Technical Team,2025-10-16T11:48:38
+CS-751410,2025-10-10T15:06:57,support@halvard.example,lena@pneumaticicent.example,A1059,BST-32621,,Closed,AG02,2025-10-10T21:55:57
+CS-660894,2025-10-12T23:08:17,support@halvard.example,oliver@roadmarkautoce.example,A1001,Order,Order Enquiry,Closed,AG04,2025-10-13T15:35:17
+CS-813068,2025-10-13T04:14:48,support@halvard.example,pieter@autocentrumbru.example,A1016,Invoice copy,Documents,Closed,AG01,2025-10-13T23:06:48
+CS-410639,2025-10-27T04:14:48,support@halvard.example,pieter@autocentrumbru.example,A1016,Another question,General Enquiry,Closed,AG01,2025-10-27T10:14:48
+CS-549950,2025-10-14T01:46:06,support@roadmark.example,marieke.koch52@mail.example,,Tyres for my car,Tech Question,Closed,AG04,2025-10-14T23:23:06
+CS-331634,2025-10-14T15:21:10,support@halvard.example,anna.wisniewski91@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2025-10-20T00:02:10
+CS-512607,2025-10-14T21:28:52,support@halvard.example,gary@reifendienstpa.example,A1026,Credit request,Claims,Closed,Account Management,2025-10-16T13:28:52
+CS-271587,2025-10-15T02:16:53,support@halvard.example,tom@autocentrumsrl.example,A1060,PO-23200,,Closed,Account Management,2025-10-19T17:38:53
+CS-688971,2025-10-18T00:04:05,support@halvard.example,anna@bandenexpressz.example,A1006,Re: SO-2409870,,Closed,AG02,2025-10-18T16:41:05
+CS-891391,2025-10-18T19:11:17,support@halvard.example,marta@oponyhuiskrakó.example,A1050,,Order Enquiry,Closed,AG06,2025-10-18T23:06:17
+CS-718766,2025-10-19T06:12:31,support@halvard.example,giulia.vries45@mail.example,,Tyres worn early,Claims,Closed,Warranty Team,2025-10-24T19:52:31
+CS-372057,2025-10-19T16:17:10,support@halvard.example,lena.murphy78@mail.example,,Tyres worn early,Claims,Closed,AG02,2025-10-20T00:50:10
+CS-426971,2025-10-19T22:40:24,support@halvard.example,sanne@tyreexpressltd.example,A1066,,Order Enquiry,Closed,AG03,2025-10-20T12:23:24
+CS-800366,2025-10-20T08:16:57,support@halvard.example,marco.smith14@mail.example,,Pressures,Tech Question,Closed - Phone,AG05,2025-10-20T18:35:57
+CS-292887,2025-10-20T16:31:27,support@halvard.example,oliver@reifenhuishann.example,A1037,Where is our order,Order Enquiry,Closed,AG04,2025-10-21T00:42:27
+CS-244334,2025-10-21T07:55:21,support@roadmark.example,oliver.dubois46@mail.example,,Pressures,Tech Question,Closed,AG05,2025-10-22T07:13:21
+CS-374962,2025-10-21T11:12:57,support@halvard.example,marieke.bakker96@mail.example,,Which size?,Tech Question,Closed,AG01,2025-10-22T10:05:57
+CS-513196,2025-10-22T02:30:44,support@halvard.example,growth@seo-rocket.example,,Boost your website ranking,,Closed - No Action,AG04,2025-10-22T16:30:44
+CS-293727,2025-10-22T08:40:24,support@halvard.example,jan@fleetexpresslt.example,A1067,Re: Speed rating,Tech Question,Closed,AG03,2025-10-23T08:31:24
+CS-418320,2025-10-22T15:21:46,support@halvard.example,bram.brennan47@mail.example,,Pressures,,Closed,AG06,2025-10-22T23:19:46
+CS-391562,2025-10-24T00:15:20,support@halvard.example,niamh.visser17@mail.example,,Which size?,Tech Question,Closed,AG03,2025-10-25T03:25:20
+CS-829738,2025-10-24T09:39:44,support@halvard.example,emma@reifenserviceg.example,A1027,Fitment question,Tech Question,Closed,AG06,2025-10-24T17:57:44
+CS-666847,2025-10-27T03:57:44,support@halvard.example,emma@reifenserviceg.example,A1027,Wrong information,Tech Question,Closed,Technical Team,2025-10-28T03:57:44
+CS-926176,2025-10-25T02:06:16,support@halvard.example,agnieszka.visser42@mail.example,,,,Closed - Phone,AG03,2025-10-26T11:09:16
+CS-684749,2025-10-26T02:34:18,support@halvard.example,ruud@roadmarkautoce.example,A1001,New order,Order Enquiry,Closed,AG04,2025-10-26T07:43:18
+CS-739579,2025-10-28T00:13:13,support@roadmark.example,sanne@tyreexpressltd.example,A1066,Tyres worn early,Claims,Closed,AG06,2025-10-28T12:55:13
+CS-577669,2025-10-28T02:05:55,support@halvard.example,kevin@fleetprodistri.example,,Ons ordernummer ZAM-97881,Order Enquiry,Closed,AG03,2025-10-28T08:11:55
+CS-418523,2025-10-28T22:10:06,support@halvard.example,marieke@fleetproleedsl.example,A1065,New order,Order Enquiry,Closed - Phone,AG01,2025-10-30T02:42:06
+CS-440288,2025-10-29T15:46:44,support@halvard.example,emma.peeters66@mail.example,,Urgent - tyre,Technical Issue,Closed,Technical Team,2025-11-01T00:33:44
+CS-127040,2025-10-30T02:44:16,support@halvard.example,marco@fleetexpresslt.example,A1067,SO-2400059,Order Enquiry,Closed,AG04,2025-10-30T07:36:16
+CS-425222,2025-10-30T02:47:16,support@halvard.example,marco@fleetexpresslt.example,A1067,SO-2400059,,Closed - Duplicate,AG04,2025-10-30T03:47:16
+CS-300479,2025-10-31T06:26:46,support@halvard.example,giulia.dubois99@mail.example,,Load index,Tech Question,Closed,AG04,2025-11-01T05:40:46
+CS-362222,2025-11-01T14:23:45,support@halvard.example,gary@reifendienstpa.example,A1026,SO-2407535,Order Enquiry,Closed,AG02,2025-11-01T23:13:45
+CS-751432,2025-11-01T22:25:43,support@halvard.example,anna@fleetplusleeds.example,A1062,Order,Order Enquiry,Closed,AG02,2025-11-02T16:38:43
+CS-341488,2025-11-01T23:22:01,support@roadmark.example,felix.muller33@mail.example,,Fitment question,Tech Question,Closed,AG01,2025-11-02T07:09:01
+CS-267426,2025-11-02T01:04:30,support@halvard.example,paolo@autoservicespz.example,A1053,Credit request,,Closed,Account Management,2025-11-07T05:23:30
+CS-607105,2025-11-03T12:38:26,support@halvard.example,jan@reifenpointgmb.example,A1032,Where is our order,Order Enquiry,Closed,AG06,2025-11-08T08:10:26
+CS-871217,2025-11-03T13:51:33,support@halvard.example,kevin@fleetprodistri.example,A1002,Order status,Order Enquiry,Closed,AG01,2025-11-03T21:05:33
+CS-693742,2025-11-04T10:24:05,support@halvard.example,anna@oponydirectwro.example,A1055,Nasz nr zamówienia BST-39105,Order Enquiry,Closed,AG04,2025-11-04T12:36:05
+CS-601704,2025-11-04T22:46:22,support@halvard.example,kevin.meijer15@mail.example,,,Technical Issue,Closed,Technical Team,2025-11-07T03:07:22
+CS-575552,2025-11-05T11:16:02,support@roadmark.example,piotr.weber44@mail.example,,Tyre pressure,Tech Question,Closed,AG01,2025-11-05T16:31:02
+CS-213220,2025-11-06T08:10:19,support@halvard.example,gary@reifendienstpa.example,A1026,Return,Claims,Closed,Account Management,2025-11-07T19:54:19
+CS-794821,2025-11-07T17:01:33,support@halvard.example,kevin.bakker48@mail.example,,Warranty claim,,Closed,AG01,2025-11-08T15:14:33
+CS-463956,2025-11-08T08:13:39,support@halvard.example,julia.smith68@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2025-11-10T22:51:39
+CS-441294,2025-11-08T11:26:51,support@halvard.example,bram.nowak63@mail.example,,Tyres worn early,Claims,Closed,Warranty Team,2025-11-10T13:51:51
+CS-147547,2025-11-09T05:50:18,support@halvard.example,ruud@roadmarkautoce.example,A1001,Order PO-51856,Order Enquiry,Closed,AG01,2025-11-09T17:53:18
+CS-874174,2025-11-10T01:10:17,support@halvard.example,markus@autoservicegmb.example,A1034,Order ORD-19092,Order Enquiry,Closed,AG03,2025-11-11T00:12:17
+CS-398168,2025-11-10T01:24:30,support@halvard.example,julia@pneuspartnerna.example,A1047,Credit request,Claims,Closed,Account Management,2025-11-16T19:30:30
+CS-394615,2025-11-10T11:34:16,support@halvard.example,thomas.koch22@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2025-11-14T00:30:16
+CS-282444,2025-11-11T00:04:09,support@halvard.example,marieke@reifendirectst.example,A1030,,,Closed,AG03,2025-11-11T03:41:09
+CS-632759,2025-11-11T18:32:24,support@halvard.example,ruud@roadmarkautoce.example,A1001,Our PO BC-85939,Order Enquiry,Closed,AG04,2025-11-12T13:26:24
+CS-252054,2025-11-12T01:52:29,support@halvard.example,marieke@truckdirectzwo.example,A1009,Tyres for my car,Tech Question,Closed,AG01,2025-11-12T16:15:29
+CS-859627,2025-11-12T01:54:29,support@halvard.example,marieke@truckdirectzwo.example,A1009,Tyres for my car,,Closed - Duplicate,AG01,2025-11-12T02:54:29
+CS-616401,2025-11-12T20:27:34,support@halvard.example,anna@bandenpointein.example,A1013,,Order Enquiry,Closed,AG03,2025-11-13T06:53:34
+CS-744410,2025-11-14T02:12:30,support@halvard.example,sanne.visser7@mail.example,,Warranty claim,Claims,Closed,Warranty Team,2025-11-16T09:08:30
+CS-985066,2025-11-14T03:37:51,support@halvard.example,julia.rossi98@mail.example,,Document request,Documents,Closed,AG04,2025-11-15T12:54:51
+CS-286320,2025-11-16T02:15:28,support@halvard.example,kevin@fleetprodistri.example,A1002,Tyres worn early,Claims,Closed,Warranty Team,2025-11-19T19:08:28
+CS-977911,2025-11-19T14:33:50,support@halvard.example,sanne.vries67@mail.example,,Fitment question,Tech Question,Closed,AG01,2025-11-24T01:49:50
+CS-940655,2025-11-21T00:15:59,support@halvard.example,tom@ogumienieservi.example,A1051,Re: Order status,Order Enquiry,Closed,AG04,2025-11-24T06:54:59
+CS-525434,2025-11-23T03:55:13,support@halvard.example,marieke@autodepotltd.example,A1063,Re: Our PO CMD-31760,Order Enquiry,Closed,AG06,2025-11-23T23:06:13
+CS-278758,2025-11-23T22:03:19,support@halvard.example,piotr.vries94@mail.example,,Tyre damage,,Closed,Technical Team,2025-11-30T16:48:19
+CS-258144,2025-11-24T10:21:29,support@halvard.example,agnieszka@autodepotgroni.example,A1010,Document request,Documents,Closed,AG05,2025-11-25T02:04:29
+CS-688551,2025-11-25T23:25:23,support@halvard.example,jan@fleetexpresslt.example,A1067,Return,Claims,Closed,Account Management,2025-11-29T13:10:23
+CS-592834,2025-11-27T18:16:51,support@halvard.example,marieke@truckdirectzwo.example,A1009,Credit request,,Closed,Account Management,2025-12-01T07:35:51
+CS-298297,2025-11-27T18:20:51,support@halvard.example,marieke@truckdirectzwo.example,A1009,Credit request,,Closed - Duplicate,AG04,2025-11-27T19:20:51
+CS-200601,2025-11-28T21:25:54,support@halvard.example,paolo.brennan29@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2025-12-03T11:16:54
+CS-732882,2025-11-29T02:15:55,support@halvard.example,marta@fleetplusleeds.example,A1062,Where is our order,Order Enquiry,Closed,AG05,2025-11-30T00:47:55
+CS-360579,2025-11-29T23:15:38,support@halvard.example,tom.vries21@mail.example,,,Tech Question,Closed,AG02,2025-11-30T12:55:38
+CS-468614,2025-11-30T10:34:01,support@halvard.example,pieter@autocentrumbru.example,A1016,Credit request,,Closed,Account Management,2025-12-01T18:49:01
+CS-373348,2025-11-30T20:26:04,support@roadmark.example,agnieszka.lefèvre79@mail.example,,Tyres for my car,Tech Question,Closed,AG06,2025-12-01T22:21:04
+CS-105140,2025-12-01T05:28:04,support@halvard.example,oliver@bandenpointbv.example,A1017,Document request,,Closed,Account Management,2025-12-03T22:33:04
+CS-422443,2025-12-01T12:10:58,support@halvard.example,agnieszka@reifendienstpr.example,A1023,Tyres worn early,,Closed,AG05,2025-12-02T05:56:58
+CS-531804,2025-12-02T14:51:12,support@halvard.example,lena.brennan89@mail.example,,Tyre damage,Technical Issue,Closed - Phone,AG04,2025-12-03T15:51:12
+CS-730731,2025-12-02T17:14:42,support@halvard.example,thomas.muller60@mail.example,,Tyres for my car,Tech Question,Closed,AG02,2025-12-05T11:16:42
+CS-964708,2025-12-02T22:05:05,support@halvard.example,agnieszka@gommedepotsrl.example,A1058,Document request,Documents,Closed,AG01,2025-12-04T06:31:05
+CS-650937,2025-12-04T06:49:38,support@halvard.example,julia.bakker31@mail.example,,Pressures,,Closed,Technical Team,2025-12-11T14:07:38
+CS-183941,2025-12-04T10:20:36,support@halvard.example,luc@oponyhuiskrakó.example,A1050,Tyres for my car,Tech Question,Closed,AG04,2025-12-05T17:57:36
+CS-664438,2025-12-06T00:25:49,support@halvard.example,kevin@gommepointsrl.example,A1061,Order status,Order Enquiry,Closed,AG03,2025-12-06T05:00:49
+CS-883130,2025-12-07T15:00:49,support@halvard.example,kevin@gommepointsrl.example,A1061,Wrong information,,Closed,Order Desk,2025-12-08T15:00:49
+CS-639062,2025-12-08T03:34:33,support@halvard.example,tom.schmidt49@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2025-12-13T08:10:33
+CS-160699,2025-12-08T22:51:43,support@halvard.example,lena@reifenpointgmb.example,A1032,Where is our order,Order Enquiry,Closed,AG04,2025-12-09T23:20:43
+CS-770621,2025-12-09T02:45:36,support@halvard.example,paolo.schmidt89@mail.example,,Nordis 235/45R17,Tech Question,Closed,AG04,2025-12-09T12:15:36
+CS-885295,2025-12-09T18:08:36,support@roadmark.example,giulia.vries5@mail.example,,Warranty claim,Claims,Closed,Warranty Team,2025-12-16T09:28:36
+CS-107461,2025-12-09T23:26:33,support@halvard.example,marieke@reifendirectst.example,A1030,Re: Invoice copy,Documents,Closed - Phone,AG04,2025-12-10T09:25:33
+CS-175356,2025-12-10T05:27:02,support@halvard.example,niamh@autodirectsarl.example,A1048,Warranty claim,Claims,Closed,AG06,2025-12-11T12:39:02
+CS-174053,2025-12-10T14:44:55,support@halvard.example,jan@fleetexpresslt.example,A1067,Our PO CMD-39207,,Closed,AG05,2025-12-12T01:13:55
+CS-836482,2025-12-14T05:13:55,support@halvard.example,jan@fleetexpresslt.example,A1067,Follow-up,General Enquiry,Closed,Account Management,2025-12-16T05:13:55
+CS-516186,2025-12-11T02:08:01,support@halvard.example,giulia@gommeservicemi.example,A1056,Fitment question,Tech Question,Closed,AG02,2025-12-12T08:05:01
+CS-280741,2025-12-11T09:57:00,support@halvard.example,giulia@autocentrumcov.example,,Credit request,Claims,Closed,Account Management,2025-12-15T02:31:00
+CS-338973,2025-12-11T14:43:38,support@halvard.example,oliver@reifenhuishann.example,A1037,Order status,Order Enquiry,Closed - Stale,AG04,2026-01-10T18:11:38
+CS-339745,2025-12-11T18:15:01,support@halvard.example,lena@gommedirectsrl.example,A1057,Credit request,Claims,Closed,AG06,2025-12-12T08:57:01
+CS-660687,2025-12-12T00:04:55,support@halvard.example,sanne.walsh14@mail.example,,Urgent - tyre,Claims,Closed,Technical Team,2025-12-16T21:52:55
+CS-871128,2025-12-12T03:38:37,support@halvard.example,niamh.koch22@mail.example,,Re: Pressures,Tech Question,Closed,AG04,2025-12-12T18:22:37
+CS-745669,2025-12-12T13:54:33,support@halvard.example,anna@fleetplusleeds.example,A1062,Order,Order Enquiry,Closed,AG04,2025-12-13T00:37:33
+CS-315768,2025-12-13T16:06:14,support@halvard.example,gary@bandenserviced.example,A1004,Return,Claims,Closed,Account Management,2025-12-15T22:21:14
+CS-782523,2025-12-15T02:46:57,support@halvard.example,marta@reifenpointgmb.example,A1032,SO-2400173,Order Enquiry,Closed,AG03,2025-12-15T12:26:57
+CS-765461,2025-12-16T14:39:53,support@halvard.example,bram.wisniewski31@mail.example,,Tyres worn early,,Closed,Warranty Team,2025-12-21T06:52:53
+CS-504660,2025-12-16T20:46:42,support@halvard.example,emma@reifenserviceg.example,A1027,New order,Order Enquiry,Closed,AG06,2025-12-17T22:38:42
+CS-779899,2025-12-17T03:13:32,support@halvard.example,paolo.hoffmann88@mail.example,,Fitment question,Tech Question,Closed,AG04,2025-12-18T01:02:32
+CS-956464,2026-01-03T03:13:32,support@halvard.example,paolo.hoffmann88@mail.example,,Another question,General Enquiry,Closed,AG04,2026-01-03T09:13:32
+CS-266407,2025-12-17T23:25:22,support@halvard.example,tom.muller40@mail.example,,Tyres for my car,Tech Question,Closed,AG05,2025-12-24T15:13:22
+CS-638076,2025-12-18T07:12:20,support@halvard.example,marieke@fleetproleedsl.example,A1065,Order,Order Enquiry,Closed,AG01,2025-12-19T17:43:20
+CS-288587,2025-12-18T09:57:01,support@halvard.example,tom.wisniewski33@mail.example,,Urgent - tyre,,Closed,AG01,2025-12-18T20:44:01
+CS-609034,2025-12-25T03:44:01,support@halvard.example,tom.wisniewski33@mail.example,,Still not resolved,,Closed,Technical Team,2025-12-29T03:44:01
+CS-743506,2025-12-18T10:39:52,support@halvard.example,oliver.weber3@mail.example,,Urgent - tyre,Technical Issue,Closed,Technical Team,2025-12-29T12:54:52
+CS-142525,2025-12-19T12:14:48,support@halvard.example,sanne.bakker70@mail.example,,Load index,Tech Question,Closed,AG04,2025-12-20T05:53:48
+CS-420509,2025-12-19T19:58:40,support@halvard.example,paolo@autoplusgmbh.example,A1025,ORD-34270,Order Enquiry,Closed,AG04,2025-12-21T01:26:40
+CS-348991,2025-12-19T20:23:16,support@halvard.example,oliver.peeters57@mail.example,,Speed rating,Tech Question,Closed,AG02,2025-12-20T05:42:16
+CS-986651,2025-12-19T20:26:16,support@halvard.example,oliver.peeters57@mail.example,,Speed rating,,Closed - Duplicate,AG02,2025-12-19T21:26:16
+CS-612275,2025-12-21T12:44:28,support@roadmark.example,joris.muller60@mail.example,,Tyre pressure,Tech Question,Closed,Technical Team,2026-01-01T23:35:28
+CS-555537,2025-12-22T07:28:40,support@halvard.example,ruud@roadmarkautoce.example,A1001,Where is our order,Order Enquiry,Closed,AG03,2025-12-23T07:44:40
+CS-473658,2025-12-24T01:23:21,support@halvard.example,niamh@autoservicenan.example,A1049,Order status,Order Enquiry,Closed,Order Desk,2025-12-29T19:15:21
+CS-972111,2025-12-25T11:55:10,support@halvard.example,niamh@autoservicenan.example,A1049,Tyres worn early,,Closed,Warranty Team,2025-12-27T05:20:10
+CS-336275,2025-12-27T03:11:51,support@roadmark.example,sanne@gommeservicemi.example,A1056,Warranty claim,Claims,Closed - Phone,AG06,2025-12-28T08:34:51
+CS-845519,2025-12-27T07:11:07,support@halvard.example,ruud@roadmarkautoce.example,A1001,BC-50384,Order Enquiry,Closed,AG02,2025-12-28T15:31:07
+CS-497542,2025-12-27T23:04:39,support@halvard.example,joris.lefèvre88@mail.example,,Pressures,Tech Question,Closed,AG03,2025-12-29T02:46:39
+CS-618992,2025-12-28T04:04:04,support@halvard.example,giulia@autoproleedslt.example,A1070,Our PO ZAM-30855,,Closed,AG06,2025-12-29T10:59:04
+CS-275788,2025-12-28T07:53:07,support@halvard.example,anna@oponydirectwro.example,A1055,Speed rating,Tech Question,Closed,AG05,2025-12-29T05:22:07
+CS-300549,2025-12-28T12:16:43,support@halvard.example,marco.meijer51@mail.example,,Warranty claim,Claims,Closed,AG01,2025-12-29T00:41:43
+CS-416538,2025-12-28T19:27:41,support@halvard.example,growth@seo-rocket.example,,Tyre Trade Weekly: winter season outlook,,Closed - No Action,AG05,2025-12-29T08:27:41
+CS-999370,2025-12-29T00:30:51,support@halvard.example,events@fleetexpo.example,,Tyre Trade Weekly: winter season outlook,,Closed - No Action,AG05,2025-12-29T21:30:51
+CS-935882,2025-12-30T22:12:13,support@halvard.example,marieke@gommepointsrl.example,,SO-2403431,Order Enquiry,Closed,AG06,2025-12-31T12:20:13
+CS-116248,2025-12-30T22:13:07,support@halvard.example,marieke@autodepotltd.example,,Order BC-69511,Order Enquiry,Closed,AG01,2025-12-31T17:57:07
+CS-947730,2025-12-31T04:46:24,support@halvard.example,MAILER-DAEMON@halvard.example,,Undeliverable: Order,,Closed - No Action,AG05,2025-12-31T22:46:24
+CS-901591,2025-12-31T12:33:35,support@halvard.example,julia@autopartnerltd.example,A1071,Document request,,Closed,Account Management,2026-01-07T23:08:35
+CS-346284,2025-12-31T13:19:47,support@halvard.example,felix@oponydepotpozn.example,A1054,SO-2401010,Order Enquiry,Closed,AG06,2026-01-01T09:29:47
+CS-429076,2025-12-31T20:08:12,support@halvard.example,markus.muller22@mail.example,,Tyres for my car,Tech Question,Closed,AG05,2026-01-01T16:53:12
+CS-959825,2026-01-01T02:26:50,support@halvard.example,emma@truckexpressgr.example,A1015,Invoice copy,Documents,Closed,AG05,2026-01-01T20:26:50
+CS-992656,2026-01-02T17:48:28,support@halvard.example,julia@bandenserviced.example,A1004,SO-2408068,Order Enquiry,Closed,AG06,2026-01-03T12:19:28
+CS-783710,2026-01-12T14:19:28,support@halvard.example,julia@bandenserviced.example,A1004,Follow-up,,Closed,Order Desk,2026-01-16T14:19:28
+CS-423083,2026-01-02T21:06:01,support@halvard.example,piotr@autodepotantwe.example,A1019,Invoice copy,Documents,Closed,AG02,2026-01-04T02:35:01
+CS-309429,2026-01-04T12:54:02,support@halvard.example,oliver@tyreplusltd.example,A1073,Order,Order Enquiry,Closed,AG06,2026-01-05T01:45:02
+CS-616265,2026-01-30T12:54:02,support@halvard.example,oliver@tyreplusltd.example,A1073,Another question,General Enquiry,Closed,AG06,2026-01-30T18:54:02
+CS-271472,2026-01-04T17:02:32,support@halvard.example,bram@fleetdirectcor.example,A1072,Credit request,Claims,Closed,Account Management,2026-01-10T22:06:32
+CS-196804,2026-01-04T20:24:49,support@halvard.example,julia.dubois12@mail.example,,Urgent - tyre,Technical Issue,Closed,Technical Team,2026-01-09T16:57:49
+CS-385927,2026-01-05T22:11:42,support@halvard.example,tom.meijer49@mail.example,,Fitment question,Tech Question,Closed,AG01,2026-01-07T07:19:42
+CS-309448,2026-01-06T00:26:47,support@halvard.example,felix.smith71@mail.example,,Speed rating,Tech Question,Closed,AG02,2026-01-06T08:09:47
+CS-511100,2026-01-06T01:58:29,support@halvard.example,oliver@autoproleedslt.example,A1070,SO-2401291,Order Enquiry,Closed,Order Desk,2026-01-21T13:15:29
+CS-578500,2026-01-07T01:07:45,support@halvard.example,paolo.bakker21@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2026-01-09T09:15:45
+CS-671368,2026-01-09T09:29:03,support@halvard.example,helène@autopluseindho.example,,SO-2404663,Order Enquiry,Closed,AG06,2026-01-10T16:50:03
+CS-507583,2026-01-10T10:39:47,support@halvard.example,anna.ricci58@mail.example,,Re: Speed rating,Tech Question,Closed,AG01,2026-01-11T12:22:47
+CS-462092,2026-01-10T22:39:10,support@halvard.example,emma@truckexpressgr.example,,Invoice copy,Documents,Closed,Account Management,2026-01-18T09:36:10
+CS-585219,2026-01-11T16:29:46,support@halvard.example,jan@gommedirectsrl.example,A1057,Invoice copy,Documents,Closed,Account Management,2026-01-17T23:52:46
+CS-940470,2026-01-12T00:12:45,support@halvard.example,joris@autocentrumcov.example,A1069,ZAM-91037,Order Enquiry,Closed,AG04,2026-01-12T05:27:45
+CS-960851,2026-01-12T02:01:03,support@halvard.example,marieke@autopartnerltd.example,A1071,Fitment question,Tech Question,Closed,Technical Team,2026-01-22T07:53:03
+CS-466576,2026-01-12T10:53:43,support@halvard.example,marco@autodepotltd.example,A1063,Our PO BC-80601,Order Enquiry,Closed - Phone,AG05,2026-01-13T18:02:43
+CS-529545,2026-01-13T09:36:18,support@halvard.example,news@tyretradeweekly.example,,Boost your website ranking,,Closed - No Action,AG02,2026-01-13T23:36:18
+CS-873061,2026-01-15T12:30:16,support@halvard.example,julia@autopartnerltd.example,A1071,BST-80358,Order Enquiry,Closed,AG04,2026-01-16T19:44:16
+CS-575839,2026-01-15T18:09:03,support@halvard.example,julia@pneusdirectbv.example,A1018,Credit request,Claims,Closed,Account Management,2026-01-20T20:49:03
+CS-734821,2026-01-17T19:40:14,support@halvard.example,marieke@autopartnerltd.example,A1071,Credit request,Claims,Closed,Account Management,2026-01-22T15:55:14
+CS-412964,2026-01-18T06:07:01,support@halvard.example,marieke@autopartnerltd.example,A1071,Fitment question,Tech Question,Closed,AG05,2026-01-19T03:57:01
+CS-164196,2026-01-18T08:17:58,support@halvard.example,emma@truckexpressgr.example,A1015,Order BST-78420,,Closed,AG05,2026-01-18T18:50:58
+CS-313861,2026-01-18T16:01:13,support@halvard.example,marieke@gommepointsrl.example,A1061,Re: Which size?,Tech Question,Closed,AG02,2026-01-19T01:33:13
+CS-158753,2026-01-20T15:26:04,support@halvard.example,sanne@gommeservicemi.example,A1056,Nostro n. ordine BC-31305,,Closed,AG01,2026-01-21T13:55:04
+CS-116782,2026-01-20T20:19:49,support@halvard.example,markus@fleetproleedsl.example,A1065,ZAM-10413,Order Enquiry,Closed,AG03,2026-01-22T03:56:49
+CS-311617,2026-01-21T05:58:15,support@halvard.example,oliver@bandenpointbv.example,A1017,Re: Credit request,Claims,Closed,Account Management,2026-01-25T02:37:15
+CS-803491,2026-01-21T10:21:06,support@halvard.example,piotr.weber14@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2026-01-25T20:25:06
+CS-654241,2026-01-21T10:45:15,support@halvard.example,MAILER-DAEMON@halvard.example,,Undeliverable: Invoice request,,Closed - No Action,AG06,2026-01-22T13:45:15
+CS-975392,2026-01-21T15:03:24,support@halvard.example,ruud@vanprobristoll.example,A1068,New order,,Closed,AG05,2026-01-22T05:37:24
+CS-976201,2026-01-24T19:22:23,support@halvard.example,marco@autodepotltd.example,A1063,Warranty claim,Claims,Closed,AG05,2026-01-26T05:05:23
+CS-666591,2026-01-24T21:35:49,support@halvard.example,agnieszka@autoexpressgen.example,A1021,Credit request,,Closed,Account Management,2026-01-28T05:51:49
+CS-833858,2026-01-25T16:47:02,support@halvard.example,pieter.smith76@mail.example,,Re: Tyre pressure,Tech Question,Closed,AG01,2026-01-25T21:20:02
+CS-341655,2026-01-26T00:20:50,support@halvard.example,anna@bandenexpressz.example,A1006,New order,Order Enquiry,Closed - Phone,AG04,2026-01-26T06:04:50
+CS-556720,2026-01-26T09:55:11,support@halvard.example,marco@autodepotltd.example,A1063,New order,,Closed,AG03,2026-01-26T21:35:11
+CS-983845,2026-01-27T10:17:05,support@halvard.example,emma.weber85@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2026-01-31T03:09:05
+CS-461144,2026-01-27T13:21:34,support@halvard.example,MAILER-DAEMON@halvard.example,,Undeliverable: Re: your quote,,Closed - No Action,AG01,2026-01-28T04:21:34
+CS-735351,2026-01-27T22:27:15,support@halvard.example,joris@gommedepotsrl.example,A1058,SO-2405414,Order Enquiry,Closed,AG02,2026-01-29T00:05:15
+CS-112727,2026-01-29T08:30:57,support@halvard.example,piotr@pneusplussarl.example,,Warranty claim,Claims,Closed,Warranty Team,2026-02-02T21:18:57
+CS-381392,2026-01-29T08:34:57,support@halvard.example,piotr@pneusplussarl.example,,Warranty claim,,Closed - Duplicate,AG02,2026-01-29T09:34:57
+CS-195899,2026-01-30T03:44:31,support@halvard.example,sanne.peeters5@mail.example,,Fitment question,Tech Question,Closed,AG06,2026-01-30T08:11:31
+CS-635241,2026-01-31T11:23:25,support@halvard.example,marco@fleetexpresslt.example,A1067,Return,Claims,Closed,Account Management,2026-02-07T04:44:25
+CS-792612,2026-01-31T15:12:15,support@halvard.example,lena@kroonbandenbv.example,,Order BST-99816,Order Enquiry,Closed,AG04,2026-01-31T21:25:15
+CS-286240,2026-01-31T19:51:58,support@halvard.example,julia@pneusdirectbv.example,A1018,Where is our order,Order Enquiry,Closed,AG02,2026-02-03T05:22:58
+CS-984291,2026-02-01T02:47:44,support@halvard.example,ruud.walsh49@mail.example,,Load index,Tech Question,Closed,AG03,2026-02-01T09:24:44
+CS-495095,2026-02-02T04:18:36,support@halvard.example,pieter@autopartnerltd.example,A1064,Tyres worn early,Claims,Closed,Warranty Team,2026-02-04T23:10:36
+CS-897720,2026-02-02T04:21:36,support@halvard.example,pieter@autopartnerltd.example,A1064,Tyres worn early,,Closed - Duplicate,AG01,2026-02-02T05:21:36
+CS-494677,2026-02-02T12:22:01,support@halvard.example,felix@bandenservicep.example,A1007,Order BC-42296,Order Enquiry,Closed,AG03,2026-02-03T12:27:01
+CS-972657,2026-02-03T01:01:39,support@halvard.example,piotr@autodepotantwe.example,A1019,Order status,,Closed,AG02,2026-02-03T17:17:39
+CS-373280,2026-02-04T06:21:20,support@halvard.example,luc.peeters89@mail.example,,Tyre pressure,Tech Question,Closed,AG05,2026-02-04T12:51:20
+CS-723280,2026-02-05T08:26:43,support@halvard.example,jan.brennan59@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2026-02-11T16:54:43
+CS-353151,2026-02-07T02:21:19,support@roadmark.example,marieke.smith20@mail.example,,Which size?,Tech Question,Closed - Phone,AG01,2026-02-08T01:56:19
+CS-974848,2026-02-07T04:33:19,support@halvard.example,felix@bandenservicep.example,A1007,Warranty claim,Claims,Closed,AG02,2026-02-07T13:09:19
+CS-229667,2026-02-08T23:37:17,support@roadmark.example,dave.dubois84@mail.example,,Load index,Tech Question,Closed,AG01,2026-02-12T00:33:17
+CS-878021,2026-02-09T07:03:56,support@halvard.example,jan@gommedirectsrl.example,A1057,Re: Credit request,Claims,Closed,Account Management,2026-02-13T04:11:56
+CS-444766,2026-02-09T15:06:45,support@roadmark.example,anna.koch41@mail.example,,Tyres worn early,Claims,Closed,Warranty Team,2026-02-11T12:58:45
+CS-644865,2026-02-11T22:40:57,support@halvard.example,lena@pneumaticicent.example,,Return,Claims,Closed,Account Management,2026-02-19T01:47:57
+CS-248414,2026-02-12T03:44:07,support@halvard.example,growth@seo-rocket.example,,Invitation: Fleet Expo 2027 exhibitor packages,,Closed - No Action,AG02,2026-02-13T09:44:07
+CS-719839,2026-02-12T21:48:58,support@halvard.example,giulia.brennan20@mail.example,,Document request,Documents,Closed,AG05,2026-02-14T08:43:58
+CS-923924,2026-02-13T17:57:04,support@halvard.example,markus@gommedepotsrl.example,A1058,Warranty claim,Claims,Closed,Warranty Team,2026-02-20T03:35:04
+CS-983982,2026-02-14T11:14:22,support@halvard.example,bram.wisniewski7@mail.example,,Fitment question,Tech Question,Closed,AG05,2026-02-15T01:36:22
+CS-201185,2026-02-14T15:43:44,support@halvard.example,emma@truckexpressgr.example,,Credit request,Claims,Closed,Account Management,2026-02-20T00:11:44
+CS-891564,2026-02-16T00:30:12,support@halvard.example,thomas.bakker64@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2026-02-19T06:57:12
+CS-993623,2026-02-16T19:33:03,support@halvard.example,marta.rossi29@mail.example,,FleetPro LH-2,Tech Question,Closed,AG05,2026-02-17T22:04:03
+CS-577219,2026-03-26T19:33:03,support@halvard.example,marta.rossi29@mail.example,,Another question,General Enquiry,Closed,AG05,2026-03-27T01:33:03
+CS-188128,2026-02-16T23:28:45,support@halvard.example,bram@fleetdirectcor.example,A1072,Where is our order,Order Enquiry,Closed,AG03,2026-02-18T06:00:45
+CS-996591,2026-02-17T14:56:07,support@halvard.example,marieke@truckpointköln.example,A1036,Order BC-66290,Order Enquiry,Closed,Account Management,2026-02-21T05:55:07
+CS-783503,2026-02-17T21:09:43,support@roadmark.example,kevin.visser67@mail.example,,Fitment question,Tech Question,Closed,AG05,2026-02-18T09:16:43
+CS-148219,2026-02-18T03:27:06,support@halvard.example,felix.muller12@mail.example,,Tyre pressure,,Closed - Stale,AG02,2026-03-21T07:50:06
+CS-608563,2026-02-18T13:18:23,support@halvard.example,paolo@autoplusgmbh.example,A1025,Re: Invoice copy,,Closed,Account Management,2026-02-25T22:14:23
+CS-495103,2026-02-19T19:55:24,support@halvard.example,thomas.peeters35@mail.example,,Re: Warranty claim,Technical Issue,Closed,Warranty Team,2026-02-22T08:59:24
+CS-344748,2026-02-20T07:41:06,support@halvard.example,thomas.bianchi31@mail.example,,Re: Which size?,,Closed,Technical Team,2026-02-22T14:24:06
+CS-691548,2026-02-21T12:34:01,support@halvard.example,gary.bakker16@mail.example,,Re: Tyres worn early,Claims,Closed,AG06,2026-02-22T08:33:01
+CS-801025,2026-02-21T13:28:25,support@halvard.example,julia@bandenserviced.example,A1004,,Order Enquiry,Closed,Order Desk,2026-02-25T22:04:25
+CS-235203,2026-02-23T20:56:07,support@halvard.example,lena@kroonbandenbv.example,A1003,,,Closed,Account Management,2026-02-27T01:18:07
+CS-554997,2026-02-24T09:05:20,support@halvard.example,oliver.muller77@mail.example,,Fitment question,Tech Question,Closed,AG01,2026-03-02T09:05:20
+CS-396041,2026-02-24T19:12:46,support@roadmark.example,emma.walsh26@mail.example,,Which size?,Tech Question,Closed,AG06,2026-02-25T19:10:46
+CS-427876,2026-02-25T14:26:43,support@halvard.example,news@tyretradeweekly.example,,Invitation: Fleet Expo 2027 exhibitor packages,,Closed - No Action,AG02,2026-02-26T01:26:43
+CS-365100,2026-02-26T11:15:35,support@halvard.example,felix@bandenservicep.example,A1007,Invoice copy,Documents,Closed,AG05,2026-02-27T12:42:35
+CS-913822,2026-02-26T12:09:59,support@halvard.example,bram.vries42@mail.example,,Tyre damage,Technical Issue,Closed,Technical Team,2026-03-03T19:21:59
+CS-567931,2026-02-26T19:30:18,support@roadmark.example,thomas.brennan44@mail.example,,Tyres worn early,Claims,Closed - Phone,AG01,2026-02-27T04:52:18
+CS-195587,2026-02-26T22:39:29,support@halvard.example,lena@pneumaticicent.example,A1059,SO-2407226,,Closed,AG02,2026-02-27T14:31:29
+CS-301437,2026-02-27T03:34:03,support@halvard.example,piotr@poidslourdspro.example,A1046,Our PO ORD-46282,Order Enquiry,Closed,Account Management,2026-03-10T22:00:03
+CS-447969,2026-02-28T00:59:54,support@halvard.example,thomas@bandenpointein.example,A1013,Re: Return,Claims,Closed,Account Management,2026-03-03T23:37:54
+CS-314948,2026-03-03T07:37:04,support@roadmark.example,ruud.brennan28@mail.example,,Re: Tyre pressure,Tyre pressure,Closed,AG03,2026-03-04T03:12:04
+CS-297499,2026-03-05T00:47:11,support@halvard.example,pieter.schmidt51@mail.example,,Warranty claim,,Closed,Warranty Team,2026-03-07T12:45:11
+CS-749453,2026-03-05T05:51:35,support@halvard.example,marieke.dubois25@mail.example,,Warranty claim,Warranty,Closed,AG06,2026-03-05T18:59:35
+CS-718562,2026-03-05T10:06:03,support@halvard.example,ruud@vanprobristoll.example,A1068,New order,Order entry,Closed,AG03,2026-03-06T00:37:03
+CS-855286,2026-03-08T18:58:01,support@halvard.example,bram@fleetdirectcor.example,A1072,Our PO PO-74742,Order entry,Closed,AG02,2026-03-09T13:12:01
+CS-722525,2026-03-09T06:44:34,support@halvard.example,bram@reifendienstpr.example,A1024,Invoice copy,Document request,Closed,AG05,2026-03-09T21:10:34
+CS-210523,2026-03-09T14:12:45,support@halvard.example,niamh@autoexpressgmb.example,A1029,New order,Order entry,Closed,AG05,2026-03-10T01:44:45
+CS-363592,2026-03-09T21:32:44,support@halvard.example,marieke@truckpointköln.example,A1036,Re: Where is our order,Order status,Closed,AG02,2026-03-10T19:23:44
+CS-646684,2026-03-10T19:49:54,support@halvard.example,bram@autodirectsarl.example,A1048,Tyres for my car,Fitment check,Closed,AG02,2026-03-11T12:52:54
+CS-842438,2026-03-11T14:13:32,support@halvard.example,tom.brennan59@mail.example,,Which size?,Fitment check,Closed,AG05,2026-03-12T05:21:32
+CS-506889,2026-03-12T02:58:56,support@halvard.example,paolo@autoservicespz.example,A1053,Order ORD-64811,Order entry,Closed,AG04,2026-03-12T14:48:56
+CS-974188,2026-03-12T04:58:24,support@halvard.example,paolo.nowak89@mail.example,,Pressures,Tyre pressure,Closed,AG06,2026-03-12T19:09:24
+CS-179375,2026-03-12T05:10:13,support@halvard.example,marco@autodepotltd.example,A1063,Return,Return or credit,Closed,Account Management,2026-03-16T05:57:13
+CS-308128,2026-03-14T03:37:37,support@halvard.example,jan@autoservicenan.example,A1049,SO-2408449,Order status,Closed,AG05,2026-03-15T05:59:37
+CS-759820,2026-03-14T03:39:37,support@halvard.example,jan@autoservicenan.example,A1049,SO-2408449,,Closed - Duplicate,AG05,2026-03-14T04:39:37
+CS-583329,2026-03-14T23:13:34,support@halvard.example,ruud@roadmarkautoce.example,,Return,Return or credit,Closed,Account Management,2026-03-20T14:28:34
+CS-419580,2026-03-15T03:24:53,support@halvard.example,helène@reifendienstpl.example,A1035,SO-2408881,Order status,Closed,AG02,2026-03-15T22:18:53
+CS-245130,2026-03-15T15:59:30,support@halvard.example,marieke.nowak79@mail.example,,Tyres worn early,Warranty,Closed,AG01,2026-03-16T20:54:30
+CS-487703,2026-03-15T16:18:36,support@halvard.example,marco.visser67@mail.example,,Warranty claim,Damage or safety,Closed,Warranty Team,2026-03-19T21:33:36
+CS-219194,2026-03-15T16:20:36,support@halvard.example,marco.visser67@mail.example,,Warranty claim,,Closed - Duplicate,AG03,2026-03-15T17:20:36
+CS-561085,2026-03-15T17:07:09,support@halvard.example,bram@reifendienstex.example,A1033,Re: SO-2409483,Order status,Closed,AG03,2026-03-16T16:55:09
+CS-710931,2026-03-15T22:59:16,support@halvard.example,giulia@autoproleedslt.example,A1070,Re: Order CMD-25018,Order entry,Closed,AG01,2026-03-16T23:53:16
+CS-234454,2026-03-16T10:00:04,support@halvard.example,helène@autopluseindho.example,A1012,New order,Order entry,Closed,AG01,2026-03-17T09:47:04
+CS-260028,2026-03-16T14:45:19,support@halvard.example,piotr.nowak76@mail.example,,Tyre damage,Damage or safety,Closed - Phone,AG03,2026-03-17T11:14:19
+CS-190330,2026-03-16T17:13:33,support@halvard.example,marieke@truckpointköln.example,A1036,Credit request,Return or credit,Closed,AG03,2026-03-16T22:39:33
+CS-104049,2026-03-16T22:01:23,support@halvard.example,kevin@gommepointsrl.example,,Automatic reply: Re: your quote,,Closed - No Action,AG01,2026-03-17T14:01:23
+CS-813193,2026-03-17T14:38:16,support@halvard.example,claire@autoproleedslt.example,A1070,Tyres worn early,Warranty,Closed,AG06,2026-03-18T07:08:16
+CS-290563,2026-03-19T18:01:32,support@halvard.example,oliver@reifenhuishann.example,A1037,Re: Sport Plus 235/40R18,Load and speed rating,Closed,AG04,2026-03-20T01:37:32
+CS-122059,2026-03-19T21:58:35,support@halvard.example,anna@autopartnergmb.example,A1040,Invoice copy,Document request,Closed,AG06,2026-03-20T21:29:35
+CS-875119,2026-03-20T01:29:06,support@halvard.example,ruud@vanprobristoll.example,A1068,Warranty claim,Warranty,Closed,Warranty Team,2026-03-26T09:18:06
+CS-463450,2026-03-22T18:36:48,support@halvard.example,julia@pneusdirectbv.example,A1018,Document request,,Closed,AG02,2026-03-23T12:10:48
+CS-625413,2026-03-23T01:32:52,support@roadmark.example,dave.schmidt9@mail.example,,Pressures,Tyre pressure,Closed,AG06,2026-03-24T01:53:52
+CS-821658,2026-03-23T03:47:43,support@halvard.example,joris@gommedepotsrl.example,A1058,Invoice copy,Document request,Closed,AG06,2026-03-24T06:07:43
+CS-805906,2026-03-24T02:01:19,support@halvard.example,marta@reifenpluslinz.example,A1038,Order status,Order status,Closed,AG02,2026-03-24T11:07:19
+CS-345196,2026-03-24T13:25:15,support@halvard.example,markus@autocentrumcov.example,A1069,New order,Order entry,Closed,AG05,2026-03-25T03:04:15
+CS-562850,2026-03-27T10:33:13,support@halvard.example,markus@autocentrumcov.example,A1069,Credit request,Return or credit,Closed,AG03,2026-03-28T08:35:13
+CS-256189,2026-03-28T16:56:25,support@halvard.example,lena.muller70@mail.example,,Tyre damage,,Closed,Technical Team,2026-04-05T04:18:25
+CS-911920,2026-03-31T17:13:00,support@halvard.example,markus.maes60@mail.example,,Tyre damage,Damage or safety,Closed,Technical Team,2026-04-05T21:46:00
+CS-299809,2026-04-01T18:05:31,support@halvard.example,sophie@pneusprosarl.example,A1044,Return,Return or credit,Closed,AG04,2026-04-02T09:46:31
+CS-699830,2026-04-02T02:12:14,support@halvard.example,ruud@roadmarkautoce.example,A1001,Order PO-94199,Order entry,Closed,AG04,2026-04-02T15:14:14
+CS-622349,2026-04-03T03:32:28,support@halvard.example,paolo@autoplusgmbh.example,A1025,,Order entry,Closed,AG03,2026-04-03T19:48:28
+CS-318413,2026-04-04T10:30:29,support@halvard.example,kevin@gommepointsrl.example,A1061,Warranty claim,Warranty,Closed,Warranty Team,2026-04-07T20:35:29
+CS-938047,2026-04-05T09:38:08,support@roadmark.example,oliver@pneusprolyonsa.example,A1043,Tyres worn early,Warranty,Closed,Warranty Team,2026-04-11T07:06:08
+CS-775098,2026-04-05T18:22:59,support@halvard.example,felix.koch63@mail.example,,Load index,Load and speed rating,Closed,AG02,2026-04-06T19:39:59
+CS-185407,2026-04-06T08:17:48,support@halvard.example,jan@fleetexpresslt.example,A1067,Warranty claim,Warranty,Closed,Warranty Team,2026-04-12T16:21:48
+CS-515437,2026-04-07T12:54:11,support@halvard.example,marieke@gommepointsrl.example,A1061,Credit request,,Closed,Account Management,2026-04-13T04:28:11
+CS-495752,2026-04-07T23:41:07,support@halvard.example,ruud@bandenpointbv.example,A1017,Tyres for my car,Fitment check,Closed - Stale,AG03,2026-05-08T23:28:07
+CS-961007,2026-04-09T15:29:33,support@halvard.example,jan@truckdirectzwo.example,A1009,Bestelling,Order entry,Closed,AG03,2026-04-10T07:07:33
+CS-951947,2026-04-10T10:19:44,support@halvard.example,news@tyretradeweekly.example,,Boost your website ranking,,Closed - No Action,AG06,2026-04-11T05:19:44
+CS-877887,2026-04-11T06:07:28,support@halvard.example,marieke@autodepotltd.example,A1063,Fortezza 225/40R18,Load and speed rating,Closed - Phone,AG05,2026-04-12T08:24:28
+CS-981621,2026-04-12T00:38:22,support@halvard.example,sanne@gommeservicemi.example,A1056,Tyres for my car,,Closed,AG05,2026-04-12T23:01:22
+CS-704280,2026-04-13T18:04:03,support@halvard.example,marco@autodepotltd.example,A1063,,Order entry,Closed,AG03,2026-04-14T08:38:03
+CS-944707,2026-04-14T00:39:02,support@halvard.example,marco@autoexpressgmb.example,A1029,SO-2406523,Order status,Closed,AG04,2026-04-14T13:27:02
+CS-364358,2026-04-14T21:33:59,support@halvard.example,lena@pneumaticicent.example,A1059,SO-2400587,Order status,Closed - Phone,AG06,2026-04-16T03:52:59
+CS-954921,2026-04-15T06:32:14,support@halvard.example,gary@autodepotgroni.example,A1010,Order status,Order status,Closed,AG03,2026-04-15T20:39:14
+CS-732778,2026-04-16T03:56:50,support@halvard.example,lena@kroonbandenbv.example,A1003,Bestelling,Order entry,Closed,Account Management,2026-04-27T16:21:50
+CS-578353,2026-04-16T13:28:17,support@roadmark.example,agnieszka.muller85@mail.example,,Warranty claim,Damage or safety,Closed,AG02,2026-04-17T11:42:17
+CS-454095,2026-04-17T10:04:35,support@roadmark.example,giulia.koch54@mail.example,,Tyre pressure,Tyre pressure,Closed,AG01,2026-04-18T15:32:35
+CS-306428,2026-04-18T12:06:09,support@halvard.example,julia.vries58@mail.example,,,Warranty,Closed,AG02,2026-04-19T03:54:09
+CS-911851,2026-04-26T05:54:09,support@halvard.example,julia.vries58@mail.example,,Wrong information,General Enquiry,Closed,Warranty Team,2026-04-27T05:54:09
+CS-421675,2026-04-19T09:01:31,support@halvard.example,giulia@autocentrumcov.example,A1069,Re: Document request,Document request,Closed,Account Management,2026-04-23T05:56:31
+CS-773930,2026-04-20T19:58:34,support@halvard.example,markus.ricci87@mail.example,,Warranty claim,Warranty,Closed,Warranty Team,2026-04-22T09:36:34
+CS-288784,2026-04-21T14:45:05,support@halvard.example,jan@truckdirectzwo.example,A1009,SO-2403314,Order status,Closed,AG02,2026-04-22T17:59:05
+CS-881865,2026-04-23T14:26:54,support@halvard.example,pieter.rossi79@mail.example,,,Warranty,Closed,Technical Team,2026-04-25T15:42:54
+CS-784599,2026-04-25T06:49:21,support@halvard.example,pieter.dubois53@mail.example,,Re: Tyre pressure,Tyre pressure,Closed,AG05,2026-04-30T08:10:21
+CS-971936,2026-04-25T09:37:47,support@halvard.example,marieke@truckdirectzwo.example,A1009,SO-2404005,,Closed,AG01,2026-04-26T16:14:47
+CS-659157,2026-04-27T00:01:17,support@halvard.example,marieke.walsh13@mail.example,,,Damage or safety,Closed,Warranty Team,2026-05-01T02:13:17
+CS-760317,2026-04-30T04:40:55,support@halvard.example,niamh@autoexpressgmb.example,A1029,,,Closed,AG06,2026-04-30T21:18:55
+CS-441872,2026-04-30T23:28:30,support@halvard.example,bram@reifendienstex.example,A1033,New order,,Closed,AG06,2026-05-01T02:00:30
+CS-961034,2026-05-01T20:11:12,support@halvard.example,agnieszka@autodepotgroni.example,A1010,Order status,,Closed,AG06,2026-05-02T02:42:12
+CS-720461,2026-05-02T23:09:47,support@halvard.example,piotr@pneusplussarl.example,A1042,Re: SO-2407183,,Closed,AG02,2026-05-03T17:30:47
+CS-870955,2026-05-03T23:07:48,support@halvard.example,emma@reifenserviceg.example,A1027,Credit request,Return or credit,Closed,Account Management,2026-05-05T04:25:48
+CS-246412,2026-05-05T09:23:42,support@halvard.example,pieter@autocentrumbru.example,A1016,Load index,Load and speed rating,Closed,AG03,2026-05-06T11:23:42
+CS-188048,2026-05-06T20:26:09,support@halvard.example,giulia.bakker72@mail.example,,Tyres worn early,Warranty,Closed,AG03,2026-05-08T00:38:09
+CS-223043,2026-05-08T08:58:41,support@halvard.example,luc.wisniewski50@mail.example,,Pressures,Tyre pressure,Closed,AG04,2026-05-09T11:28:41
+CS-296490,2026-05-09T14:04:38,support@halvard.example,anna@oponydirectwro.example,A1055,Credit request,,Closed,AG02,2026-05-10T02:59:38
+CS-361664,2026-05-10T15:47:12,support@halvard.example,gary.koch44@mail.example,,Fitment question,Fitment check,Closed,AG02,2026-05-11T08:23:12
+CS-881108,2026-05-13T05:13:51,support@halvard.example,lena@kroonbandenbv.example,A1003,Bestelling,Order entry,Closed,Account Management,2026-05-14T13:26:51
+CS-777757,2026-05-13T17:24:22,support@halvard.example,gary.bianchi34@mail.example,,Tyre pressure,Tyre pressure,Closed,AG01,2026-05-19T06:15:22
+CS-836702,2026-05-14T06:38:39,support@halvard.example,sanne.vries22@mail.example,,Load index,Load and speed rating,Closed - Stale,AG06,2026-06-14T04:49:39
+CS-707494,2026-05-14T14:57:38,support@halvard.example,agnieszka@autodepotgroni.example,,Tyres worn early,Warranty,Closed,Warranty Team,2026-05-17T09:35:38
+CS-485726,2026-05-15T16:26:20,support@halvard.example,ruud@bandenpointbv.example,A1017,,Document request,Closed,AG05,2026-05-16T10:00:20
+CS-302487,2026-05-18T04:10:38,support@roadmark.example,pieter.moreau45@mail.example,,Re: Tyres for my car,Fitment check,Closed,AG05,2026-05-18T16:40:38
+CS-283616,2026-05-18T09:30:21,support@halvard.example,marco.muller81@mail.example,,Urgent - tyre,Damage or safety,Closed,Technical Team,2026-05-21T14:56:21
+CS-907103,2026-05-18T14:56:20,support@halvard.example,pieter@autopartnerltd.example,A1064,Re: Our PO ZAM-69860,Order entry,Closed,AG01,2026-05-19T03:09:20
+CS-643070,2026-06-17T14:56:20,support@halvard.example,pieter@autopartnerltd.example,A1064,Another question,General Enquiry,Closed,AG01,2026-06-17T20:56:20
+CS-339983,2026-05-19T17:57:58,support@halvard.example,events@fleetexpo.example,,Boost your website ranking,,Closed - No Action,AG03,2026-05-20T21:57:58
+CS-845323,2026-05-19T19:12:49,support@halvard.example,agnieszka.ricci19@mail.example,,Document request,Document request,Closed,AG03,2026-05-19T21:59:49
+CS-277913,2026-05-20T10:47:09,support@halvard.example,oliver@tyreplusltd.example,A1073,Tyres worn early,Warranty,Closed,Warranty Team,2026-05-26T01:59:09
+CS-269453,2026-05-20T14:26:04,support@halvard.example,niamh@autodirectsarl.example,,Load index,Load and speed rating,Closed,AG02,2026-05-20T18:35:04
+CS-671878,2026-05-20T18:37:37,support@roadmark.example,luc.wisniewski22@mail.example,,Tyres worn early,Warranty,Closed,AG04,2026-05-21T21:31:37
+CS-914631,2026-05-21T13:20:05,support@roadmark.example,jan.maes91@mail.example,,Tyre pressure,Tyre pressure,Closed,AG01,2026-05-22T15:44:05
+CS-679792,2026-05-23T05:41:58,support@halvard.example,ruud@bandenpointbv.example,,Traxion Regional 315/70R22.5,Load and speed rating,Closed,AG02,2026-05-23T17:36:58
+CS-326012,2026-05-23T08:55:36,support@halvard.example,growth@seo-rocket.example,,Invitation: Fleet Expo 2027 exhibitor packages,,Closed - No Action,AG05,2026-05-23T15:55:36
+CS-874235,2026-05-23T09:52:06,support@halvard.example,paolo@autoplusgmbh.example,A1025,Where is our order,Order status,Closed,AG06,2026-05-24T05:51:06
+CS-372383,2026-05-23T14:26:02,support@halvard.example,sanne@reifendienstpa.example,A1026,Where is our order,Order status,Closed,AG05,2026-05-24T04:49:02
+CS-799298,2026-05-23T18:10:33,support@halvard.example,oliver@roadmarkautoce.example,A1001,Credit request,Return or credit,Closed,AG01,2026-05-24T17:58:33
+CS-984787,2026-05-24T07:30:36,support@halvard.example,oliver@tyreplusltd.example,,Re: New order,Order entry,Closed,AG06,2026-05-24T16:01:36
+CS-462583,2026-05-26T22:59:38,support@halvard.example,pieter@autopartnerltd.example,A1064,Credit request,,Closed,AG02,2026-05-28T03:41:38
+CS-457556,2026-05-27T07:31:58,support@halvard.example,helène.koch12@mail.example,,Traxion Regional 295/80R22.5,,Closed,AG02,2026-05-28T15:50:58
+CS-954934,2026-05-28T00:48:11,support@halvard.example,emma@vanprobristoll.example,A1068,Order BC-36481,Order entry,Closed,AG06,2026-05-29T06:48:11
+CS-353179,2026-05-28T03:13:50,support@halvard.example,jan@reifenpointgmb.example,A1032,Re: Order ZAM-97920,Order entry,Closed,Account Management,2026-05-31T11:46:50
+CS-175086,2026-05-28T21:38:47,support@halvard.example,marco@autodepotltd.example,A1063,CMD-42609,Order entry,Closed,AG01,2026-05-29T01:16:47
+CS-167778,2026-05-29T06:45:04,support@roadmark.example,felix.rossi36@mail.example,,Tyre pressure,Tyre pressure,Closed,AG04,2026-05-29T18:06:04
+CS-321202,2026-05-31T16:47:05,support@roadmark.example,tom.kowalski58@mail.example,,Fitment question,Fitment check,Closed,AG04,2026-06-04T12:08:05
+CS-498874,2026-05-31T22:19:16,support@halvard.example,sophie.kowalski45@mail.example,,Re: Invoice copy,Document request,Closed,AG05,2026-06-01T18:31:16
+CS-152927,2026-06-01T04:24:46,support@halvard.example,tom@autocentrumsrl.example,A1060,SO-2406814,Order status,Closed,AG03,2026-06-01T12:20:46
+CS-844633,2026-06-01T11:16:53,support@halvard.example,bram@truckpointköln.example,A1036,SO-2402854,Order status,Closed,AG05,2026-06-01T18:00:53
+CS-358564,2026-06-01T14:15:34,support@halvard.example,bram@reifendienstpr.example,A1024,Order status,Order status,Closed,AG02,2026-06-02T00:02:34
+CS-908468,2026-06-02T21:13:01,support@halvard.example,niamh@bandenpartnera.example,A1020,Invoice copy,Order status,Closed,AG03,2026-06-04T00:00:01
+CS-609795,2026-06-03T04:19:44,support@halvard.example,agnieszka.bakker58@mail.example,,Tyres worn early,Warranty,Closed,Warranty Team,2026-06-07T08:06:44
+CS-491501,2026-06-04T13:28:35,support@halvard.example,news@tyretradeweekly.example,,Tyre Trade Weekly: winter season outlook,,Closed - No Action,AG06,2026-06-05T09:28:35
+CS-507695,2026-06-05T04:32:36,support@halvard.example,helène@autopluseindho.example,,Return,Return or credit,Closed,AG05,2026-06-05T16:38:36
+CS-302158,2026-06-05T23:38:43,support@halvard.example,niamh.weber40@mail.example,,Fitment question,Fitment check,Closed,AG05,2026-06-07T04:30:43
+CS-258771,2026-06-10T11:06:53,support@halvard.example,bram.brennan61@mail.example,,Warranty claim,Warranty,Closed,Warranty Team,2026-06-19T21:14:53
+CS-327771,2026-06-12T02:19:20,support@halvard.example,sophie.nowak4@mail.example,,Fortezza 245/40R19,Load and speed rating,Closed - Phone,AG04,2026-06-13T05:54:20
+CS-928925,2026-06-13T10:19:40,support@halvard.example,julia.walsh41@mail.example,,Pressures,Tyre pressure,Closed,AG02,2026-06-14T00:31:40
+CS-501230,2026-06-13T10:37:06,support@halvard.example,agnieszka.smith7@mail.example,,Urgent - tyre,,Closed,Technical Team,2026-06-19T14:42:06
+CS-469657,2026-06-13T15:07:17,support@halvard.example,sanne@gommeservicemi.example,A1056,New order,,Closed,Account Management,2026-06-20T22:29:17
+CS-990655,2026-06-13T20:09:44,support@halvard.example,dave.vries32@mail.example,,Tyre pressure,Tyre pressure,Closed,AG03,2026-06-14T02:18:44
+CS-512960,2026-06-14T00:38:39,support@halvard.example,lena@kroonbandenbv.example,A1003,Bestelling,Order entry,Closed,AG03,2026-06-15T04:00:39
+CS-684696,2026-06-14T02:01:22,support@halvard.example,tom@ogumienieservi.example,A1051,Re: SO-2400627,Order status,Closed,AG05,2026-06-14T15:57:22
+CS-610712,2026-06-14T15:19:54,support@halvard.example,luc.bianchi15@mail.example,,Tyres worn early,Damage or safety,Closed,Warranty Team,2026-06-16T23:04:54
+CS-590606,2026-06-14T23:02:57,support@halvard.example,oliver.rossi18@mail.example,,Tyres worn early,Warranty,Closed,Warranty Team,2026-06-18T11:14:57
+CS-834097,2026-06-15T17:12:08,support@halvard.example,bram@truckpointköln.example,A1036,Credit request,Return or credit,Closed,AG05,2026-06-16T23:00:08
+CS-466819,2026-06-15T20:54:24,support@halvard.example,kevin.murphy28@mail.example,,Tyres worn early,Damage or safety,Closed,AG06,2026-06-16T10:36:24
+CS-344481,2026-06-17T13:13:11,support@halvard.example,piotr@autodepotantwe.example,A1019,Warranty claim,Warranty,Closed,Warranty Team,2026-06-24T21:18:11
+CS-377055,2026-06-17T18:32:28,support@halvard.example,tom@pneuspointmetz.example,A1041,Re: Where is our order,Order status,Closed,AG06,2026-06-19T01:51:28
+CS-752503,2026-06-18T12:30:08,support@halvard.example,markus@autoservicegmb.example,A1034,Return,Return or credit,Closed,Account Management,2026-06-21T13:22:08
+CS-649517,2026-06-19T14:34:20,support@halvard.example,paolo.rossi27@mail.example,,Speed rating,Load and speed rating,Closed,AG02,2026-06-25T19:48:20
+CS-517585,2026-06-19T14:59:10,support@halvard.example,paolo@autoservicespz.example,,Fitment question,Load and speed rating,Closed,AG01,2026-06-20T15:27:10
+CS-755009,2026-06-20T05:02:20,support@halvard.example,sophie@autodepotbv.example,A1005,Document request,Document request,Closed,AG03,2026-06-20T14:31:20
+CS-648588,2026-06-20T06:46:34,support@halvard.example,joris@autocentrumcov.example,A1069,Credit request,Return or credit,Closed,AG04,2026-06-20T21:49:34
+CS-373395,2026-06-21T02:42:32,support@halvard.example,giulia.jansen11@mail.example,,Tyre pressure,Tyre pressure,Closed,AG01,2026-06-22T11:18:32
+CS-795057,2026-06-21T19:14:25,support@halvard.example,anna@bandenpointein.example,A1013,Re: Document request,Document request,Closed,AG06,2026-06-22T06:33:25
+CS-444223,2026-06-21T20:33:11,support@halvard.example,marta.hoffmann79@mail.example,,Tyres for my car,Fitment check,Closed,AG06,2026-06-22T23:41:11
+CS-498713,2026-06-22T02:40:06,support@halvard.example,marieke@gommepointsrl.example,A1061,Document request,Document request,Closed,AG01,2026-06-23T01:10:06
+CS-953288,2026-06-22T09:17:43,support@halvard.example,giulia@gommeservicemi.example,A1056,Order status,Order status,Closed,AG04,2026-06-22T16:57:43
+CS-878539,2026-06-23T10:44:47,support@halvard.example,piotr.rossi49@mail.example,,Tyres worn early,Warranty,Closed,AG01,2026-06-23T15:51:47
+CS-162858,2026-06-24T11:30:14,support@halvard.example,niamh@autopartnergmb.example,A1040,SO-2401896,Order status,Closed - Phone,AG01,2026-06-25T12:04:14
+CS-923803,2026-06-24T12:49:54,support@halvard.example,julia@autopartnerltd.example,A1071,Invoice copy,,Closed,Account Management,2026-06-30T04:06:54
+CS-285678,2026-06-24T13:55:24,support@halvard.example,marta.nowak8@mail.example,,Tyre damage,Damage or safety,Closed,Technical Team,2026-07-01T22:11:24
+CS-220841,2026-06-24T16:04:39,support@halvard.example,piotr.bakker57@mail.example,,,Document request,Closed,AG01,2026-06-25T03:21:39
+CS-821291,2026-06-25T10:21:32,support@halvard.example,niamh.rossi17@mail.example,,Tyre damage,Damage or safety,Closed,Technical Team,2026-06-29T07:07:32
+CS-123545,2026-06-28T06:44:19,support@halvard.example,anna@bandenexpressz.example,A1006,,Order entry,Closed,AG06,2026-06-29T02:26:19
+CS-782684,2026-06-28T07:31:58,support@halvard.example,tom@reifenserviceg.example,A1027,Unsere Bestellnr. ORD-83727,,Closed,AG02,2026-06-29T03:24:58
+CS-912875,2026-06-29T05:53:20,support@halvard.example,giulia.visser34@mail.example,,,,Closed,AG05,2026-06-30T07:39:20
+CS-580100,2026-06-29T07:54:15,support@halvard.example,tom@autodepotreims.example,A1045,Tyres for my car,Fitment check,Closed,AG05,2026-06-29T19:16:15
+CS-337568,2026-06-29T16:27:05,support@halvard.example,niamh.smith50@mail.example,,Warranty claim,Warranty,Closed,Warranty Team,2026-07-01T23:33:05
+CS-486749,2026-06-30T04:23:02,support@halvard.example,luc.wisniewski22@mail.example,,Re: Tyres worn early,Warranty,Closed,AG03,2026-07-01T11:40:02
+CS-259820,2026-06-30T15:31:38,support@halvard.example,marieke@reifendirectst.example,A1030,Re: Warranty claim,Warranty,Closed,AG01,2026-07-01T00:49:38
+CS-182135,2026-07-01T13:54:41,support@roadmark.example,piotr@poidslourdspro.example,A1046,Warranty claim,Warranty,Closed,AG06,2026-07-01T17:37:41
+CS-231075,2026-07-02T13:28:42,support@halvard.example,sanne@autodepotbv.example,A1005,Ons ordernummer PO-15635,Order entry,Closed,AG03,2026-07-03T13:56:42
+CS-586970,2026-07-03T12:47:28,support@halvard.example,lena@gommedirectsrl.example,,Credit request,Warranty,Closed,Account Management,2026-07-06T20:37:28
+CS-539108,2026-07-03T16:05:19,support@halvard.example,thomas@autodepotgroni.example,,Automatic reply: Delivery update,,Closed - No Action,AG05,2026-07-04T07:05:19
+CS-658554,2026-07-04T07:21:53,support@halvard.example,thomas.schmidt14@mail.example,,Tyres worn early,Warranty,Closed,Warranty Team,2026-07-08T07:45:53
+CS-405535,2026-07-06T15:05:54,support@halvard.example,jan@reifenpointgmb.example,A1032,Re: Order status,Order status,Closed - Stale,AG05,2026-08-06T07:32:54
+CS-167449,2026-07-06T15:08:54,support@halvard.example,jan@reifenpointgmb.example,A1032,Re: Order status,,Closed - Duplicate,AG05,2026-07-06T16:08:54
+CS-167081,2026-07-06T16:12:20,support@halvard.example,julia@pneusprosarl.example,A1044,Where is our order,Order status,Closed,AG01,2026-07-07T17:29:20
+CS-690479,2026-07-07T13:52:28,support@halvard.example,piotr@pneusplussarl.example,,Re: New order,Order entry,Closed - Stale,AG03,2026-08-07T06:45:28
+CS-903219,2026-07-08T03:25:39,support@halvard.example,oliver@tyreplusltd.example,,Automatic reply: Order,,Closed - No Action,AG01,2026-07-08T16:25:39
+CS-223160,2026-07-10T09:02:48,support@halvard.example,gary.walsh20@mail.example,,Urgent - tyre,Damage or safety,Closed,Technical Team,2026-07-16T18:31:48
+CS-867719,2026-07-11T08:00:39,support@halvard.example,piotr@pneusplussarl.example,A1042,Re: Warranty claim,Warranty,Closed,AG05,2026-07-12T15:03:39
+CS-983782,2026-07-11T10:43:59,support@halvard.example,agnieszka@autodirectsarl.example,A1048,Warranty claim,Warranty,Closed,AG02,2026-07-12T04:32:59
+CS-866228,2026-07-12T14:56:28,support@halvard.example,claire.peeters37@mail.example,,,Damage or safety,Closed,Technical Team,2026-07-19T02:09:28
+CS-441268,2026-07-12T20:20:17,support@halvard.example,ruud@roadmarkautoce.example,,New order,Order status,Closed,AG06,2026-07-13T07:04:17
+CS-173841,2026-07-13T16:06:11,support@halvard.example,anna@fleetplusleeds.example,A1062,Return,,Closed,AG05,2026-07-14T00:25:11
+CS-278404,2026-07-13T21:43:07,support@roadmark.example,agnieszka@autoexpressgmb.example,A1029,Re: Tyres worn early,Warranty,Closed,Warranty Team,2026-07-18T08:47:07
+CS-154326,2026-07-14T17:14:59,support@halvard.example,jan@reifenpluslinz.example,A1038,SO-2407414,Order status,Closed,AG05,2026-07-14T21:50:59
+CS-231677,2026-07-16T22:29:54,support@halvard.example,marieke.smith31@mail.example,,,Load and speed rating,Closed,AG06,2026-07-17T16:15:54
+CS-674940,2026-07-18T21:53:39,support@halvard.example,gary.jansen69@mail.example,,Tyres worn early,Warranty,Closed,AG03,2026-07-20T00:04:39
+CS-586859,2026-07-19T19:16:34,support@halvard.example,niamh.smith75@mail.example,,Which size?,Fitment check,Closed,AG05,2026-07-20T19:54:34
+CS-270681,2026-07-19T20:17:45,support@halvard.example,marta.lefèvre40@mail.example,,Tyre damage,Damage or safety,Closed,Technical Team,2026-07-25T10:58:45
+CS-726831,2026-07-21T19:02:05,support@halvard.example,bram.murphy74@mail.example,,Speed rating,Load and speed rating,Closed,AG06,2026-07-22T20:18:05
+CS-924977,2026-07-24T07:22:16,support@halvard.example,niamh@autoexpressgmb.example,A1029,Tyres worn early,Warranty,Closed,Warranty Team,2026-07-25T22:50:16
+CS-517944,2026-07-25T05:13:34,support@halvard.example,lena@reifendienstpr.example,A1024,Credit request,Warranty,Closed,Account Management,2026-07-30T14:31:34
+CS-332660,2026-07-25T10:36:04,support@halvard.example,thomas.jansen89@mail.example,,Tyre damage,Damage or safety,Closed,Technical Team,2026-08-01T15:21:04
+CS-475311,2026-07-27T02:28:07,support@halvard.example,piotr@pneusplussarl.example,A1042,Order status,,Closed,AG02,2026-07-27T22:31:07
+CS-681075,2026-07-27T09:25:34,support@halvard.example,marta.nowak70@mail.example,,Load index,Fitment check,Closed,AG05,2026-07-27T14:18:34
+CS-987436,2026-07-27T20:14:00,support@halvard.example,niamh.peeters85@mail.example,,Tyres for my car,Fitment check,Closed - Stale,AG01,2026-08-27T20:28:00
+CS-962631,2026-07-27T22:52:47,support@halvard.example,agnieszka.weber26@mail.example,,,Tyre pressure,Closed,AG05,2026-07-29T03:46:47
+CS-121208,2026-07-29T11:04:00,support@halvard.example,ruud.weber99@mail.example,,Tyres worn early,,Closed,Warranty Team,2026-08-02T10:40:00
+CS-777893,2026-07-31T09:12:40,support@halvard.example,piotr@pneusplussarl.example,A1042,Credit request,Return or credit,Closed,Account Management,2026-08-03T04:50:40
+CS-339144,2026-08-01T17:51:41,support@halvard.example,sanne.visser99@mail.example,,Warranty claim,Damage or safety,Closed,Warranty Team,2026-08-05T03:43:41
+CS-295468,2026-08-02T21:03:44,support@halvard.example,events@fleetexpo.example,,Boost your website ranking,,Closed - No Action,AG01,2026-08-03T08:03:44
+CS-887980,2026-08-03T08:26:20,support@roadmark.example,paolo.bianchi21@mail.example,,Fitment question,Load and speed rating,Closed,AG04,2026-08-04T05:45:20
+CS-910243,2026-08-04T19:00:33,support@halvard.example,marieke@truckpointköln.example,A1036,Re: CMD-25767,Order entry,Closed,Account Management,2026-08-06T11:56:33
+CS-330970,2026-08-05T12:32:46,support@halvard.example,lena@gommedirectsrl.example,A1057,Nostro n. ordine ZAM-58347,Order entry,Closed,AG01,2026-08-06T15:46:46
+CS-339349,2026-08-07T21:55:40,support@halvard.example,piotr.brennan39@mail.example,,Tyre pressure,Tyre pressure,Closed,AG04,2026-08-08T13:45:40
+CS-250753,2026-08-09T14:25:48,support@halvard.example,helène.visser14@mail.example,,Speed rating,Load and speed rating,Closed,AG04,2026-08-10T09:07:48
+CS-107418,2026-08-13T07:35:13,support@roadmark.example,marco.vries52@mail.example,,Tyres worn early,Warranty,Closed,Warranty Team,2026-08-19T14:04:13
+CS-292287,2026-08-13T15:28:00,support@halvard.example,agnieszka@autoexpressgmb.example,A1029,Order,Order entry,Closed,AG03,2026-08-14T00:33:00
+CS-272436,2026-08-14T02:04:09,support@halvard.example,marieke@autodepotltd.example,A1063,Order,Order entry,Closed,AG06,2026-08-14T17:35:09
+CS-306286,2026-08-14T22:11:43,support@halvard.example,bram.bianchi12@mail.example,,Re: Warranty claim,Warranty,Closed,Warranty Team,2026-08-21T22:51:43
+CS-983092,2026-08-15T11:39:35,support@halvard.example,luc@oponyhuiskrakó.example,A1050,Fitment question,Fitment check,Closed,AG06,2026-08-16T03:09:35
+CS-674458,2026-08-16T07:02:19,support@roadmark.example,gary.moreau35@mail.example,,,Fitment check,Closed,AG01,2026-08-17T11:11:19
+CS-137881,2026-08-16T18:51:34,support@halvard.example,felix@bandenservicep.example,A1007,Return,Return or credit,Closed,AG03,2026-08-17T08:22:34
+CS-130036,2026-08-21T08:22:34,support@halvard.example,felix@bandenservicep.example,A1007,Wrong information,,Closed,Account Management,2026-08-23T08:22:34
+CS-426727,2026-08-16T22:45:38,support@halvard.example,niamh.maes16@mail.example,,Urgent - tyre,Warranty,Closed,Technical Team,2026-08-22T04:34:38
+CS-744122,2026-08-17T10:09:31,support@halvard.example,pieter.peeters43@mail.example,,Tyre damage,Damage or safety,Closed,Technical Team,2026-08-24T13:08:31
+CS-615356,2026-08-17T21:44:21,support@halvard.example,marco@pneuspointmetz.example,A1041,Order status,Order status,Closed,AG03,2026-08-18T18:10:21
+CS-493031,2026-08-18T11:08:51,support@roadmark.example,marieke.bakker62@mail.example,,Warranty claim,,Closed,AG02,2026-08-19T12:33:51
+CS-434167,2026-08-18T12:48:40,support@halvard.example,marco@autodepotreims.example,A1045,Order status,Order status,Closed - Stale,AG04,2026-09-18T19:58:40
+CS-719670,2026-08-20T05:00:15,support@halvard.example,markus@autocentrumcov.example,A1069,Re: New order,Order entry,Closed,AG02,2026-08-21T00:45:15
+CS-625319,2026-08-20T05:29:59,support@halvard.example,tom@reifenserviceg.example,A1027,Tyres for my car,Fitment check,Closed,AG02,2026-08-20T20:58:59
+CS-979958,2026-08-20T08:00:14,support@halvard.example,ruud.weber34@mail.example,,Re: Tyre damage,Damage or safety,Closed,Technical Team,2026-08-24T00:11:14
+CS-932127,2026-08-20T22:40:16,support@halvard.example,growth@seo-rocket.example,,Boost your website ranking,,Closed - No Action,AG01,2026-08-22T02:40:16
+CS-293219,2026-08-21T04:39:26,support@halvard.example,joris.hoffmann30@mail.example,,Tyres worn early,Damage or safety,Closed,Warranty Team,2026-08-22T12:51:26
+CS-977826,2026-08-22T12:38:10,support@roadmark.example,luc.brennan56@mail.example,,Tyres worn early,Warranty,Closed,AG02,2026-08-23T17:17:10
+CS-405593,2026-08-24T07:08:26,support@halvard.example,luc.kowalski69@mail.example,,Which size?,Fitment check,Closed,AG04,2026-08-26T06:39:26
+CS-102492,2026-08-24T17:31:57,support@halvard.example,anna@oponydirectwro.example,A1055,BST-59162,Order entry,Closed,AG02,2026-08-29T12:50:57
+CS-883251,2026-08-25T21:37:14,support@halvard.example,bram.muller34@mail.example,,Tyres worn early,Warranty,Closed,Warranty Team,2026-09-01T12:18:14
+CS-890494,2026-09-16T21:37:14,support@halvard.example,bram.muller34@mail.example,,Another question,General Enquiry,Closed,AG03,2026-09-17T03:37:14
+CS-101084,2026-08-26T05:07:21,support@halvard.example,gary@reifendienstpa.example,,SO-2400506,Order status,Closed,AG05,2026-08-27T03:42:21
+CS-815348,2026-08-27T00:38:44,support@halvard.example,claire@autoproleedslt.example,A1070,Order status,Order status,Closed,AG02,2026-08-27T04:37:44
+CS-375625,2026-08-27T02:03:45,support@halvard.example,felix.muller23@mail.example,,Sport Plus 275/35R19,Load and speed rating,Closed,AG01,2026-08-27T20:08:45
+CS-466895,2026-08-27T17:49:30,support@halvard.example,marco.weber23@mail.example,,Urgent - tyre,Damage or safety,Closed,Technical Team,2026-08-30T19:46:30
+CS-194939,2026-08-28T17:35:06,support@halvard.example,ruud@roadmarkautoce.example,A1001,New order,Order entry,Closed,AG06,2026-08-29T09:02:06
+CS-182658,2026-08-30T04:31:36,support@halvard.example,claire.maes4@mail.example,,Warranty claim,Warranty,Closed,AG06,2026-08-30T16:24:36
+CS-879590,2026-08-31T10:48:05,support@halvard.example,ruud@vanprobristoll.example,A1068,Return,Return or credit,Closed,AG02,2026-09-01T00:24:05
+CS-163736,2026-08-31T14:15:26,support@halvard.example,marta@fleetplusleeds.example,A1062,Document request,Document request,Closed,AG03,2026-09-01T08:30:26
+CS-856856,2026-08-31T14:42:13,support@halvard.example,luc.weber91@mail.example,,,Document request,Closed,AG04,2026-09-01T04:52:13
+CS-725882,2026-08-31T15:52:38,support@halvard.example,paolo@autoplusgmbh.example,A1025,Re: Fitment question,Fitment check,Closed,AG06,2026-09-01T01:51:38
