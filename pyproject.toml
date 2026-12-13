@@ -5,8 +5,11 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "claude-agent-sdk>=0.2.194",
+    "python-dotenv>=1.1.0",
     "ipykernel>=7.4.0",
     "matplotlib>=3.11.2",
     "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
     "wordcloud>=1.9.6",
 ]

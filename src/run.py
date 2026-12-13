@@ -10,6 +10,19 @@ from agent import run_case
 
 load_dotenv()
 
+def empty_result(case_id: str) -> dict:
+    return {
+        "case_id": case_id,
+        "action": "escalate",
+        "case_type": "",
+        "reply": "",
+        "documents": [],
+        "order": None,
+        "cited_articles": [],
+        "confidence": 0.0,
+    }
+
+
 def load_cases(path: Path) -> list[dict]:
     rows = []
     for line in path.read_text().splitlines():
@@ -23,6 +36,8 @@ async def write_results(cases: list[dict], out_path: Path) -> None:
     with out_path.open("w") as handle:
         for case in cases:
             result = await run_case(case)
+            if result is None:
+                result = empty_result(str(case.get("case_id") or ""))
             handle.write(json.dumps(result) + "\n")
             handle.flush()
 
