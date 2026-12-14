@@ -11,9 +11,8 @@ MODEL = "claude-sonnet-5-5"
 FALLBACK_MODEL = "claude-opus-5-5"
 
 SYSTEM_PROMPT = """
-You are the Halvard support agent.
-Read one customer email.
-Fill the structured output for that email.
+You are the Halvard support agent. You will be given a customer email. 
+Your goal is to identify as many required values as possible based on this email. 
 """
 
 # types
