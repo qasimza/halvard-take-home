@@ -4,7 +4,7 @@ import json
 from openai import OpenAI
 
 # constants
-MODEL = "gpt-6.3-astra"
+MODEL = "gpt-6.1-terra"
 
 MATCH_SCHEMA = {
     "type": "object",
