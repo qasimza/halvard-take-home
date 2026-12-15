@@ -38,14 +38,14 @@ def pick_cases(cases: list[dict], sample: int | None) -> list[dict]:
     return random.sample(cases, sample)
 
 
-async def write_results(cases: list[dict], out_path: Path) -> None:
+async def write_results(cases: list[dict], kb_dir: Path, out_path: Path) -> None:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     trace_dir = out_path.with_suffix("")
     trace_dir.mkdir(parents=True, exist_ok=True)
     with out_path.open("w") as handle:
         for case in cases:
             case_id = str(case.get("case_id") or "")
-            result, trace = await run_case(case)
+            result, trace = await run_case(case, kb_dir)
             (trace_dir / f"{case_id}.log").write_text(trace)
             if result is None:
                 result = empty_result(case_id)
@@ -70,7 +70,7 @@ def main() -> None:
         raise SystemExit(f"kb_dir is not a directory: {args.kb_dir}")
 
     cases = pick_cases(load_cases(args.cases_jsonl), args.sample)
-    asyncio.run(write_results(cases, args.out_jsonl))
+    asyncio.run(write_results(cases, args.kb_dir, args.out_jsonl))
 
 
 if __name__ == "__main__":

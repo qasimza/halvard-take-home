@@ -1,23 +1,41 @@
 # imports
 import json
 import sys
+from pathlib import Path
 from typing import Any
 
 from claude_agent_sdk import ClaudeAgentOptions, ClaudeSDKClient, ResultMessage
 
 from agent.schema import CASE_OUTPUT_SCHEMA
+from agent.util import load_kb
 
 # constants
 MODEL = "claude-sonnet-5-5"
 FALLBACK_MODEL = "claude-opus-5-5"
 
-SYSTEM_PROMPT = """
-You are the Halvard support agent. You will be given a customer email. 
-Your goal is to identify as many required values as possible based on this email. 
-"""
+SYSTEM_PROMPT = """You are the Halvard support agent. You will be given a customer email.
 
-# types
-# helpers
+Start by labelling the case type based on the email's subject, body and attachment filenames.
+
+Write the reply in the language of the main message (ignore greetings and sign-offs).
+
+The knowledge base articles are grouped by ID prefix:
+- KB-POL: policies. They decide what you may do and when to escalate.
+- KB-BUL: safety bulletins. They decide how damage reports are handled.
+- KB-FIT: one fitment guide per vehicle: sizes, approved tyres, pressures.
+- KB-PRD: one spec sheet per tyre line: sizes, load index, speed symbol, SKU.
+- KB-REF: general tyre reference. Use it only when no specific article answers the question.
+
+Use the most specific article that answers the question. When an article says
+"Last updated", it replaces older rules on the same topic.
+
+Cite only the articles your reply depends on, usually one. Cite a second only if it
+changes what the reply says (for example, KB-POL-004 when the tyre is a partner-brand label).
+
+<knowledge_base>
+{knowledge_base}
+</knowledge_base>
+"""
 
 
 def trace_message(message: Any) -> str:
@@ -43,18 +61,19 @@ def case_prompt(case: dict[str, Any]) -> str:
 # main
 
 
-async def run_case(case: dict[str, Any]) -> tuple[dict[str, Any] | None, str]:
+async def run_case(case: dict[str, Any], kb_dir: Path) -> tuple[dict[str, Any] | None, str]:
+    system_prompt = SYSTEM_PROMPT.format(knowledge_base=load_kb(kb_dir))
     options = ClaudeAgentOptions(
         model=MODEL,
         fallback_model=FALLBACK_MODEL,
-        system_prompt=SYSTEM_PROMPT,
+        system_prompt=system_prompt,
         tools=[],
         setting_sources=[],
         max_turns=1,
         output_format={"type": "json_schema", "schema": CASE_OUTPUT_SCHEMA},
     )
     prompt = case_prompt(case)
-    trace = [f"prompt\n{prompt}"]
+    trace = [f"system\n{system_prompt}", f"prompt\n{prompt}"]
     result = None
     async with ClaudeSDKClient(options=options) as client:
         await client.query(prompt)
