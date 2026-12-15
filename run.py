@@ -7,7 +7,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-from agent import run_case
+from agent.agent import run_case
 
 load_dotenv()
 

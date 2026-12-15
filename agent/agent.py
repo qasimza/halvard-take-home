@@ -5,7 +5,7 @@ from typing import Any
 
 from claude_agent_sdk import ClaudeAgentOptions, ClaudeSDKClient, ResultMessage
 
-from schema import CASE_OUTPUT_SCHEMA
+from agent.schema import CASE_OUTPUT_SCHEMA
 
 # constants
 MODEL = "claude-sonnet-5-5"

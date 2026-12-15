@@ -1,10 +1,10 @@
 # imports
 import json
 
-import anthropic
+from openai import OpenAI
 
 # constants
-MODEL = "claude-sonnet-5-5"
+MODEL = "gpt-6-luna"
 
 MATCH_SCHEMA = {
     "type": "object",
@@ -19,15 +19,20 @@ MATCH_SCHEMA = {
 
 def judge(output: str, expected: str, criteria: str) -> bool:
     """Ask the model if output matches expected under the given criteria."""
-    message = anthropic.Anthropic().messages.create(
+    completion = OpenAI().chat.completions.create(
         model=MODEL,
-        max_tokens=32,
-        system=criteria,
-        messages=[{
-            "role": "user",
-            "content": f"Output:\n{output}\n\nExpected:\n{expected}",
-        }],
-        output_config={"format": {"type": "json_schema", "schema": MATCH_SCHEMA}},
+        messages=[
+            {"role": "system", "content": criteria},
+            {"role": "user", "content": f"Output:\n{output}\n\nExpected:\n{expected}"},
+        ],
+        response_format={
+            "type": "json_schema",
+            "json_schema": {
+                "name": "match",
+                "strict": True,
+                "schema": MATCH_SCHEMA,
+            },
+        },
     )
-    text = next(block.text for block in message.content if block.type == "text")
+    text = completion.choices[0].message.content
     return json.loads(text)["match"]

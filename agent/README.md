@@ -1,6 +1,6 @@
 # Support agent
 
-This folder holds the Halvard support agent and the eval. It reads inbound cases, reads the knowledge base at run time, and writes one JSON result per case.
+The agent lives in `agent/`. The eval lives in `evals/`. The agent reads inbound cases, reads the knowledge base at run time, and writes one JSON result per case.
 
 ## Setup
 
@@ -10,11 +10,11 @@ From the repository root, install dependencies:
 uv sync
 ```
 
-Copy `.env.example` to `.env` in this folder. Set `ANTHROPIC_API_KEY` in `.env`. Do not commit `.env`.
+Copy `.env.example` to `.env` in the repository root. Set `ANTHROPIC_API_KEY` for the agent and `OPENAI_API_KEY` for the reply judge. Do not commit `.env`.
 
 ## Run
 
-Go into `src` and run:
+From the repository root, run:
 
 ```bash
 python run.py <cases.jsonl> <kb_dir> <out.jsonl>
@@ -27,10 +27,10 @@ python run.py <cases.jsonl> <kb_dir> <out.jsonl>
 | `out.jsonl` | One result line per case. Each line is written when that case finishes. Traces go in a folder with the same name, one `<case_id>.log` per case. |
 | `--sample` | Optional. Run this many cases, chosen at random. Omit it to run every case. |
 
-Paths are relative to `src`. A gold run of 10 random cases is:
+Paths are relative to the repository root. A gold run of 10 random cases is:
 
 ```bash
-python run.py ../dev_gold.jsonl ../kb ../out.jsonl --sample 10
+python run.py dev_gold.jsonl kb output/test-1.jsonl --sample 10
 ```
 
 The script loads `.env` from the current directory when it starts. A variable already set in the shell stays as it is.
@@ -43,10 +43,10 @@ python run.py --help
 
 ## Score
 
-Go into `src` and run:
+From the repository root, run:
 
 ```bash
-python eval.py <output.jsonl> <expected.jsonl> <score.txt>
+python -m evals.eval <output.jsonl> <expected.jsonl> <score.txt>
 ```
 
 | Argument | Meaning |
@@ -55,10 +55,10 @@ python eval.py <output.jsonl> <expected.jsonl> <score.txt>
 | `expected.jsonl` | Expected set. One labelled case per line. |
 | `score.txt` | Text file the script writes. |
 
-Paths are relative to `src`. A score against the gold file is:
+Paths are relative to the repository root. A score against the gold file is:
 
 ```bash
-python eval.py ../out.jsonl ../dev_gold.jsonl ../score.txt
+python -m evals.eval output/test-1.jsonl dev_gold.jsonl output/score.txt
 ```
 
 The text file lists the two input paths, the row counts, and the pass rate for each field. Fields that are not compared yet are marked `not scored`. A note at the end gives the average confidence.
@@ -85,8 +85,10 @@ Each line of `out.jsonl` has these fields:
 | File | Role |
 |---|---|
 | `run.py` | Command-line entry. Reads cases and writes `out.jsonl`. |
-| `agent.py` | One Claude Agent SDK session per case |
-| `tools.py` | Lookup tools the agent can call |
-| `schema.py` | Output shape |
-| `eval.py` | Score predictions against the gold file |
-| `.env.example` | Names the required environment variable |
+| `agent/agent.py` | One Claude Agent SDK session per case |
+| `agent/tools.py` | Lookup tools the agent can call |
+| `agent/schema.py` | Output shape |
+| `evals/eval.py` | Score predictions against the gold file |
+| `evals/scorers.py` | Field comparisons |
+| `evals/judge.py` | Model call for the reply judge |
+| `.env.example` | Names the required environment variables |

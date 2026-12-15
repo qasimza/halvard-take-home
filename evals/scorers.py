@@ -1,7 +1,7 @@
 # imports
 from collections import Counter
 
-from judge import judge
+from evals.judge import judge
 
 # constants
 # types

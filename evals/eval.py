@@ -6,7 +6,7 @@ from pathlib import Path
 import pandas as pd
 from dotenv import load_dotenv
 
-from scorers import exact_match, multiset_match, object_match, semantic_match, set_match
+from evals.scorers import exact_match, multiset_match, object_match, semantic_match, set_match
 
 load_dotenv()
 
