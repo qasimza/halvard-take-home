@@ -1,49 +1,94 @@
-# Halvard Tyres — Support Automation Exercise
+# Support agent
 
-Halvard Tyres makes tyres and sells them to dealers, fleets and consumers across Europe. Its support team answers about 4,000 email cases a month. It also runs the support inboxes for some partner brands that sell Halvard-built tyres under their own names.
+The agent lives in `agent/`. The eval lives in `evals/`. The agent reads inbound cases, reads the knowledge base at run time, and writes one JSON result per case.
 
-You're a helping automate a support function for this organization. They provide you an export of actual data from their CRM and a set of golden data that is hand labeled by a reviewer.
+## Setup
 
-You may automate **at most five** types of cases. By our definition, automating a case involves actioning and closing a case without human review. This may include creating a sales order for instance. Inside an automated type, your system may still send any single case to a human.
+From the repository root, install dependencies:
 
-Your goal is to reason about which types and how to know your system works. Choosing fewer than five is allowed.
-
-Please track the effort you invest in the exercise. We know you are not dedicated to this full-time, so it is useful for us to understand how you spent your time across research, coding, and documentation. Additionally, track any software cost associated with this task - we will reimburse you for it.  You have 4 days to complete the assignment, but it should not take more than 6 hours of continuous work (if it does - please let us know). 
-
-
-## What You Get
-
-| Path | What it is |
-|---|---|
-| `crm_export/` | Raw CRM export of about 600 historical cases: cases, messages, field history, internal comments, human agents. These are actual actions by a live team on real data. |
-| `dev_gold.jsonl` | About 150 recent cases re-graded by a senior reviewer against current policy. The only labelled data. |
-| `kb/` | The current knowledge base |
-| `halvard.sqlite`, `catalog.csv`, `brand_registry.csv` | Orders, accounts, products, partner brands |
-| `attachments/` | Files attached to emails |
-| `DATA_DICTIONARY.md` | Every table and field |
-
-Today's date in this world is 15 October 2026.
-
-
-## Submission Expectations
-
-1. A coding repo which contains a working agent implementation*  and your eval harness. please do version control here.
-3. A presentation to your Deployment Strategist on which types you automate, your agent strategy and your findings. 
-
-Note that in this readme - we use the term agent interchangably between a human agent that has historically responded to questions and an ai agent. Feel free to flag directly with us if you're confused anywhere.
-
-
-*A working agent implementation means `run.py <cases.jsonl> <kb_dir> <out.jsonl>` produces the following output (1 line per case):
-
-```json
-{"case_id": "CS-123456",
- "action": "automate | escalate",
- "case_type": "...",
- "reply": "text sent to the customer (empty if escalated)",
- "documents": ["DOC-..."],
- "order": {"account_id": "...", "po_number": "...", "ship_to": "<site_id>", "requested_date": "YYYY-MM-DD",
-           "lines": [{"sku": "...", "qty": 4}]},
- "cited_articles": ["KB-..."],
- "confidence": 0.0}
+```bash
+uv sync
 ```
-Input lines have the same email fields as `dev_gold.jsonl`. Read the knowledge base from `kb_dir` at run time. 
+
+Copy `.env.example` to `.env` in the repository root. Set `ANTHROPIC_API_KEY` for the agent and `OPENAI_API_KEY` for the reply judge. Do not commit `.env`.
+
+## Run
+
+From the repository root, run:
+
+```bash
+python run.py <cases.jsonl> <kb_dir> <out.jsonl>
+```
+
+| Argument | Meaning |
+|---|---|
+| `cases.jsonl` | One inbound email per line |
+| `kb_dir` | Knowledge-base folder. The agent reads it at run time. |
+| `out.jsonl` | One result line per case. Each line is written when that case finishes. Traces go in a folder with the same name, one `<case_id>.log` per case. |
+| `--sample` | Optional. Run this many cases, chosen at random. Omit it to run every case. |
+
+Paths are relative to the repository root. A gold run of 10 random cases is:
+
+```bash
+python run.py dev_gold.jsonl kb output/test-1.jsonl --sample 10
+```
+
+The script loads `.env` from the current directory when it starts. A variable already set in the shell stays as it is.
+
+Check the arguments without calling the model:
+
+```bash
+python run.py --help
+```
+
+## Score
+
+From the repository root, run:
+
+```bash
+python -m evals.eval <output.jsonl> <expected.jsonl> <score.txt>
+```
+
+| Argument | Meaning |
+|---|---|
+| `output.jsonl` | Agent output. One result per case. |
+| `expected.jsonl` | Expected set. One labelled case per line. |
+| `score.txt` | Text file the script writes. |
+
+Paths are relative to the repository root. A score against the gold file is:
+
+```bash
+python -m evals.eval output/test-1.jsonl dev_gold.jsonl output/score.txt
+```
+
+The text file lists the two input paths, the row counts, and the pass rate for each field. Fields that are not compared yet are marked `not scored`. A note at the end gives the average confidence.
+
+## Output
+
+Each line of `out.jsonl` has these fields:
+
+| Field | Meaning |
+|---|---|
+| `case_id` | Same id as the input case |
+| `action` | `automate` or `escalate` |
+| `case_type` | Case type |
+| `reply` | Text sent to the customer. Empty when the action is `escalate`. |
+| `documents` | Document ids, such as `DOC-...` |
+| `order` | Sales order, or null |
+| `cited_articles` | Knowledge-base ids, such as `KB-...` |
+| `confidence` | Number from 0 to 1 |
+
+`order` uses `account_id`, `po_number`, `ship_to`, `requested_date`, and `lines`. Each line has `sku` and `qty`.
+
+## Files
+
+| File | Role |
+|---|---|
+| `run.py` | Command-line entry. Reads cases and writes `out.jsonl`. |
+| `agent/agent.py` | One Claude Agent SDK session per case |
+| `agent/tools.py` | Lookup tools the agent can call |
+| `agent/schema.py` | Output shape |
+| `evals/eval.py` | Score predictions against the gold file |
+| `evals/scorers.py` | Field comparisons |
+| `evals/judge.py` | Model call for the reply judge |
+| `.env.example` | Names the required environment variables |
