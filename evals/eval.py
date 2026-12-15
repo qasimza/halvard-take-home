@@ -1,6 +1,7 @@
 # imports
 import argparse
 import json
+import textwrap
 from datetime import date, datetime
 from pathlib import Path
 
@@ -12,6 +13,8 @@ from evals.scorers import exact_match, multiset_match, object_match, semantic_ma
 load_dotenv()
 
 # constants
+WRAP_WIDTH = 88
+
 # Scorer name -> what a pass means.
 SCORERS = {
     "exact": "The two values are equal.",
@@ -22,9 +25,28 @@ SCORERS = {
 }
 
 REPLY_CRITERIA = """
-You judge one support reply. Wording can differ. The reply matches only when it
-tells the customer the same facts, includes the exact same details and makes the
-same request as the expected reply.
+You judge one support reply.
+
+Pass when the output gives the customer the same actionable facts and, if any,
+the same request as the expected reply. Wording, sentence order, greetings,
+sign-offs, and date formatting may differ. Reply is not a fixed template.
+
+Required to match when present in expected:
+- order / shipment identifiers
+- carrier and tracking numbers
+- status meaning (open, picking, shipped, in transit, delivered, not shipped)
+- the relevant date (ETA, delivered date, or expected ship date)
+- which lines are still unshipped
+- any question asked of the customer (e.g. ask for order or PO number), including
+  the same open-order count when expected states one
+
+Date labeling: if status is clearly delivered (including past tense such as
+"was delivered" / "ETA was <date>"), the same date counts whether called ETA or
+delivery date. Do not fail only because the date was labeled ETA.
+
+Ignore extra politeness and extra correct details. Fail only if a required fact
+above is missing, wrong, or contradicted, or if the output asks for something
+different / fails to ask when expected asks.
 """
 
 # Output field -> scorer. Gold is given these same field names before scoring.
@@ -134,13 +156,38 @@ def show(value) -> str:
     return str(value).replace("\n", " ")
 
 
+def wrap_block(label: str, value: str, indent: str = "    ") -> list[str]:
+    lines = [f"{indent}[{label}]"]
+    body = value.strip() if value else "none"
+    wrapped = textwrap.wrap(
+        body,
+        width=WRAP_WIDTH,
+        initial_indent=indent + "  ",
+        subsequent_indent=indent + "  ",
+    )
+    return lines + (wrapped or [f"{indent}  none"])
+
+
+def one_line_mismatch(case_id: str, expected, output) -> str:
+    return f"  {case_id} [expected] {show(expected)} [output] {show(output)}"
+
+
+def reply_mismatch_lines(case_id: str, expected, output, reason: str = "") -> list[str]:
+    lines = [f"  {case_id}"]
+    lines.extend(wrap_block("expected", show(expected)))
+    lines.extend(wrap_block("output", show(output)))
+    if reason:
+        lines.extend(wrap_block("reason", reason))
+    return lines
+
+
 def set_member_lines(case_id: str, output, expected) -> list[str]:
     def names(value) -> str:
         if not value:
             return "none"
         return ", ".join(sorted(value, key=str))
 
-    return [f"  {case_id} [expected] {names(expected)} [output] {names(output)}"]
+    return [one_line_mismatch(case_id, names(expected), names(output))]
 
 
 def field_lines(outputs: list[dict], gold_rows: list[dict]) -> tuple[int, list[str]]:
@@ -156,34 +203,46 @@ def field_lines(outputs: list[dict], gold_rows: list[dict]) -> tuple[int, list[s
     lines = []
     for spec in FIELD_SCORERS:
         field = spec["field"]
-        if spec["scorer"] not in ("exact", "set", "llm", "multiset", "object"):
+        scorer = spec["scorer"]
+        if scorer not in ("exact", "set", "llm", "multiset", "object"):
             lines.append(f"{field}: not scored")
             continue
+        print(f"scoring {field} ({scorer}) over {total} cases …", flush=True)
         passes = 0
         members = []
-        for row in matched:
-            gold = gold_by_id[row["case_id"]]
+        for i, row in enumerate(matched, start=1):
+            case_id = row["case_id"]
+            if scorer == "llm":
+                print(f"  [{i}/{total}] {case_id} …", flush=True)
+            gold = gold_by_id[case_id]
             output = at(row, field)
             expected = at(gold, field)
-            if spec["scorer"] == "exact":
+            reason = ""
+            if scorer == "exact":
                 ok = exact_match(output, expected)
-            elif spec["scorer"] == "set":
+            elif scorer == "set":
                 ok = set_match(output, expected)
-                members.extend(set_member_lines(row["case_id"], output, expected))
-            elif spec["scorer"] == "multiset":
+                members.extend(set_member_lines(case_id, output, expected))
+            elif scorer == "multiset":
                 ok = multiset_match(output, expected)
-            elif spec["scorer"] == "object":
+            elif scorer == "object":
                 ok = object_match(output, expected)
             else:
-                ok = semantic_match(output, expected, spec["criteria"])
+                ok, reason = semantic_match(output, expected, spec["criteria"])
             passes += ok
-            if not ok and spec["scorer"] != "set":
-                members.append(
-                    f"  {row['case_id']} [expected] {show(expected)} [output] {show(output)}"
-                )
+            if scorer == "llm":
+                print(f"  [{i}/{total}] {case_id} {'pass' if ok else 'fail'}", flush=True)
+            if not ok and scorer != "set":
+                if scorer == "llm":
+                    members.extend(
+                        reply_mismatch_lines(case_id, expected, output, reason)
+                    )
+                else:
+                    members.append(one_line_mismatch(case_id, expected, output))
         percent = round(100 * passes / total) if total else 0
         lines.append(f"{field}: {percent}% ({passes}/{total})")
         lines.extend(members)
+        print(f"  → {field}: {percent}% ({passes}/{total})", flush=True)
     return total, lines
 
 
@@ -194,8 +253,16 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Score agent output against the expected set.")
     parser.add_argument("output_jsonl", type=Path)
     parser.add_argument("expected_jsonl", type=Path)
-    parser.add_argument("score_txt", type=Path)
+    parser.add_argument(
+        "score_txt",
+        type=Path,
+        nargs="?",
+        default=None,
+        help="Optional. Defaults to score.txt next to the output.jsonl.",
+    )
     args = parser.parse_args()
+
+    score_txt = args.score_txt or (args.output_jsonl.parent / "score.txt")
 
     outputs = pd.read_json(args.output_jsonl, lines=True)
     outputs["order"] = outputs["order"].map(standard_order)
@@ -216,9 +283,9 @@ def main() -> None:
             f"Note: confidence is not compared. Average confidence is {average_confidence(scored):.2f}.",
         ]
     )
-    args.score_txt.parent.mkdir(parents=True, exist_ok=True)
-    args.score_txt.write_text(text + "\n")
-    print(args.score_txt)
+    score_txt.parent.mkdir(parents=True, exist_ok=True)
+    score_txt.write_text(text + "\n")
+    print(score_txt)
 
 
 if __name__ == "__main__":

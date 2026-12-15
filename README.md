@@ -17,20 +17,32 @@ Copy `.env.example` to `.env` in the repository root. Set `ANTHROPIC_API_KEY` fo
 From the repository root, run:
 
 ```bash
-python run.py <cases.jsonl> <kb_dir> <out.jsonl>
+python run.py <cases.jsonl> <kb_dir> [out] [--name NAME] [--sample N]
 ```
 
 | Argument | Meaning |
 |---|---|
 | `cases.jsonl` | One inbound email per line |
 | `kb_dir` | Knowledge-base folder. The agent reads it at run time. |
-| `out.jsonl` | One result line per case. Each line is written when that case finishes. Traces go in a folder with the same name, one `<case_id>.log` per case. |
+| `out` | Optional. A run directory, or a `.jsonl` file path. Omit to use `output/<name>/`. |
+| `--name` | Run folder name under `output/` when `out` is omitted (default: cases file stem). |
 | `--sample` | Optional. Run this many cases, chosen at random. Omit it to run every case. |
 
-Paths are relative to the repository root. A gold run of 10 random cases is:
+Default layout (no `out`):
+
+```text
+output/<name>/
+  output.jsonl
+  traces/<case_id>.log
+  score.txt          # from eval
+```
+
+If `out` is a directory, that folder gets `output.jsonl` and `traces/`. If `out` is a `.jsonl` file, results go to that file and traces to `<parent>/<stem>/traces/`.
 
 ```bash
-python run.py dev_gold.jsonl kb output/test-1.jsonl --sample 10
+python run.py holdout/junk.jsonl kb --name junk-holdout
+python run.py train/order_status.jsonl kb
+python run.py dev_gold.jsonl kb --sample 10
 ```
 
 The script loads `.env` from the current directory when it starts. A variable already set in the shell stays as it is.
@@ -46,19 +58,17 @@ python run.py --help
 From the repository root, run:
 
 ```bash
-python -m evals.eval <output.jsonl> <expected.jsonl> <score.txt>
+python -m evals.eval <output.jsonl> <expected.jsonl> [score.txt]
 ```
 
 | Argument | Meaning |
 |---|---|
 | `output.jsonl` | Agent output. One result per case. |
 | `expected.jsonl` | Expected set. One labelled case per line. |
-| `score.txt` | Text file the script writes. |
-
-Paths are relative to the repository root. A score against the gold file is:
+| `score.txt` | Optional. Defaults to `score.txt` next to the output file. |
 
 ```bash
-python -m evals.eval output/test-1.jsonl dev_gold.jsonl output/score.txt
+python -m evals.eval output/order_status/output.jsonl train/order_status.jsonl
 ```
 
 The text file lists the two input paths, the row counts, and the pass rate for each field. Fields that are not compared yet are marked `not scored`. A note at the end gives the average confidence.

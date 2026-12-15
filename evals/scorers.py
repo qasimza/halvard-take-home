@@ -36,7 +36,8 @@ def multiset_match(output, expected) -> bool:
 
     return Counter(members(output)) == Counter(members(expected))
 
-def semantic_match(output, expected, criteria: str) -> bool:
+def semantic_match(output, expected, criteria: str) -> tuple[bool, str]:
     if output == expected:
-        return True
-    return judge(output, expected, criteria)
+        return True, ""
+    result = judge(output, expected, criteria)
+    return bool(result["match"]), str(result.get("reason") or "")
