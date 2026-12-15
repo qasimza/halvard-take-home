@@ -2,6 +2,7 @@
 import argparse
 import asyncio
 import json
+import random
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -31,13 +32,23 @@ def load_cases(path: Path) -> list[dict]:
     return rows
 
 
+def pick_cases(cases: list[dict], sample: int | None) -> list[dict]:
+    if sample is None or sample >= len(cases):
+        return cases
+    return random.sample(cases, sample)
+
+
 async def write_results(cases: list[dict], out_path: Path) -> None:
     out_path.parent.mkdir(parents=True, exist_ok=True)
+    trace_dir = out_path.with_suffix("")
+    trace_dir.mkdir(parents=True, exist_ok=True)
     with out_path.open("w") as handle:
         for case in cases:
-            result = await run_case(case)
+            case_id = str(case.get("case_id") or "")
+            result, trace = await run_case(case)
+            (trace_dir / f"{case_id}.log").write_text(trace)
             if result is None:
-                result = empty_result(str(case.get("case_id") or ""))
+                result = empty_result(case_id)
             handle.write(json.dumps(result) + "\n")
             handle.flush()
 
@@ -50,6 +61,7 @@ def main() -> None:
     parser.add_argument("cases_jsonl", type=Path)
     parser.add_argument("kb_dir", type=Path)
     parser.add_argument("out_jsonl", type=Path)
+    parser.add_argument("--sample", type=int, default=None)
     args = parser.parse_args()
 
     if not args.cases_jsonl.is_file():
@@ -57,7 +69,7 @@ def main() -> None:
     if not args.kb_dir.is_dir():
         raise SystemExit(f"kb_dir is not a directory: {args.kb_dir}")
 
-    cases = load_cases(args.cases_jsonl)
+    cases = pick_cases(load_cases(args.cases_jsonl), args.sample)
     asyncio.run(write_results(cases, args.out_jsonl))
 
 

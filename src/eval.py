@@ -6,7 +6,7 @@ from pathlib import Path
 import pandas as pd
 from dotenv import load_dotenv
 
-from scorers import exact_match, semantic_match, set_match
+from scorers import exact_match, multiset_match, object_match, semantic_match, set_match
 
 load_dotenv()
 
@@ -16,8 +16,8 @@ SCORERS = {
     "exact": "The two values are equal.",
     "llm": "A model decides if the two values match under the criteria.",
     "set": "The same members. Order does not matter.",
-    "multiset": "The same members with the same counts. Not compared yet.",
-    "object": "Null must match null. Not compared yet.",
+    "multiset": "The same members with the same counts.",
+    "object": "Null must match null.",
 }
 
 REPLY_CRITERIA = """
@@ -125,11 +125,22 @@ def average_confidence(rows: list[dict]) -> float:
     return sum(values) / len(values) if values else 0
 
 
+def set_member_lines(case_id: str, output, expected) -> list[str]:
+    output_ids = set(output or [])
+    expected_ids = set(expected or [])
+    lines = []
+    for item in sorted(output_ids | expected_ids, key=str):
+        mark = "match" if item in output_ids and item in expected_ids else "no match"
+        lines.append(f"  {case_id} {item}: {mark}")
+    return lines
+
+
 def field_lines(outputs: list[dict], gold_rows: list[dict]) -> tuple[int, list[str]]:
     """Score output rows that share a case id with the expected set.
 
     Returns the number of matched rows and one line per field. Exact, set, and
-    reply fields show a pass rate. Other fields are marked not scored.
+    reply fields show a pass rate. Each id in a set field is listed as match
+    or no match. Other fields are marked not scored.
     """
     gold_by_id = {row["case_id"]: row for row in gold_rows}
     matched = [row for row in outputs if row["case_id"] in gold_by_id]
@@ -137,10 +148,11 @@ def field_lines(outputs: list[dict], gold_rows: list[dict]) -> tuple[int, list[s
     lines = []
     for spec in FIELD_SCORERS:
         field = spec["field"]
-        if spec["scorer"] not in ("exact", "set", "llm"):
+        if spec["scorer"] not in ("exact", "set", "llm", "multiset", "object"):
             lines.append(f"{field}: not scored")
             continue
         passes = 0
+        members = []
         for row in matched:
             gold = gold_by_id[row["case_id"]]
             output = at(row, field)
@@ -149,10 +161,16 @@ def field_lines(outputs: list[dict], gold_rows: list[dict]) -> tuple[int, list[s
                 passes += exact_match(output, expected)
             elif spec["scorer"] == "set":
                 passes += set_match(output, expected)
+                members.extend(set_member_lines(row["case_id"], output, expected))
+            elif spec["scorer"] == "multiset":
+                passes += multiset_match(output, expected)
+            elif spec["scorer"] == "object":
+                passes += object_match(output, expected)
             else:
                 passes += semantic_match(output, expected, spec["criteria"])
         percent = round(100 * passes / total) if total else 0
         lines.append(f"{field}: {percent}% ({passes}/{total})")
+        lines.extend(members)
     return total, lines
 
 

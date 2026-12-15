@@ -24,12 +24,13 @@ python run.py <cases.jsonl> <kb_dir> <out.jsonl>
 |---|---|
 | `cases.jsonl` | One inbound email per line |
 | `kb_dir` | Knowledge-base folder. The agent reads it at run time. |
-| `out.jsonl` | One result line per case. Each line is written when that case finishes. |
+| `out.jsonl` | One result line per case. Each line is written when that case finishes. Traces go in a folder with the same name, one `<case_id>.log` per case. |
+| `--sample` | Optional. Run this many cases, chosen at random. Omit it to run every case. |
 
-Paths are relative to `src`. The gold file and the knowledge base are in the parent folder, so a gold run is:
+Paths are relative to `src`. A gold run of 10 random cases is:
 
 ```bash
-python run.py ../dev_gold.jsonl ../kb ../out.jsonl
+python run.py ../dev_gold.jsonl ../kb ../out.jsonl --sample 10
 ```
 
 The script loads `.env` from the current directory when it starts. A variable already set in the shell stays as it is.
@@ -39,6 +40,28 @@ Check the arguments without calling the model:
 ```bash
 python run.py --help
 ```
+
+## Score
+
+Go into `src` and run:
+
+```bash
+python eval.py <output.jsonl> <expected.jsonl> <score.txt>
+```
+
+| Argument | Meaning |
+|---|---|
+| `output.jsonl` | Agent output. One result per case. |
+| `expected.jsonl` | Expected set. One labelled case per line. |
+| `score.txt` | Text file the script writes. |
+
+Paths are relative to `src`. A score against the gold file is:
+
+```bash
+python eval.py ../out.jsonl ../dev_gold.jsonl ../score.txt
+```
+
+The text file lists the two input paths, the row counts, and the pass rate for each field. Fields that are not compared yet are marked `not scored`. A note at the end gives the average confidence.
 
 ## Output
 
