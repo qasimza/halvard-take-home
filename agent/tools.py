@@ -1,6 +1,8 @@
 # imports
+import csv
 import json
 import sqlite3
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
@@ -41,7 +43,7 @@ def result(data: Any, is_error: bool = False) -> dict:
 )
 async def get_contact_by_email(args):
     rows = query(
-        "select c.name, c.account_id, a.name as account_name, a.country, a.credit_status "
+        "select c.name, c.account_id, a.name as account_name, a.credit_status "
         "from contacts c join accounts a using (account_id) "
         "where lower(c.email) = lower(?)",
         args["email"].strip(),
@@ -115,15 +117,53 @@ async def list_orders_for_account(args):
                    "orders": orders})
 
 
+CATALOG_PATH = Path(__file__).resolve().parent.parent / "catalog.csv"
+
+
+@lru_cache(maxsize=1)
+def catalog_by_sku() -> dict[str, dict]:
+    """The catalog, read once and keyed by upper-case SKU."""
+    with CATALOG_PATH.open(newline="") as handle:
+        return {row["sku"].strip().upper(): row for row in csv.DictReader(handle)}
+
+
+@tool(
+    "get_stock_by_sku",
+    "Get warehouse stock for one Halvard SKU (e.g. HV-ALT-2255017). Take the SKU from the "
+    "product spec sheet (KB-PRD) for the customer's product and size. Returns stock_qty "
+    "(0 means out of stock), lead_days (working days to ship after the order is accepted), "
+    "status and superseded_by, or found=false. KB-REF-008 says how to answer.",
+    {"sku": str},
+)
+async def get_stock_by_sku(args):
+    sku = args["sku"].strip().upper()
+    if not sku:
+        return result({"error": "sku must not be empty"}, is_error=True)
+    row = catalog_by_sku().get(sku)
+    if row is None:
+        return result({"found": False, "sku": sku})
+    return result({
+        "found": True,
+        "sku": row["sku"],
+        "product": row["product_name"],
+        "size": row["size"],
+        "status": row["status"],
+        "superseded_by": row["superseded_by"] or None,
+        "stock_qty": int(row["stock_qty"] or 0),
+        "lead_days": int(row["lead_days"]) if row["lead_days"] else None,
+    })
+
+
 # server
 halvard_server = create_sdk_mcp_server(
     name="halvard",
     version="1.0.0",
-    tools=[get_contact_by_email, get_order_by_reference, list_orders_for_account],
+    tools=[get_contact_by_email, get_order_by_reference, list_orders_for_account, get_stock_by_sku],
 )
 
 HALVARD_TOOLS = [
     "mcp__halvard__get_contact_by_email",
     "mcp__halvard__get_order_by_reference",
     "mcp__halvard__list_orders_for_account",
+    "mcp__halvard__get_stock_by_sku",
 ]

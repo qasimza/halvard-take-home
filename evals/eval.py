@@ -25,31 +25,11 @@ SCORERS = {
 }
 
 REPLY_CRITERIA = """
-You judge one support reply.
-
-The reply must also be written in the same language as the expected reply. A reply
-with the right facts in a different language does not match.
-
-Pass when the output gives the customer the same actionable facts and, if any,
-the same request as the expected reply. Wording, sentence order, greetings,
-sign-offs, and date formatting may differ. Reply is not a fixed template.
-
-Required to match when present in expected:
-- order / shipment identifiers
-- carrier and tracking numbers
-- status meaning (open, picking, shipped, in transit, delivered, not shipped)
-- the relevant date (ETA, delivered date, or expected ship date)
-- which lines are still unshipped
-- any question asked of the customer (e.g. ask for order or PO number), including
-  the same open-order count when expected states one
-
-Date labeling: if status is clearly delivered (including past tense such as
-"was delivered" / "ETA was <date>"), the same date counts whether called ETA or
-delivery date. Do not fail only because the date was labeled ETA.
-
-Ignore extra politeness and extra correct details. Fail only if a required fact
-above is missing, wrong, or contradicted, or if the output asks for something
-different / fails to ask when expected asks.
+You judge one support reply against a checklist of claims.
+The reply matches only if it satisfies every claim in the checklist.
+The wording can be different. Details that are not in the checklist are not necessary.
+If the reply breaks a claim (for example, it mentions a name that it must not mention),
+it does not match.
 """
 
 # Output field -> scorer. Gold is given these same field names before scoring.
@@ -112,11 +92,21 @@ def standard_order(order):
     return order
 
 
+def reply_checklist(row) -> str:
+    """The expected reply as a checklist of the reviewer's claims."""
+    # Escalations and junk: the correct reply is empty.
+    if row["correct_action"] in ("escalate", "no reply needed"):
+        return ""
+    checklist = "\n".join(f"- {claim['text']}" for claim in row["claims"])
+    return (f"Checklist:\n{checklist}\n\n"
+            f"Example reply (for context only):\n{row['ideal_reply']}")
+
+
 def prepare_gold(gold: pd.DataFrame) -> pd.DataFrame:
     """Copy gold and give it the same field names as the agent output."""
     gold = gold.copy()
     gold["action"] = gold["correct_action"].map(ACTION_TO_OUTPUT)
-    gold["reply"] = gold["ideal_reply"]
+    gold["reply"] = gold.apply(reply_checklist, axis=1)
     gold["documents"] = gold["claims"].map(
         lambda claims: [claim["value"] for claim in claims if claim["kind"] == "document"]
     )
