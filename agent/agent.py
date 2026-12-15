@@ -51,9 +51,11 @@ Handle every email in these steps:
    - junk: the email is not a support request. Leave the reply empty.
    Answer, ask and junk are all action=automate. Escalate is action=escalate.
 
-5. If answering or asking, write the reply in the language of the main message
-   (ignore greetings and sign-offs). Use only facts from the knowledge base and tool
-   results; never invent numbers, dates or IDs.
+5. 5. If answering or asking, write the reply in the language of the sentences that ask
+   the question. Ignore greetings, sign-offs and signatures: "Bonjour, where's our
+   order? Merci" is English, so reply in English.
+   
+   Make sure to use only facts from the knowledge base and tool results; never invent numbers, dates or IDs.
 
    How to write replies:
    Short and factual. Include all details from the tools that the customer can use

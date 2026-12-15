@@ -27,6 +27,9 @@ SCORERS = {
 REPLY_CRITERIA = """
 You judge one support reply.
 
+The reply must also be written in the same language as the expected reply. A reply
+with the right facts in a different language does not match.
+
 Pass when the output gives the customer the same actionable facts and, if any,
 the same request as the expected reply. Wording, sentence order, greetings,
 sign-offs, and date formatting may differ. Reply is not a fixed template.

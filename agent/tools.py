@@ -17,7 +17,6 @@ OPEN_FIRST = (
     "then 0 else 1 end, order_date desc"
 )
 
-
 # helpers
 def query(sql: str, *args: Any) -> list[dict]:
     """Run a read-only query: the agent can never change the database."""
@@ -55,7 +54,7 @@ async def get_contact_by_email(args):
     "Look up one of the sender's orders. Use by='order_no' for a Halvard order number, "
     "which is always SO- followed by 7 digits (e.g. SO-1234567). Use by='po_number' for "
     "the customer's own reference, in any other format (e.g. ORD12345, PO-12345, "
-    "ZAM/12345, 12345). Pass the account_id from get_contact_by_email. Returns at most 5 "
+    "ZAM/12345, 12345, etc.). Pass the account_id from get_contact_by_email. Returns at most 5 "
     "orders, open ones first and newest first, each with its shipments, or found=false. "
     "If more than one order matches, do not pick one: ask the customer for the SO number. "
     "Each shipment has ship_date, eta, and status. When status is delivered, delivered_date "
