@@ -1,5 +1,6 @@
 # imports
 import argparse
+import json
 from datetime import date, datetime
 from pathlib import Path
 
@@ -125,22 +126,29 @@ def average_confidence(rows: list[dict]) -> float:
     return sum(values) / len(values) if values else 0
 
 
+def show(value) -> str:
+    if value is None or (isinstance(value, float) and value != value):
+        return "none"
+    if isinstance(value, (dict, list)):
+        return json.dumps(value, ensure_ascii=False)
+    return str(value).replace("\n", " ")
+
+
 def set_member_lines(case_id: str, output, expected) -> list[str]:
-    output_ids = set(output or [])
-    expected_ids = set(expected or [])
-    lines = []
-    for item in sorted(output_ids | expected_ids, key=str):
-        mark = "match" if item in output_ids and item in expected_ids else "no match"
-        lines.append(f"  {case_id} {item}: {mark}")
-    return lines
+    def names(value) -> str:
+        if not value:
+            return "none"
+        return ", ".join(sorted(value, key=str))
+
+    return [f"  {case_id} [expected] {names(expected)} [output] {names(output)}"]
 
 
 def field_lines(outputs: list[dict], gold_rows: list[dict]) -> tuple[int, list[str]]:
     """Score output rows that share a case id with the expected set.
 
     Returns the number of matched rows and one line per field. Exact, set, and
-    reply fields show a pass rate. Each id in a set field is listed as match
-    or no match. Other fields are marked not scored.
+    reply fields show a pass rate. Each set field lists the expected ids and
+    the output ids for every case. Other fields are marked not scored.
     """
     gold_by_id = {row["case_id"]: row for row in gold_rows}
     matched = [row for row in outputs if row["case_id"] in gold_by_id]
@@ -158,16 +166,21 @@ def field_lines(outputs: list[dict], gold_rows: list[dict]) -> tuple[int, list[s
             output = at(row, field)
             expected = at(gold, field)
             if spec["scorer"] == "exact":
-                passes += exact_match(output, expected)
+                ok = exact_match(output, expected)
             elif spec["scorer"] == "set":
-                passes += set_match(output, expected)
+                ok = set_match(output, expected)
                 members.extend(set_member_lines(row["case_id"], output, expected))
             elif spec["scorer"] == "multiset":
-                passes += multiset_match(output, expected)
+                ok = multiset_match(output, expected)
             elif spec["scorer"] == "object":
-                passes += object_match(output, expected)
+                ok = object_match(output, expected)
             else:
-                passes += semantic_match(output, expected, spec["criteria"])
+                ok = semantic_match(output, expected, spec["criteria"])
+            passes += ok
+            if not ok and spec["scorer"] != "set":
+                members.append(
+                    f"  {row['case_id']} [expected] {show(expected)} [output] {show(output)}"
+                )
         percent = round(100 * passes / total) if total else 0
         lines.append(f"{field}: {percent}% ({passes}/{total})")
         lines.extend(members)
